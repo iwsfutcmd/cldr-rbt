@@ -31,7 +31,7 @@ Latin Javanese in KAJ's PUJL spelling.
 | é, è | ꦺ taling | |
 | o | ꦺꦴ taling tarung | |
 | h n c r k d t s w l p dh j y ny m g b th ng | ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ | carakan (pp. 1-2) |
-| kh q ḥ dz z ʿ gh f v ts sh sy zh x | ꦏ꦳ ꦐ ꦲ꦳ ꦢ꦳ ꦗ꦳ ꦔ꦳ ꦒ꦳ ꦥ꦳ ꦮ꦳ ꦱ꦳ ꦰ꦳ ꦯ꦳ ꦝ꦳ ꦑ꦳ | rekan (p. 8); ‘ain also as ‘ between letters |
+| kh q ḥ dz z ʿ gh f v ts sh sy zh x | ꦏ꦳ ꦐ ꦲ꦳ ꦢ꦳ ꦗ꦳ ꦔ꦳ ꦒ꦳ ꦥ꦳ ꦮ꦳ ꦱ꦳ ꦰ꦳ ꦯ꦳ ꦝ꦳ ꦑ꦳ | rekan (p. 8); ‘ain also as ‘ ’ ' ʼ between letters (*Jum'at*) |
 | ḍ ṭ ñ ṅ ŋ ṣ | as dh th ny ng ng sh | scholarly spellings |
 
 Other diacritics on Latin letters are dropped (å → a, ô → o). Case decides one thing only, aksara
