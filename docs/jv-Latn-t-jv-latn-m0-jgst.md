@@ -75,7 +75,7 @@ KAJ's letter tables give each aksara a Latin name; its spelling rules and exampl
 Where the two disagree on what a PUJL letter means, this transform follows the words: PUJL is a
 spelling of Javanese, and Javanese has no aspirated stops, so the tables can only borrow labels
 for ꦑ ꦓ ꦣ ꦡ. This settles dh th (ꦝ ꦛ, not the ꦣ ꦡ of p. 131), sy sh (ꦯ꦳ ꦰ꦳, not the ꦯ ꦰ of
-p. v) and kh gh, below.
+pp. v and 130) and kh gh, below.
 
 - *kandha* is ꦏꦤ꧀ꦝ on p. 98, with na, beside *tandha* ꦠꦟ꧀ꦝ and *randha* ꦫꦟ꧀ꦝ in the same
   table. It is a misprint: the same word is ꦏꦟ꧀ꦝ on p. 92 and p. 104 (*kandha*,
