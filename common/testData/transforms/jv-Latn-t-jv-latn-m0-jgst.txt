@@ -247,3 +247,6 @@ Pak^ali	pak^ali
 # s before the suffix -ku stays sa: KAJ's sa → ṣa rules are for roots and prefixed words (pp. 125-129)
 berasku	běrasku
 tasku.	tasku.
+# ê is pepet, as in the Dutch-era spelling
+Sêrat Rama	sěrat rama
+pêpêt	pěpět

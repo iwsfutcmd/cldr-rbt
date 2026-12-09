@@ -27,7 +27,7 @@ Latin Javanese in KAJ's PUJL spelling.
 |---|---|---|
 | a | (inherent vowel) | whether said [a] or [ɔ]: *kandha*, *lara* (p. 9) |
 | i, u | ꦶ wulu, ꦸ suku | |
-| e | ꦼ pepet | also ê ě ĕ ə |
+| e | ꦼ pepet | also ě ĕ ə, and ê as in the Dutch-era spelling (*Sêrat*) |
 | é, è | ꦺ taling | |
 | o | ꦺꦴ taling tarung | |
 | h n c r k d t s w l p dh j y ny m g b th ng | ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ | carakan (pp. 1-2) |

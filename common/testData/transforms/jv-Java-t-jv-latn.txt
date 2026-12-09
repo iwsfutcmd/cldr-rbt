@@ -158,3 +158,6 @@ ma^af	ꦩꦄꦥ꦳꧀
 pak^ali	ꦥꦏ꧀ꦄꦭꦶ
 ^éropa	ꦌꦫꦺꦴꦥ
 ^ekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ
+# ê is pepet, as in the Dutch-era spelling
+Sêrat Rama	ꦱꦼꦫꦠ꧀ꦫꦩ
+pêpêt	ꦥꦼꦥꦼꦠ꧀
