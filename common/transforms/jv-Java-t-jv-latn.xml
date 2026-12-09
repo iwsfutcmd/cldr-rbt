@@ -27,7 +27,8 @@ For terms of use, see http://www.unicode.org/copyright.html
 #   e (also ê ě ĕ ə) = pepet; é è = taling; o = taling tarung;
 #   a = the inherent vowel, said [a] or [ɔ];
 #   digraphs dh th ng ny;
-#   rekan (KAJ p. 8): kh q ḥ dz z ʿ gh f v ts sh sy zh x.
+#   rekan (KAJ p. 8): kh q ḥ dz z ʿ gh f v ts sh sy zh x;
+#   ‘ain is also ‘ ’ ' ʼ between letters (Jum'at, Ka‘bah).
 #
 # What the Latin does not say, and what the transform does instead:
 #   - Aksara swara mark names and loanwords (KAJ pp. 6-7, 25). A word
@@ -90,7 +91,7 @@ s \u0323 → S ;                   # ṣ = rekan sha
 ŋ → ng ;
 ə → e ;
 ʿ → N ;                          # ‘ain
-[:L:] { ‘ } [:L:] → N ;
+[:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → N ;   # between letters: Jum'at, Ka‘bah
 [[:Latin:] ꦄ ꦆ ꦈ ꦌ ꦎ ꦼ] { [\u0300-\u036F]+ → ;   # any other diacritic: ê ě ô å …
 
 :: NFC ;
@@ -267,7 +268,7 @@ o → ꦺꦴ ;
 ꧀ { [. ? !] → ꧈ ;
 [, ;] → ꧈ ;
 [. ? !] → ꧉ ;
-[\: '"'] → ꧇ ;
+[\: \"] → ꧇ ;
 
 K → ꦏ꦳ ;
 D → ꦢ꦳ ;

@@ -132,6 +132,8 @@ shabar	ꦰ꦳ꦧꦂ
 syarat	ꦯ꦳ꦫꦠ꧀
 zhohir	ꦝ꦳ꦺꦴꦲꦶꦂ
 karo Alèxa	ꦏꦫꦺꦴꦄꦭꦺꦑ꦳
+Jum'at	ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀
+Ka’bah	ꦏꦔ꦳꧀ꦧꦃ
 # KAJ examples of pangkon and pada (pp. 24, 29-31)
 bapak, ibu	ꦧꦥꦏ꧀ꦲꦶꦧꦸ
 bapak.	ꦧꦥꦏ꧀꧈
