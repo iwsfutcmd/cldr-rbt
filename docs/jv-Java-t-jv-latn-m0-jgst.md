@@ -115,9 +115,18 @@ likewise ꦧ and ꦨ. A Simplified font shows this transform's ꦏ꧀ꦰ and ꦩ
 and text keyed from a Traditional page by shape gets ꦱ for ꦰ and ꦨ for ꦧ. Traditional text needs
 a font with the Traditional pasangan.
 
-## Choices to review
+Decided: the shapes belong to the font, not the text. The transforms write letters, never a
+code point chosen for its shape, and no variation selectors (Unicode registers none for
+Javanese). Traditional text is to be shown with a Traditional font, or a stylistic set in a
+shared one, with a language tag that lets software pick it. That is work for later.
+
+## Choices KAJ leaves open
+
+Made here and agreed:
 
 - **ZWNJ after a visible pangkon.** Unicode needs it to keep pangkon + consonant from forming a
   pasangan. KAJ's printed pages cannot show it either way.
 - **Pangrangkep.** KAJ's table gives "2" for both pangrangkep and the digit 2. Here 2 is
   pangrangkep straight after a letter, and a digit elsewhere.
+- **Three tiers** in JGST are written as given; jv-Latn-t-jv-latn-m0-jgst applies KAJ's limit
+  (p. 126) when it makes the JGST.
