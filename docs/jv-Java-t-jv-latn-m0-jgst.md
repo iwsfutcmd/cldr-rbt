@@ -22,7 +22,7 @@ were checked on page images, not the PDF's text layer.
 
 | JGST | Aksara | |
 |---|---|---|
-| k ḳ q g g̣ ṅ c c̣ j jh (KAJ: jạ) jñ ñ | ꦏ ꦑ ꦐ ꦒ ꦓ ꦔ ꦕ ꦖ ꦗ ꦙ ꦘ ꦚ | |
+| k ḳ q g g̣ ṅ c c̣ j j̣ (or jh) jñ ñ | ꦏ ꦑ ꦐ ꦒ ꦓ ꦔ ꦕ ꦖ ꦗ ꦙ ꦘ ꦚ | |
 | ṭ ṭh ḍ ḍh ṇ t th d dh n | ꦛ ꦜ ꦝ ꦞ ꦟ ꦠ ꦡ ꦢ ꦣ ꦤ | |
 | p p̣ b ḅ m y r ṟ l w ś ṣ s h | ꦥ ꦦ ꦧ ꦨ ꦩ ꦪ ꦫ ꦬ ꦭ ꦮ ꦯ ꦰ ꦱ ꦲ | |
 | ŕ, ŕě, ỿ | cakra ꦿ, keret ꦽ, pengkal ꦾ | after a consonant |
@@ -36,7 +36,7 @@ were checked on page images, not the PDF's text layer.
 | digits | ꧐-꧙ between pada pangkat | *10.000* ꧇꧑꧐꧐꧐꧐꧇ |
 
 Also accepted: è for é; e, ĕ, ə for ě; precomposed or decomposed letters; capitals (aksara has
-no case). KAJ prints ṛě for ꦉꦴ in the table (p. ii) and ṛö in the text; both are read.
+no case); jh and jạ for j̣; ṛě for ṛö. See [Where KAJ disagrees with itself](#where-kaj-disagrees-with-itself).
 
 ## What it does
 
@@ -85,11 +85,29 @@ jv-Latn-t-jv-latn-m0-jgst cannot tell them apart and writes ḍ, ṭ.
 The letters JGST does not otherwise use are rekan with no mark: f ꦥ꦳, v ꦮ꦳, z ꦗ꦳, x ꦑ꦳, and
 ‘ain as ʿ, or ‘ ’ ' between letters, or ‘ before one, ꦔ꦳; and KAJ's dz ꦢ꦳ and zh ꦣ꦳.
 
+## Where KAJ disagrees with itself
+
+Where KAJ says two things, this transform follows the rule with a principle behind it, and reads
+the other spelling too where it can mean nothing else. Each is listed here to be checked.
+
+- **ḳ g̣ ṣ ś: murda or rekan?** The JGST table gives them to ꦑ ꦓ ꦰ ꦯ (pp. iii-v), and so do the
+  murda examples (p. 5: *ḳaŋjěŋ śunan ḳuduś/* ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀). The rekan table (p. 8)
+  gives the same letters to ꦏ꦳ ꦒ꦳ ꦰ꦳ ꦯ꦳ (*ḳutbaḥ*, *g̣afuṙ*, *ṣabaṙ*, *śarat/*), and writes ꦲ꦳
+  and ꦡ꦳ as plain *ha* and *tha*. **Followed:** the table, one letter to one aksara; rekan take
+  U+20DB (above). *Check:* whether p. 8 is meant as JGST or as a reading aid.
+- **ꦉꦴ: ṛě or ṛö?** The table prints *ṛě* (p. ii), the Simplified section *ṛö* (p. 7, *ṛöŋö*).
+  **Followed:** ṛö, as ꦉ + ꦴ is ṛ + tarung, like ě + tarung = ö, and as the same table writes
+  ꦋ *ḷö*. ṛě is read as ṛö. *Check:* p. ii.
+- **taman ṣari (p. 5).** The example in the ta murda row has no ta murda (ꦠꦩꦤ꧀ꦯꦫꦶ), and its
+  JGST writes the sa murda ꦯ as *ṣ*, which the table gives to ꦰ. **Followed:** the table, ꦯ = ś.
+  *Check:* whether the row meant ꦡꦩꦤ꧀ꦯꦫꦶ, *thaman śari*.
+- **j̣a.** Not a disagreement in print: the table and p. 5 put the dot under the j (*j̣a*,
+  *ḅudi haṙj̣a*, *g̣uśthi j̣aya*), but the PDF's text layer moves it to the a (*jạ*), which is what
+  a copy-paste from KAJ gives. **Followed:** j̣; jạ and jh are read too.
+
 ## Choices to review
 
 - **ZWNJ after a visible pangkon.** Unicode needs it to keep pangkon + consonant from forming a
   pasangan. KAJ's printed pages cannot show it either way.
-- **jạ.** KAJ marks ja mahaprana with a dot under its vowel (*jạ*, p. ii). It is read, and so is
-  *jh*, which fits ṭh ḍh th dh.
 - **Pangrangkep.** KAJ's table gives "2" for both pangrangkep and the digit 2. Here 2 is
   pangrangkep straight after a letter, and a digit elsewhere.

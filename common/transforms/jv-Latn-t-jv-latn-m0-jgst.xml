@@ -123,6 +123,8 @@ s \u0323 → S ;                   # ṣ = rekan sha
 :: NFC ;
 :: Null ;
 
+c h → X ;                        # cha = ca murda ꦖ (p. iii)
+j h → W ;                        # jha = ja mahaprana ꦙ (p. iii)
 k h → K ;                        # rekan kha
 g h → G ;                        # gha
 d z → J ;                        # dza
@@ -154,7 +156,7 @@ u { ([a e é i o u]) → w $1 ;           # buat, suatu
 ######################################################################
 
 $V = [a e é i o u ö ꜽ ꜷ] ;
-$C = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T N Y H ñ ṅ ṇ ś ṣ ŕ ỿ] ;
+$C = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T N Y H W X ñ ṅ ṇ ś ṣ ŕ ỿ] ;
 
 # re and le: keret, or pasangan la with pepet, after a consonant in the
 # word; pa cerek and nga lelet everywhere else (KAJ pp. 77, 85-86)
@@ -202,7 +204,7 @@ s } [T D k] → ṣ ;
 # 4. Pangkon instead of a third tier (KAJ p. 126)
 ######################################################################
 
-$T = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T Y H ñ ṅ ṇ ś ṣ] ;
+$T = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T Y H W X ñ ṅ ṇ ś ṣ] ;
 $beside = [h p s f C H] ;
 $sp = [[:Zs:] $hyphen] ;
 ($T) } $sp+ [$T - $beside] [$T - [l w r y]] → $1 '/' ;
@@ -216,6 +218,8 @@ $sp = [[:Zs:] $hyphen] ;
 e → ě ;
 D → ḍ ;
 T → ṭ ;
+X → c \u0323 ;
+W → j \u0323 ;
 K → k \u20DB ;
 G → g \u20DB ;
 J → d \u20DB ;

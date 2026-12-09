@@ -25,7 +25,7 @@ For terms of use, see http://www.unicode.org/copyright.html
 # choices: it writes what the JGST says. jv-Latn-t-jv-latn-m0-jgst
 # makes JGST from everyday Latin (PUJL) in KAJ's Traditional system.
 #
-#   consonants  k ḳ q g g̣ ṅ c c̣ j jh/jạ jñ ñ ṭ ṭh ḍ ḍh ṇ t th d dh n
+#   consonants  k ḳ q g g̣ ṅ c c̣ j j̣ jñ ñ ṭ ṭh ḍ ḍh ṇ t th d dh n
 #               p p̣ b ḅ m y r ṟ l w ś ṣ s h
 #                 ꦏ ꦑ ꦐ ꦒ ꦓ ꦔ ꦕ ꦖ ꦗ ꦙ ꦘ ꦚ ꦛ ꦜ ꦝ ꦞ ꦟ ꦠ ꦡ ꦢ ꦣ ꦤ
 #                 ꦥ ꦦ ꦧ ꦨ ꦩ ꦪ ꦫ ꦬ ꦭ ꦮ ꦯ ꦰ ꦱ ꦲ
@@ -124,8 +124,9 @@ n \u0307 → ꦔ ;
 c \u0323 → ꦖ ;
 c → ꦕ ;
 j n \u0303 → ꦘ ;
+j \u0323 → ꦙ ;                     # j̣ (pp. iii, 5)
 j h → ꦙ ;
-j a \u0323 → ꦙ a ;                 # KAJ's jạ
+j a \u0323 → ꦙ a ;                 # jạ: the dot as KAJ's text layer has it
 j → ꦗ ;
 n \u0303 → ꦚ ;
 t \u0323 h → ꦜ ;

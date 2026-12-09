@@ -233,3 +233,6 @@ jam 3	jam 3
 tanggal 17 Maret 2020	taṅgal 17 maṛt 2020
 Dhèwèké kandha, “Ora sida”.	ḍéwéké kaṇḍa, “hora sida”.
 R.M. Sularta	ra,ma, sulaṙtta
+# ch and jh: ca murda and ja mahaprana, as KAJ's table has them (p. iii)
+Chandra	c̣andŕa
+Jhanaka	j̣anaka

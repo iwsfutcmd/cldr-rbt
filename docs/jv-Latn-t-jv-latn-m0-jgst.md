@@ -70,6 +70,13 @@ k⃛ g⃛ d⃛ z dh⃛ s⃛ ṣ⃛ ś⃛ f v x q h⃛ ʿ. JGST keeps f v z x q �
   *kandhaa* ꦏꦟ꧀ꦝꦲ), as rule k (p. 128) requires. This transform writes ꦟ.
 - *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84. This
   transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
+- **kh and gh.** The JGST table gives PUJL *kha* and *gha* to ꦑ and ꦓ (p. iii); the rekan tables
+  give them to ꦏ꦳ and ꦒ꦳ (pp. 8, 68). This transform follows the rekan tables, which are the rule
+  for spelling words (*khutbah*, *ghafur*), where p. iii only labels letters. *Check:* p. iii.
+- **ch and jh** have only the table (p. iii): ꦖ and ꦙ, JGST *c̣* and *j̣*. This transform follows
+  it, so *Chandra* gives *c̣andŕa* ꦖꦤ꧀ꦢꦿ.
+- The JGST letters themselves: see
+  [jv-Java-t-jv-latn-m0-jgst](jv-Java-t-jv-latn-m0-jgst.md#where-kaj-disagrees-with-itself).
 
 ## Not the same as the Simplified transform
 

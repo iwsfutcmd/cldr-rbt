@@ -30,6 +30,13 @@ iqŕa	ꦆꦐꦿ
 idul quṙban/	ꦆꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
 # KAJ's murda examples (p. 5): ḳ g̣ ṣ ś are ꦑ ꦓ ꦰ ꦯ, not rekan
 ḳaŋjěŋ śunan ḳuduś/	ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀
+p̣aḳu alam/	ꦦꦑꦸꦄꦭꦩ꧀
+ḅudi haṙj̣a	ꦨꦸꦢꦶꦲꦂꦙ
+g̣uśthi j̣aya	ꦓꦸꦯ꧀ꦡꦶꦙꦪ
+# Variants of KAJ's spellings: jạ (the PDF text layer) and jh for j̣; ṛě (p. ii) for ṛö
+jạya	ꦙꦪ
+jhaya	ꦙꦪ
+ṛěṅö	ꦉꦴꦔꦼꦴ
 # Wignyan and layar inside a word (p. 84)
 gajaḥ	ꦒꦗꦃ
 mahkota	ꦩꦲ꧀ꦏꦺꦴꦠ
@@ -255,3 +262,5 @@ jam 3	ꦗꦩ꧀ ꧇꧓꧇
 taṅgal 17 maṛt 2020	ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇
 ḍéwéké kaṇḍa, “hora sida”.	ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉
 ra,ma, sulaṙtta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ
+c̣andŕa	ꦖꦤ꧀ꦢꦿ
+j̣anaka	ꦙꦤꦏ
