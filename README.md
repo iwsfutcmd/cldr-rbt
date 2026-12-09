@@ -6,7 +6,7 @@ they can be copied across as they are.
 
 | Transform | From → to | Orthography | Notes |
 |---|---|---|---|
-| `jv-Java-t-jv-latn` | Javanese in Latin → aksara Jawa | Pedoman Penulisan Aksara Jawa (1996) | [docs](docs/jv-Java-t-jv-latn.md) |
+| `jv-Java-t-jv-latn` | Javanese in Latin → aksara Jawa | Tata Tulis Aksara Jawa, Simplified (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn.md) |
 
 ## Layout
 

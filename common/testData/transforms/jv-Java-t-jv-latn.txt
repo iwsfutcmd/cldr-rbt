@@ -1,6 +1,6 @@
 # jv-Java-t-jv-latn: Latin Javanese → aksara Jawa
-# Orthography: Pedoman Penulisan Aksara Jawa (1996). Section numbers are the Pedoman's;
-# the expected forms were checked against its printed examples.
+# Orthography: Tata Tulis Aksara Jawa, Simplified (Kongres Aksara Jawa I, 2021); "p. n" is its printed page.
+# Groups citing sections (II.B, IV …) are from the Pedoman Penulisan Aksara Jawa (1996), where KAJ agrees.
 # Pasangan and the closing sandhangan wignyan, layar, cecak (I.A, II.B)
 gajah	ꦒꦗꦃ
 bolah	ꦧꦺꦴꦭꦃ
@@ -24,13 +24,13 @@ nyuwun	ꦚꦸꦮꦸꦤ꧀
 omah	ꦲꦺꦴꦩꦃ
 éling	ꦲꦺꦭꦶꦁ
 ngisi	ꦔꦶꦱꦶ
-# Pepet, pa cerek and nga lelet; after a dead consonant, pasangan pa cerek and pasangan la with pepet (II.A.2)
+# Pepet, pa cerek and nga lelet (II.A.2); after a dead consonant, pasangan pa cerek, and for le pasangan la with pepet in a word, pasangan nga lelet across words (KAJ p. 7)
 enem	ꦲꦼꦤꦼꦩ꧀
 seger	ꦱꦼꦒꦼꦂ
 remed-remeden bèn remuk	ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀
-karem emping lan lemper	ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦭꦼꦩ꧀ꦥꦼꦂ
-legeg-legeg lenggah ijèn	ꦊꦒꦼꦒ꧀ꦭꦼꦒꦼꦒ꧀ꦭꦼꦁꦒꦃꦲꦶꦗꦺꦤ꧀
-salak sepet lan pelem legi	ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦭꦼꦒꦶ
+karem emping lan lemper	ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ
+legeg-legeg lenggah ijèn	ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀
+salak sepet lan pelem legi	ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦊꦒꦶ
 lenga	ꦊꦔ
 kêlingan	ꦏꦼꦭꦶꦔꦤ꧀
 sêndhok	ꦱꦼꦤ꧀ꦝꦺꦴꦏ꧀
@@ -58,7 +58,6 @@ kapyarsa	ꦏꦥꦾꦂꦱ
 Kyai	ꦏꦾꦲꦶ
 dwitunggal	ꦢ꧀ꦮꦶꦠꦸꦁꦒꦭ꧀
 klapa	ꦏ꧀ꦭꦥ
-Islam	ꦲꦶꦱ꧀ꦭꦩ꧀
 mlaku	ꦩ꧀ꦭꦏꦸ
 ngrungu	ꦔꦿꦸꦔꦸ
 nglumpuk	ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
@@ -67,10 +66,10 @@ benik klambi	ꦧꦼꦤꦶꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ
 ngedhuk blumbang	ꦔꦼꦝꦸꦏ꧀‌ꦧ꧀ꦭꦸꦩ꧀ꦧꦁ
 rimbag dwipurwa	ꦫꦶꦩ꧀ꦧꦒ꧀‌ꦢ꧀ꦮꦶꦥꦸꦂꦮ
 adol klasa	ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ
-# Rekan (I.D)
+# Rekan (KAJ p. 8)
 khatib arep khutbah	ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ
 wong dzalim kesèd dzikir	ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ
-fungsiné vitamin	ꦥ꦳ꦸꦁꦱꦶꦤꦺꦥ꦳ꦶꦠꦩꦶꦤ꧀
+fungsiné vitamin	ꦥ꦳ꦸꦁꦱꦶꦤꦺꦮ꦳ꦶꦠꦩꦶꦤ꧀
 zakat	ꦗ꦳ꦏꦠ꧀
 Ghazali	ꦒ꦳ꦗ꦳ꦭꦶ
 # Words (IV): ha for a vowel with no consonant, a nasal prefix with ha, compounds and dwilingga
@@ -85,15 +84,67 @@ mangan ati	ꦩꦔꦤ꧀ꦲꦠꦶ
 bedhil angin	ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀
 abang-abang	ꦲꦧꦁꦲꦧꦁ
 lårå	ꦭꦫ
-# Numbers and punctuation (IV.D, V)
-Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀ ꦧꦏꦾꦸꦩꦁꦱꦏ꧀ ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
+# Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
+Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀ꦧꦏꦾꦸꦩꦁꦱꦏ꧀ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
 Tamu sing rawuh ana 42.	ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉
-Senèn, 8 Juli 1996, pukul 8.45	ꦱꦼꦤꦺꦤ꧀ ꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇
+Senèn, 8 Juli 1996, pukul 8.45	ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇
 Jakèt kuwi rega 325.000	ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇
-Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀ ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
+Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
 Ibu ngendika, “Sapa kancamu mau?”	ꦲꦶꦧꦸꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥꦏꦤ꧀ꦕꦩꦸꦩꦲꦸ꧇꧉
 ana?	ꦲꦤ꧉
 wis turu.	ꦮꦶꦱ꧀ꦠꦸꦫꦸ꧉
 R.M. Sularta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
 G.B.P.H. Puger	ꦒ꧈ꦧ꧈ꦥ꧈ꦲ꧈ ꦥꦸꦒꦼꦂ
 kebo 5, sapi 7	ꦏꦼꦧꦺꦴ ꧇꧕꧇ ꦱꦥꦶ ꧇꧗꧇
+# Aksara swara: a capitalized word that does not start a sentence (KAJ pp. 6-7); one that does keeps ha
+ngajak Abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+agama Islam	ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀
+Islam	ꦲꦶꦱ꧀ꦭꦩ꧀
+Gusti Allah	ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃ
+miturut Undang-Undang	ꦩꦶꦠꦸꦫꦸꦠ꧀ꦈꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ
+kertas Emas	ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀
+karo Èlèktrik	ꦏꦫꦺꦴꦌꦭꦺꦏ꧀ꦠꦿꦶꦏ꧀
+Aku mangan sega	ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ
+ISLAM	ꦲꦶꦱ꧀ꦭꦩ꧀
+# Two vowels in a word (KAJ pp. 58-62): aa swara, eu swara u, ya and wa glides, ha after a
+maaf	ꦩꦄꦥ꦳꧀
+taat	ꦠꦄꦠ꧀
+néutron	ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
+sosial	ꦱꦺꦴꦱꦶꦪꦭ꧀
+pasièn	ꦥꦱꦶꦪꦺꦤ꧀
+géografi	ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ
+radio	ꦫꦢꦶꦪꦺꦴ
+kualitas	ꦏꦸꦮꦭꦶꦠꦱ꧀
+kuitansi	ꦏꦸꦮꦶꦠꦤ꧀ꦱꦶ
+saiki	ꦱꦲꦶꦏꦶ
+mau	ꦩꦲꦸ
+# More rekan (KAJ p. 8)
+pak khatib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
+idul qurban	ꦲꦶꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
+Muḥammad	ꦩꦸꦲ꦳ꦩ꧀ꦩꦢ꧀
+ʿidul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+ghafur	ꦒ꦳ꦥ꦳ꦸꦂ
+faham	ꦥ꦳ꦲꦩ꧀
+vakum	ꦮ꦳ꦏꦸꦩ꧀
+zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
+tsanawiyah	ꦱ꦳ꦤꦮꦶꦪꦃ
+shabar	ꦰ꦳ꦧꦂ
+syarat	ꦯ꦳ꦫꦠ꧀
+zhohir	ꦝ꦳ꦺꦴꦲꦶꦂ
+karo Alèxa	ꦏꦫꦺꦴꦄꦭꦺꦑ꦳
+# KAJ examples of pangkon and pada (pp. 24, 29-31)
+bapak, ibu	ꦧꦥꦏ꧀ꦲꦶꦧꦸ
+bapak.	ꦧꦥꦏ꧀꧈
+Bapak saré, ibu wungu.	ꦧꦥꦏ꧀ꦱꦫꦺ꧈ ꦲꦶꦧꦸꦮꦸꦔꦸ꧉
+Simbah sampun dhahar.	ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉
+Dhèwèké kandha, “Ora sida”.	ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉
+Matur nuwun.	ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀꧈
+Tangki banyu iki amot 10.000 liter	ꦠꦁꦏꦶꦧꦚꦸꦲꦶꦏꦶꦲꦩꦺꦴꦠ꧀ ꧇꧑꧐꧐꧐꧐꧇ ꦭꦶꦠꦼꦂ
+0,5	꧇꧐꧈꧕꧇
+# Sandhangan wyanjana, prefixes, infixes (KAJ pp. 24, 40-41)
+krasa	ꦏꦿꦱ
+prelu	ꦥꦽꦭꦸ
+setya	ꦱꦼꦠꦾ
+ngrusak	ꦔꦿꦸꦱꦏ꧀
+kerelip	ꦏꦼꦉꦭꦶꦥ꧀
+krelip	ꦏꦽꦭꦶꦥ꧀
