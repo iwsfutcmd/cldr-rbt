@@ -88,10 +88,10 @@ the other spelling too where it can mean nothing else. Each is listed here to be
   romanized by their Arabic letter ([Rekan](#rekan)). Settled: JGST's dotted letters are the aspirates, and p. 8 is not followed.
 - **ꦉꦴ: ṛě or ṛö?** The table prints *ṛě* (p. ii), the Simplified section *ṛö* (p. 7, *ṛöŋö*).
   **Followed:** ṛö, as ꦉ + ꦴ is ṛ + tarung, like ě + tarung = ö, and as the same table writes
-  ꦋ *ḷö*. ṛě is read as ṛö. *Check:* p. ii.
+  ꦋ *ḷö*. ṛě is read as ṛö. Settled.
 - **taman ṣari (p. 5).** The example in the ta murda row has no ta murda (ꦠꦩꦤ꧀ꦯꦫꦶ), and its
   JGST writes the sa murda ꦯ as *ṣ*, which the table gives to ꦰ. **Followed:** the table, ꦯ = ś.
-  *Check:* whether the row meant ꦡꦩꦤ꧀ꦯꦫꦶ, *thaman śari*.
+  Settled: the row is a misprint in KAJ.
 - **j̣a.** Not a disagreement in print: the table and p. 5 put the dot under the j (*j̣a*,
   *ḅudi haṙj̣a*, *g̣uśthi j̣aya*), but the PDF's text layer moves it to the a (*jạ*), which is what
   a copy-paste from KAJ gives. **Followed:** j̣; jạ and jh are read too.

@@ -71,10 +71,10 @@ the letters.
 ## Where KAJ disagrees with itself
 
 - *kandha* is ꦏꦤ꧀ꦝ on p. 98, with na, beside *tandha* ꦠꦟ꧀ꦝ and *randha* ꦫꦟ꧀ꦝ in the same
-  table. It is most likely a misprint: the same word is ꦏꦟ꧀ꦝ on p. 92 and p. 104 (*kandha*,
+  table. It is a misprint: the same word is ꦏꦟ꧀ꦝ on p. 92 and p. 104 (*kandha*,
   *kandhaa* ꦏꦟ꧀ꦝꦲ), as rule k (p. 128) requires. This transform writes ꦟ.
-- *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84. This
-  transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
+- *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84: a misprint.
+  This transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
 - **kh and gh.** The JGST table gives PUJL *kha* and *gha* to ꦑ and ꦓ (p. iii); the rekan tables
   give them to ꦏ꦳ and ꦒ꦳ (pp. 8, 68). This transform follows the rekan tables, which are the rule
   for spelling words (*khutbah*, *ghafur*), where p. iii only labels letters. *Check:* p. iii.
