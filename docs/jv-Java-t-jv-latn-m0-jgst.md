@@ -54,10 +54,25 @@ no case). KAJ prints ṛě for ꦉꦴ in the table (p. ii) and ṛö in the text
 
 ## Rekan: an extension
 
-KAJ's JGST table gives the cecak telu (U+A9B3) no Latin of its own (p. vi), so a rekan would be
-written like the letter that bears it: ꦏ꦳ like ꦏ, ꦯ꦳ like ꦯ. Here the cecak telu has a Latin of
-its own, U+20DB COMBINING THREE DOTS ABOVE, written after the letter. It is not in KAJ. The cecak
-telu itself, ꦳, is read the same way. The rekan are those of KAJ's Traditional table (p. 68).
+KAJ's JGST table gives the cecak telu (U+A9B3) no Latin of its own (p. vi). Its rekan table in
+the Simplified section (p. 8) gives each rekan a JGST, in three kinds:
+
+| Rekan | ꦏ꦳ | ꦒ꦳ | ꦰ꦳ | ꦯ꦳ | ꦲ꦳ | ꦡ꦳ | ꦢ꦳ | ꦗ꦳ | ꦔ꦳ | ꦥ꦳ | ꦮ꦳ | ꦱ꦳ | ꦭ꦳ | ꦣ꦳ | ꦑ꦳ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KAJ's JGST (p. 8) | ḳa | g̣a | ṣa | śa | ha | tha | dza | za | ‘a | fa | va | tsa | dla | zha | xa |
+| Here | k⃛a | g⃛a | ṣ⃛a | ś⃛a | h⃛a | th⃛a | d⃛a, dza | j⃛a, za | ṅ⃛a, ‘a | p⃛a, fa | w⃛a, va | s⃛a | l⃛a | dh⃛a, zha | ḳ⃛a, xa |
+
+- **ḳ g̣ ṣ ś**, the JGST of ꦑ ꦓ ꦰ ꦯ, which KAJ also uses for those letters as murda (p. 5:
+  *ḳaŋjěŋ śunan ḳuduś/* ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀). So in KAJ, *ḳa* is both ꦑ and ꦏ꦳.
+- **ha and tha**, the JGST of ꦲ and ꦡ, so ꦲ꦳ and ꦡ꦳ cannot be told from them.
+- **PUJL digraphs** for the rest. dz, zh, z, f, v, x and ‘ are not otherwise JGST and are read as
+  rekan here. ts and dl are not: they are clusters in Javanese (*ndlosor*), so KAJ's *tsa* and
+  *dla* come out as ꦠ꧀ꦱ and ꦢ꧀ꦭ.
+
+So that every rekan has a spelling of its own, the cecak telu here has a Latin: U+20DB COMBINING
+THREE DOTS ABOVE, written after the letter that bears it. It is not in KAJ. The cecak telu itself,
+꦳, is read the same way. ḳ g̣ ṣ ś ha tha keep the meaning of the JGST table (ꦑ ꦓ ꦰ ꦯ ꦲ ꦡ), and
+jv-Latn-t-jv-latn-m0-jgst writes rekan with U+20DB. The rekan are those of KAJ's tables (pp. 8, 68).
 
 | JGST | k⃛ | g⃛ | d⃛ | j⃛ | p⃛ | w⃛ | s⃛ | ṣ⃛ | ś⃛ | h⃛ | ḍ⃛ | th⃛ | dh⃛ | ḳ⃛ | ṅ⃛ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -68,7 +83,7 @@ PUJL writes ض and ط as dh and th, like ꦝ and ꦛ (*afdhal*, *Thalib*, p. 68)
 jv-Latn-t-jv-latn-m0-jgst cannot tell them apart and writes ḍ, ṭ.
 
 The letters JGST does not otherwise use are rekan with no mark: f ꦥ꦳, v ꦮ꦳, z ꦗ꦳, x ꦑ꦳, and
-‘ain as ʿ, or ‘ ’ ' between letters, ꦔ꦳.
+‘ain as ʿ, or ‘ ’ ' between letters, or ‘ before one, ꦔ꦳; and KAJ's dz ꦢ꦳ and zh ꦣ꦳.
 
 ## Choices to review
 

@@ -45,13 +45,17 @@ For terms of use, see http://www.unicode.org/copyright.html
 # visible pangkon before a letter, written /, gets ZWNJ so that fonts do
 # not make a pasangan of what follows.
 #
-# Rekan: KAJ's JGST writes them with the letter that carries the cecak
-# telu (kha as ḳa, sya as śa), which loses the difference. Here a
+# Rekan: KAJ's JGST (p. 8) writes some with the JGST of a murda or
+# mahaprana letter (ḳa ꦏ꦳, g̣a ꦒ꦳, ṣa ꦰ꦳, śa ꦯ꦳), ha ꦲ꦳ and tha ꦡ꦳ like
+# ha and tha, and the rest as in PUJL. ḳ g̣ ṣ ś ha tha keep their
+# meaning from the JGST table here (ꦑ ꦓ ꦰ ꦯ ꦲ ꦡ, as in the murda
+# examples on p. 5); dz zh and KAJ's z f v x ‘ are read as rekan. Here a
 # combining three dots above (U+20DB, or the cecak telu ꦳ itself) after
 # the letter writes it: k⃛ ꦏ꦳, g⃛ ꦒ꦳, d⃛ ꦢ꦳, j⃛ ꦗ꦳, p⃛ ꦥ꦳, w⃛ ꦮ꦳,
 # s⃛ ꦱ꦳, ṣ⃛ ꦰ꦳, ś⃛ ꦯ꦳, h⃛ ꦲ꦳, ḍ⃛ ꦝ꦳, th⃛ ꦡ꦳, dh⃛ ꦣ꦳, ḳ⃛ ꦑ꦳, ṅ⃛ ꦔ꦳.
 # Letters JGST does not otherwise use are rekan too: f ꦥ꦳, v ꦮ꦳,
-# z ꦗ꦳, x ꦑ꦳, and ‘ain ʿ (or ‘ ’ ' between letters) ꦔ꦳.
+# z ꦗ꦳, x ꦑ꦳, and ‘ain ʿ (or ‘ ’ ' between letters, or ‘ before one)
+# ꦔ꦳; KAJ's dz ꦢ꦳ and zh ꦣ꦳ too.
 #
 # Also accepted: è for é, e ĕ ə for ě, ā ī ū as precomposed or not,
 # capitals (aksara has no case).
@@ -71,6 +75,7 @@ e \u0306 → e \u030C ;            # ĕ = ě
 ə → e \u030C ;
 ꦳ → \u20DB ;                # cecak telu typed in the Latin
 [:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;
+[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;     # KAJ's ‘idul (p. 8)
 
 $hyphen = [\- ‐ ‑] ;
 [:L:] [:M:]* { $hyphen } [:L:] → ' ' ;
@@ -108,6 +113,8 @@ $num = [0-9 ꧈ ꧇] ;
 # 3. Consonants and the signs that are not vowels
 ######################################################################
 
+d z → ꦢ꦳ ;                         # KAJ's rekan dza, zha (p. 8)
+z h → ꦣ꦳ ;
 k \u0323 → ꦑ ;
 k → ꦏ ;
 q → ꦐ ;

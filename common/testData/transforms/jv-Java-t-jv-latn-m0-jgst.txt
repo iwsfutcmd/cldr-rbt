@@ -18,6 +18,18 @@ piraŋ2	ꦥꦶꦫꦁꧏ
 k⃛a g⃛a d⃛a j⃛a p⃛a w⃛a s⃛a ṣ⃛a ś⃛a h⃛a ḍ⃛a th⃛a dh⃛a ḳ⃛a ṅ⃛a	ꦏ꦳ꦒ꦳ꦢ꦳ꦗ꦳ꦥ꦳ꦮ꦳ꦱ꦳ꦰ꦳ꦯ꦳ꦲ꦳ꦝ꦳ꦡ꦳ꦣ꦳ꦑ꦳ꦔ꦳
 k꦳a	ꦏ꦳
 fa va za xa ʿa	ꦥ꦳ꦮ꦳ꦗ꦳ꦑ꦳ꦔ꦳
+# KAJ's own JGST for rekan (p. 8, Simplified section), where it is not ambiguous
+dzikiṙ	ꦢ꦳ꦶꦏꦶꦂ
+zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
+‘idul fitŕi	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+faham/	ꦥ꦳ꦲꦩ꧀
+vakum/	ꦮ꦳ꦏꦸꦩ꧀
+zhohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
+alèxa	ꦄꦭꦺꦑ꦳
+iqŕa	ꦆꦐꦿ
+idul quṙban/	ꦆꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
+# KAJ's murda examples (p. 5): ḳ g̣ ṣ ś are ꦑ ꦓ ꦰ ꦯ, not rekan
+ḳaŋjěŋ śunan ḳuduś/	ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀
 # Wignyan and layar inside a word (p. 84)
 gajaḥ	ꦒꦗꦃ
 mahkota	ꦩꦲ꧀ꦏꦺꦴꦠ
