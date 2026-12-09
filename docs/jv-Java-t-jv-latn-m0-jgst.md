@@ -94,7 +94,7 @@ the other spelling too where it can mean nothing else. Each is listed here to be
   murda examples (p. 5: *ḳaŋjěŋ śunan ḳuduś/* ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀). The rekan table (p. 8)
   gives the same letters to ꦏ꦳ ꦒ꦳ ꦰ꦳ ꦯ꦳ (*ḳutbaḥ*, *g̣afuṙ*, *ṣabaṙ*, *śarat/*), and writes ꦲ꦳
   and ꦡ꦳ as plain *ha* and *tha*. **Followed:** the table, one letter to one aksara; rekan take
-  U+20DB (above). *Check:* whether p. 8 is meant as JGST or as a reading aid.
+  U+20DB (above). Settled: JGST's dotted letters are the aspirates, and p. 8 is not followed.
 - **ꦉꦴ: ṛě or ṛö?** The table prints *ṛě* (p. ii), the Simplified section *ṛö* (p. 7, *ṛöŋö*).
   **Followed:** ṛö, as ꦉ + ꦴ is ṛ + tarung, like ě + tarung = ö, and as the same table writes
   ꦋ *ḷö*. ṛě is read as ṛö. *Check:* p. ii.
@@ -104,6 +104,25 @@ the other spelling too where it can mean nothing else. Each is listed here to be
 - **j̣a.** Not a disagreement in print: the table and p. 5 put the dot under the j (*j̣a*,
   *ḅudi haṙj̣a*, *g̣uśthi j̣aya*), but the PDF's text layer moves it to the a (*jạ*), which is what
   a copy-paste from KAJ gives. **Followed:** j̣; jạ and jh are read too.
+
+## Pasangan shapes in the Traditional system
+
+The Traditional system gives some pasangan shapes to other letters than Simplified does (KAJ
+pp. 129-132). The encoding is by letter, as here, but the shapes depend on the system:
+
+| Letter | Simplified pasangan | Traditional pasangan |
+|---|---|---|
+| ꦱ sa | the familiar sa pasangan | an older shape, like a suku with pa (KAJ's text layer types it ꦸꦥ) |
+| ꦰ ṣa | — | the familiar sa pasangan: *paksa* ꦥꦏ꧀ꦰ (p. 129) |
+| ꦧ ba | the familiar ba pasangan | a small ꦧ: *ramba* ꦫꦩ꧀ꦧ (p. 98), *mbuwang* (p. 101) |
+| ꦨ ḅa | a small ꦨ, a new form | the familiar ba pasangan (p. 132) |
+| ꦚ ña | the familiar nya pasangan | a small ꦚ |
+| ꦯ śa | — | a small ꦯ |
+
+So the same shape under a letter is ꦱ to a Simplified reader and ꦰ to a Traditional one, and
+likewise ꦧ and ꦨ. A Simplified font shows this transform's ꦏ꧀ꦰ and ꦩ꧀ꦧ in Simplified shapes,
+and text keyed from a Traditional page by shape gets ꦱ for ꦰ and ꦨ for ꦧ. Traditional text needs
+a font with the Traditional pasangan.
 
 ## Choices to review
 
