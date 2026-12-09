@@ -90,6 +90,7 @@ $prevWord [:Zs:]+ { A u } $lc → ꜷ ;
 [:L:] $hyphen { A u } $lc → ꜷ ;
 $prevWord [:Zs:]+ { ([AEIOU]) } [:M:]* $lc → $1 ;
 [:L:] $hyphen { ([AEIOU]) } [:M:]* $lc → $1 ;
+'^' { ([aeiouAEIOU]) → $1 ;       # ^ marks swara: kept, so no ha or glide
 [^[:L:][:M:]] { ([aeiouAEIOU]) → h $1 ;
 
 :: Lower ;
@@ -193,6 +194,8 @@ n } [c j] → ñ ;
 n } [T D] → ṇ ;
 k { s → ṣ ;                      # kṣa in a word (KAJ p. 126)
 s } [c j] → ś ;
+s } k u [^[:L:][:M:]] → s ;      # not across the suffix -ku: berasku (KAJ's rules are for roots and prefixes)
+s } k u $ → s ;
 s } [T D k] → ṣ ;
 
 # pengkal after a consonant (KAJ p. 85)
@@ -228,6 +231,10 @@ C → t \u0331 ;                   # ṯ
 S → s \u0324 ;                   # s̤
 Z → s \u030C ;                   # š
 H → h \u0324 ;                   # h̤
+
+# ^ stays only where JGST needs it: after a letter, inside a word
+[^[:L:][:M:]] { '^' → ;
+'^' } [^[:L:]] → ;
 
 :: NFC ;
 			]]></tRule>

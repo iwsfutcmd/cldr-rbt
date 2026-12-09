@@ -78,6 +78,8 @@ e \u0306 → e \u030C ;            # ĕ = ě
 
 $hyphen = [\- ‐ ‑] ;
 [:L:] [:M:]* { $hyphen } [:L:] → ' ' ;
+'^' } [:L:] → ' ' ;              # ^ before a vowel: swara, as after a space
+'^' → ;
 
 [“ ” „ \" « »] → '"' ;
 

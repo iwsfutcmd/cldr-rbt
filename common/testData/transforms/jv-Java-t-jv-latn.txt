@@ -151,3 +151,10 @@ setya	ꦱꦼꦠꦾ
 ngrusak	ꦔꦿꦸꦱꦏ꧀
 kerelip	ꦏꦼꦉꦭꦶꦥ꧀
 krelip	ꦏꦽꦭꦶꦥ꧀
+# ^ before a vowel marks swara wherever it stands (for a converter that knows the word)
+^Allah akbar	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
+ngajak ^abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+ma^af	ꦩꦄꦥ꦳꧀
+pak^ali	ꦥꦏ꧀ꦄꦭꦶ
+^éropa	ꦌꦫꦺꦴꦥ
+^ekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ

@@ -17,7 +17,7 @@ For the Simplified system, use [jv-Java-t-jv-latn](jv-Java-t-jv-latn.md).
 
 Tim Kongres Aksara Jawa I Yogyakarta. *Tata Tulis Aksara Jawa: Simplified dan Tradisional*.
 Yogyakarta: Dinas Kebudayaan (Kundha Kabudayan) DIY, 2021 (KAJ): its Traditional system and BAB II.
-Page numbers below are KAJ's printed pages. KAJ prints
+Page numbers below are KAJ's printed pages. The PDF has no page labels, so a viewer shows PDF pages: PDF page = printed page + 15 (p. 98 is PDF page 113), and the front matter's pp. i-ix are PDF pages 7-15. KAJ prints
 Traditional examples in aksara and PUJL, not JGST. The test data has 158 of them, and the chain of
 the two transforms gives KAJ's own aksara for each, as checked on page images. The expected JGST is
 the JGST that gives it.
@@ -57,9 +57,13 @@ the letters.
   (*Abdul*, *impor*, *aurat*) and those of native words with ha. As in jv-Java-t-jv-latn, a
   vowel-initial word that is capitalized and comes after another word, a comma or a hyphen begins
   with swara, which is a bare vowel in JGST. Ai and Au there are the swara ai and au, ꜽ and ꜷ.
-  Every other vowel starting a word gets ha.
+  Every other vowel starting a word gets ha. `^` before a vowel asks for swara wherever it
+  stands (*^Allah* → *allaḥ*, *ma^af* → *ma^af*); JGST keeps the `^` only inside a word.
 - **Roots and affixes.** KAJ states the assimilation rules for roots (*tembung lingga*) and
-  prefixed words. Here they apply wherever the letters meet in a word.
+  prefixed words (pp. 125-129). Here they apply wherever the letters meet in a word. That is right
+  across a prefix (KAJ p. 117: *dakslonjoraké* ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ, kṣa) and does not matter
+  for suffixes, which begin with a vowel, except *-ku* after s: *berasku* keeps sa (ꦧꦼꦫꦱ꧀ꦏꦸ).
+  A root that happens to end in *-sku* would come out wrong; a dictionary would settle it.
 - **Etymology.** Murda, dirgha (ā ī ū) and mahaprana letters that come from Sanskrit (*dharma*
   with ꦣ) are not marked in PUJL. Neither are ض and ط, which PUJL writes dh and th (p. 68).
 

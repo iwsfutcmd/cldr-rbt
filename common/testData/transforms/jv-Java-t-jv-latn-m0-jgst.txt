@@ -228,6 +228,8 @@ kaḷbětan	ꦏꦊꦧꦼꦠꦤ꧀
 tinulisan	ꦠꦶꦤꦸꦭꦶꦱꦤ꧀
 karatanan	ꦏꦫꦠꦤꦤ꧀
 tinibanan	ꦠꦶꦤꦶꦧꦤꦤ꧀
+# Ater-ater dak- before a root with s: kṣa across the prefix (p. 117)
+dakṣloñjoraké	ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ
 # This transform's choices: numbers, punctuation and the rest, from the PUJL cases
 maḫluk	ꦩꦏ꦳꧀ꦭꦸꦏ꧀
 zaman	ꦗ꦳ꦩꦤ꧀
@@ -266,3 +268,9 @@ taṅgal 17 maṛt 2020	ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐�
 ra,ma, sulaṙtta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ
 c̣andŕa	ꦖꦤ꧀ꦢꦿ
 j̣anaka	ꦙꦤꦏ
+allaḥ hakbaṙ	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
+ma^af	ꦩꦄꦥ꦳꧀
+pak^ali	ꦥꦏ꧀ꦄꦭꦶ
+aku	ꦄꦏꦸ
+běrasku	ꦧꦼꦫꦱ꧀ꦏꦸ
+tasku.	ꦠꦱ꧀ꦏꦸ꧉

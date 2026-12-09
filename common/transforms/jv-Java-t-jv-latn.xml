@@ -35,6 +35,8 @@ For terms of use, see http://www.unicode.org/copyright.html
 #     that is capitalized but does not start a sentence (Islam, Abdul,
 #     Undang-Undang) begins with swara; every other vowel with no
 #     consonant before it is written with ha (aku → ꦲꦏꦸ).
+#     ^ before a vowel asks for swara wherever it stands, for text from a
+#     converter that knows the word: ^Allah → ꦄꦭ꧀ꦭꦃ, ma^af, pak^ali.
 #   - Two vowels in a row inside a word (KAJ pp. 58-62): aa takes swara
 #     (maaf → ꦩꦄꦥ꦳꧀), eu and éu swara u; after i e é a ya glide, after
 #     u o a wa glide (sosial, kualitas); after a, ha (baé, saiki, mau).
@@ -61,6 +63,14 @@ For terms of use, see http://www.unicode.org/copyright.html
 $lc = [:Ll:] ;
 $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
+
+'^' [eE] [\u0300 \u0301] → ꦌ ;        # ^ before a vowel: swara, anywhere
+'^' [eE] → ꦄꦼ ;
+'^' [aA] → ꦄ ;
+'^' [iI] → ꦆ ;
+'^' [uU] → ꦈ ;
+'^' [oO] → ꦎ ;
+'^' → ;
 
 $prevWord [:Zs:]+ { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
 [:L:] $hyphen { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;

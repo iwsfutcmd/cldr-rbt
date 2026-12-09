@@ -15,7 +15,7 @@ jv-Latn-t-jv-latn-m0-jgst ; jv-Java-t-jv-latn-m0-jgst
 
 Tim Kongres Aksara Jawa I Yogyakarta. *Tata Tulis Aksara Jawa: Simplified dan Tradisional*.
 Yogyakarta: Dinas Kebudayaan (Kundha Kabudayan) DIY, 2021 (KAJ). The JGST table is on its
-pp. ii-ix. The Kongres decision (Komisi I) is on p. 157 of the PDF. Expected forms in the test data
+pp. ii-ix. The Kongres decision (Komisi I) is on p. 157 of the PDF. Pages cited are printed pages. The PDF has no page labels, so a viewer shows PDF pages: PDF page = printed page + 15 (p. 98 is PDF page 113), and the front matter's pp. i-ix are PDF pages 7-15. Expected forms in the test data
 were checked on page images, not the PDF's text layer.
 
 ## Input
@@ -31,6 +31,7 @@ were checked on page images, not the PDF's text layer.
 | ṛ ṛö ḷ ḷö | ꦉ ꦉꦴ ꦊ ꦋ | |
 | ṙ (ṝ) ŋ ḥ ṃ | layar ꦂ, cecak ꦁ, wignyan ꦃ, candrabindu ꦀ | |
 | / | pangkon ꧀ | |
+| ^ before a vowel | swara there, as after a space | *ma^af* ꦩꦄꦥ꦳꧀, *pak^ali* ꦥꦏ꧀ꦄꦭꦶ |
 | , . : " | ꧈ ꧉ ꧇ ꧇ | |
 | 2 after a letter | pangrangkep ꧏ | *piraŋ2* ꦥꦶꦫꦁꧏ |
 | digits | ꧐-꧙ between pada pangkat | *10.000* ꧇꧑꧐꧐꧐꧐꧇ |

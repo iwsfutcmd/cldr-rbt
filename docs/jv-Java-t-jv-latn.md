@@ -9,7 +9,7 @@ Converts Javanese written in Latin script (`jv-Latn`) into Javanese script (`jv-
    decisions of the first Kongres Aksara Jawa (2021) and is the current standard. This transform
    follows its **Simplified** (*prasajan*) system: the 20 carakan with pasangan, the swara, rekan
    and sandhangan. The *Tradisional* system covers older conventions. Page numbers ("p. 7") in the
-   rules, the tests and below are KAJ's printed pages.
+   rules, the tests and below are KAJ's printed pages. The PDF has no page labels, so a viewer shows PDF pages: PDF page = printed page + 15 (p. 98 is PDF page 113), and the front matter's pp. i-ix are PDF pages 7-15.
 2. Tim Penyusun. *Pedoman Penulisan Aksara Jawa*. Yogyakarta: Yayasan Pustaka Nusatama, 1996;
    3rd printing 2003. ISBN 979-8628-00-4. This is the earlier provincial standard, which KAJ mostly
    keeps. It is followed where KAJ is silent, and section numbers (II.B.4 …) are its own.
@@ -47,6 +47,9 @@ swara (below).
   ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀. Every other vowel with no consonant before it is written with ha. This
   includes the first word of a sentence, which is capitalized whatever it is (*Aku mangan sega*
   ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ).
+  **`^` before a vowel asks for swara** wherever it stands, for text from a converter that knows
+  the word: *^Allah* ꦄꦭ꧀ꦭꦃ, *ma^af* ꦩꦄꦥ꦳꧀, *pak^ali* ꦥꦏ꧀ꦄꦭꦶ. `^` does not occur in Latin
+  Javanese, and the apostrophe already means ‘ain (*Jum'at*).
 - **Two vowels in a word** (pp. 58-62):
   - aa takes swara: *maaf* ꦩꦄꦥ꦳꧀, *taat*.
   - u after e or é takes swara: *néutron* ꦤꦺꦈꦠꦿꦺꦴꦤ꧀.
