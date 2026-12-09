@@ -14,10 +14,12 @@ cacaḥ	ꦕꦕꦃ
 babaṙ	ꦧꦧꦂ
 ḷgěg ḷgěg/	ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀
 piraŋ2	ꦥꦶꦫꦁꧏ
-# Rekan: cecak telu as U+20DB after the letter, or as itself; f v z x ʿ
-k⃛a g⃛a d⃛a j⃛a p⃛a w⃛a s⃛a ṣ⃛a ś⃛a h⃛a ḍ⃛a th⃛a dh⃛a ḳ⃛a ṅ⃛a	ꦏ꦳ꦒ꦳ꦢ꦳ꦗ꦳ꦥ꦳ꦮ꦳ꦱ꦳ꦰ꦳ꦯ꦳ꦲ꦳ꦝ꦳ꦡ꦳ꦣ꦳ꦑ꦳ꦔ꦳
+# Rekan, by the Arabic letter (DMG); two dots below where JGST has the dot-below letter
+ḫa ġa ḏa ṯa ša ẓa za ʿa fa va xa qa	ꦏ꦳ꦒ꦳ꦢ꦳ꦱ꦳ꦯ꦳ꦣ꦳ꦗ꦳ꦔ꦳ꦥ꦳ꦮ꦳ꦑ꦳ꦐ
+h̤a s̤a d̤a t̤a	ꦲ꦳ꦰ꦳ꦝ꦳ꦡ꦳
+# Any letter with cecak telu: U+20DB after it, or ꦳ itself
+k⃛a ṅ⃛a l⃛a ḳ⃛a	ꦏ꦳ꦔ꦳ꦭ꦳ꦑ꦳
 k꦳a	ꦏ꦳
-fa va za xa ʿa	ꦥ꦳ꦮ꦳ꦗ꦳ꦑ꦳ꦔ꦳
 # KAJ's own JGST for rekan (p. 8, Simplified section), where it is not ambiguous
 dzikiṙ	ꦢ꦳ꦶꦏꦶꦂ
 zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
@@ -197,17 +199,17 @@ hambuwaŋ	ꦲꦩ꧀ꦧꦸꦮꦁ
 paněmbaḥ	ꦥꦤꦼꦩ꧀ꦧꦃ
 pañěrat	ꦥꦚꦼꦫꦠ꧀
 # Rekan (p. 68)
-k⃛utbaḥ	ꦏ꦳ꦸꦠ꧀ꦧꦃ
-pak k⃛atib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
-d⃛ikiṙ	ꦢ꦳ꦶꦏꦶꦂ
+ḫutbaḥ	ꦏ꦳ꦸꦠ꧀ꦧꦃ
+pak ḫatib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
+ḏikiṙ	ꦢ꦳ꦶꦏꦶꦂ
 zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
-g⃛afuṙ	ꦒ꦳ꦥ꦳ꦸꦂ
+ġafuṙ	ꦒ꦳ꦥ꦳ꦸꦂ
 faham	ꦥ꦳ꦲꦩ꧀
 vakum	ꦮ꦳ꦏꦸꦩ꧀
-s⃛anawiyaḥ	ꦱ꦳ꦤꦮꦶꦪꦃ
-ṣ⃛abaṙ	ꦰ꦳ꦧꦂ
-ś⃛arat	ꦯ꦳ꦫꦠ꧀
-dh⃛ohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
+ṯanawiyaḥ	ꦱ꦳ꦤꦮꦶꦪꦃ
+s̤abaṙ	ꦰ꦳ꦧꦂ
+šarat	ꦯ꦳ꦫꦠ꧀
+ẓohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
 # Seselan -in- with -an; panambang -a (p. 104)
 kaṇḍa	ꦏꦟ꧀ꦝ
 kaṇḍaha	ꦏꦟ꧀ꦝꦲ
@@ -227,17 +229,17 @@ tinulisan	ꦠꦶꦤꦸꦭꦶꦱꦤ꧀
 karatanan	ꦏꦫꦠꦤꦤ꧀
 tinibanan	ꦠꦶꦤꦶꦧꦤꦤ꧀
 # This transform's choices: numbers, punctuation and the rest, from the PUJL cases
-mak⃛luk	ꦩꦏ꦳꧀ꦭꦸꦏ꧀
+maḫluk	ꦩꦏ꦳꧀ꦭꦸꦏ꧀
 zaman	ꦗ꦳ꦩꦤ꧀
 fikiṙ	ꦥ꦳ꦶꦏꦶꦂ
 vokal	ꦮ꦳ꦺꦴꦏꦭ꧀
 xěnon	ꦑ꦳ꦼꦤꦺꦴꦤ꧀
 quran	ꦐꦸꦫꦤ꧀
-k⃛usus	ꦏ꦳ꦸꦱꦸꦱ꧀
-g⃛ahib	ꦒ꦳ꦲꦶꦧ꧀
-s⃛unami	ꦱ꦳ꦸꦤꦩꦶ
-ṣ⃛alat	ꦰ꦳ꦭꦠ꧀
-h⃛aji	ꦲ꦳ꦗꦶ
+ḫusus	ꦏ꦳ꦸꦱꦸꦱ꧀
+ġahib	ꦒ꦳ꦲꦶꦧ꧀
+ṯunami	ꦱ꦳ꦸꦤꦩꦶ
+s̤alat	ꦰ꦳ꦭꦠ꧀
+h̤aji	ꦲ꦳ꦗꦶ
 jumʿat	ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀
 kaʿbaḥ	ꦏꦔ꦳꧀ꦧꦃ
 ṅajak abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀

@@ -52,38 +52,28 @@ no case); jh and jạ for j̣; ṛě for ṛö. See [Where KAJ disagrees with it
 - **Punctuation** is as in [jv-Java-t-jv-latn](jv-Java-t-jv-latn.md). A comma after a dead
   consonant is dropped, because the pangkon does its work.
 
-## Rekan: an extension
+## Rekan
 
-KAJ's JGST table gives the cecak telu (U+A9B3) no Latin of its own (p. vi). Its rekan table in
-the Simplified section (p. 8) gives each rekan a JGST, in three kinds:
+KAJ's JGST table has no Latin for the cecak telu (p. vi), and its rekan table (p. 8) writes rekan
+with letters JGST already uses: *ḳa* for ꦏ꦳ though ḳ is ꦑ, *g̣a ṣa śa* likewise, *ha* and *tha*
+for ꦲ꦳ and ꦡ꦳. Here rekan are romanized instead by the Arabic letter they write, as in DMG and
+ISO 233. Where DMG has a dot below that JGST already uses (ḥ is wignyan, ṣ ḍ ṭ are ꦰ ꦝ ꦛ), the
+rekan takes two dots below (U+0324) instead. This is not in KAJ.
 
-| Rekan | ꦏ꦳ | ꦒ꦳ | ꦰ꦳ | ꦯ꦳ | ꦲ꦳ | ꦡ꦳ | ꦢ꦳ | ꦗ꦳ | ꦔ꦳ | ꦥ꦳ | ꦮ꦳ | ꦱ꦳ | ꦭ꦳ | ꦣ꦳ | ꦑ꦳ |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| KAJ's JGST (p. 8) | ḳa | g̣a | ṣa | śa | ha | tha | dza | za | ‘a | fa | va | tsa | dla | zha | xa |
-| Here | k⃛a | g⃛a | ṣ⃛a | ś⃛a | h⃛a | th⃛a | d⃛a, dza | j⃛a, za | ṅ⃛a, ‘a | p⃛a, fa | w⃛a, va | s⃛a | l⃛a | dh⃛a, zha | ḳ⃛a, xa |
+| Arabic | خ | غ | ذ | ث | ش | ظ | ز | ع | ح | ص | ض | ط | ق | ف | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| JGST here | ḫ | ġ | ḏ | ṯ | š | ẓ | z | ʿ | h̤ | s̤ | d̤ | t̤ | q | f | v | x |
+| Aksara | ꦏ꦳ | ꦒ꦳ | ꦢ꦳ | ꦱ꦳ | ꦯ꦳ | ꦣ꦳ | ꦗ꦳ | ꦔ꦳ | ꦲ꦳ | ꦰ꦳ | ꦝ꦳ | ꦡ꦳ | ꦐ | ꦥ꦳ | ꦮ꦳ | ꦑ꦳ |
+| PUJL | kh | gh | dz | ts | sy | zh | z | ‘ | ḥ | sh | (dh) | (th) | q | f | v | x |
+| KAJ's JGST (p. 8) | ḳa | g̣a | dza | tsa | śa | zha | za | ‘a | ha | ṣa | dla | tha | qa | fa | va | xa |
 
-- **ḳ g̣ ṣ ś**, the JGST of ꦑ ꦓ ꦰ ꦯ, which KAJ also uses for those letters as murda (p. 5:
-  *ḳaŋjěŋ śunan ḳuduś/* ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀). So in KAJ, *ḳa* is both ꦑ and ꦏ꦳.
-- **ha and tha**, the JGST of ꦲ and ꦡ, so ꦲ꦳ and ꦡ꦳ cannot be told from them.
-- **PUJL digraphs** for the rest. dz, zh, z, f, v, x and ‘ are not otherwise JGST and are read as
-  rekan here. ts and dl are not: they are clusters in Javanese (*ndlosor*), so KAJ's *tsa* and
-  *dla* come out as ꦠ꧀ꦱ and ꦢ꧀ꦭ.
-
-So that every rekan has a spelling of its own, the cecak telu here has a Latin: U+20DB COMBINING
-THREE DOTS ABOVE, written after the letter that bears it. It is not in KAJ. The cecak telu itself,
-꦳, is read the same way. ḳ g̣ ṣ ś ha tha keep the meaning of the JGST table (ꦑ ꦓ ꦰ ꦯ ꦲ ꦡ), and
-jv-Latn-t-jv-latn-m0-jgst writes rekan with U+20DB. The rekan are those of KAJ's tables (pp. 8, 68).
-
-| JGST | k⃛ | g⃛ | d⃛ | j⃛ | p⃛ | w⃛ | s⃛ | ṣ⃛ | ś⃛ | h⃛ | ḍ⃛ | th⃛ | dh⃛ | ḳ⃛ | ṅ⃛ |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Aksara | ꦏ꦳ | ꦒ꦳ | ꦢ꦳ | ꦗ꦳ | ꦥ꦳ | ꦮ꦳ | ꦱ꦳ | ꦰ꦳ | ꦯ꦳ | ꦲ꦳ | ꦝ꦳ | ꦡ꦳ | ꦣ꦳ | ꦑ꦳ | ꦔ꦳ |
-| PUJL | kh | gh | dz | z | f | v | ts | sh | sy | ḥ | (dh) | (th) | zh | x | ‘ |
-
-PUJL writes ض and ط as dh and th, like ꦝ and ꦛ (*afdhal*, *Thalib*, p. 68), so
-jv-Latn-t-jv-latn-m0-jgst cannot tell them apart and writes ḍ, ṭ.
-
-The letters JGST does not otherwise use are rekan with no mark: f ꦥ꦳, v ꦮ꦳, z ꦗ꦳, x ꦑ꦳, and
-‘ain as ʿ, or ‘ ’ ' between letters, or ‘ before one, ꦔ꦳; and KAJ's dz ꦢ꦳ and zh ꦣ꦳.
+- d̤ is ꦝ꦳, the Traditional ض (p. 68). Simplified writes ض as ꦭ꦳ (p. 8); write that l⃛.
+- ‘ain is also read as ‘ ’ ' between letters, or ‘ before one. KAJ's own *dz* and *zh* are read
+  as ḏ and ẓ; its *tsa* and *dla* are clusters in Javanese (*ndlosor*) and are not.
+- Any letter with a cecak telu can still be written with U+20DB COMBINING THREE DOTS ABOVE, or
+  with ꦳ itself, after it: k⃛ ꦏ꦳, l⃛ ꦭ꦳, ḳ⃛ ꦑ꦳.
+- PUJL writes ض and ط as dh and th, like ꦝ and ꦛ (*afdhal*, *Thalib*, p. 68), so
+  jv-Latn-t-jv-latn-m0-jgst cannot tell them apart and writes ḍ, ṭ.
 
 ## Where KAJ disagrees with itself
 
@@ -93,8 +83,8 @@ the other spelling too where it can mean nothing else. Each is listed here to be
 - **ḳ g̣ ṣ ś: murda or rekan?** The JGST table gives them to ꦑ ꦓ ꦰ ꦯ (pp. iii-v), and so do the
   murda examples (p. 5: *ḳaŋjěŋ śunan ḳuduś/* ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀). The rekan table (p. 8)
   gives the same letters to ꦏ꦳ ꦒ꦳ ꦰ꦳ ꦯ꦳ (*ḳutbaḥ*, *g̣afuṙ*, *ṣabaṙ*, *śarat/*), and writes ꦲ꦳
-  and ꦡ꦳ as plain *ha* and *tha*. **Followed:** the table, one letter to one aksara; rekan take
-  U+20DB (above). Settled: JGST's dotted letters are the aspirates, and p. 8 is not followed.
+  and ꦡ꦳ as plain *ha* and *tha*. **Followed:** the table, one letter to one aksara; rekan are
+  romanized by their Arabic letter ([Rekan](#rekan)). Settled: JGST's dotted letters are the aspirates, and p. 8 is not followed.
 - **ꦉꦴ: ṛě or ṛö?** The table prints *ṛě* (p. ii), the Simplified section *ṛö* (p. 7, *ṛöŋö*).
   **Followed:** ṛö, as ꦉ + ꦴ is ṛ + tarung, like ě + tarung = ö, and as the same table writes
   ꦋ *ḷö*. ṛě is read as ṛö. *Check:* p. ii.

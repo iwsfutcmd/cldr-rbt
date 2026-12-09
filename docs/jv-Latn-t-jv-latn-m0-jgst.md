@@ -42,14 +42,14 @@ the JGST that gives it.
 | Cakra, keret, pengkal after a consonant | krasa, prelu, setya | kŕasa, pŕělu, sětỿa | ꦏꦿꦱ, ꦥꦽꦭꦸ, ꦱꦼꦠꦾ | p. 85 |
 | re, le: pa cerek, nga lelet; pasangan la + pepet after a consonant in a word | resik, lenga, klebu | ṛsik, ḷṅa, klěbu | ꦉꦱꦶꦏ꧀, ꦊꦔ, ꦏ꧀ꦭꦼꦧꦸ | pp. 67, 86, 97 |
 | Three tiers only over la, wa, cakra, keret, pengkal, or beside pasangan ha sa pa; else pangkon | mènèk klapa, nulis status | ménék klapa, nulis status | ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ, ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀ | p. 126 |
-| Rekan: cecak telu as U+20DB | khutbah, syarat, zaman | k⃛utbaḥ, ś⃛arat, zaman | ꦏ꦳ꦸꦠ꧀ꦧꦃ, ꦯ꦳ꦫꦠ꧀, ꦗ꦳ꦩꦤ꧀ | p. 68 |
+| Rekan, by their Arabic letter | khutbah, syarat, shalat, zaman | ḫutbaḥ, šarat, s̤alat, zaman | ꦏ꦳ꦸꦠ꧀ꦧꦃ, ꦯ꦳ꦫꦠ꧀, ꦰ꦳ꦭꦠ꧀, ꦗ꦳ꦩꦤ꧀ | p. 68 |
 
 An example of the third-tier rule: *pelabuhan Gdansk* gives *pělabuhan/ gdanṣk*, because the ga
 of *Gdansk* would sit under the pasangan of *-han* with da under it.
 
-Rekan come from kh gh dz z zh ts sh sy f v x q, ḥ, and ‘ain (ʿ, or ‘ ’ ' between letters):
-k⃛ g⃛ d⃛ z dh⃛ s⃛ ṣ⃛ ś⃛ f v x q h⃛ ʿ. JGST keeps f v z x q ʿ as they are. The
-[JGST doc](jv-Java-t-jv-latn-m0-jgst.md#rekan-an-extension) explains the three dots.
+Rekan come from kh gh dz zh ts sy sh ḥ z f v x q and ‘ain (ʿ, or ‘ ’ ' between letters):
+ḫ ġ ḏ ẓ ṯ š s̤ h̤ z f v x q ʿ. The [JGST doc](jv-Java-t-jv-latn-m0-jgst.md#rekan) explains
+the letters.
 
 ## What it cannot know
 

@@ -163,17 +163,17 @@ mbuwang	hambuwaŋ
 panembah	paněmbaḥ
 panyerat	pañěrat
 # Rekan (p. 68)
-khutbah	k⃛utbaḥ
-pak Khatib	pak k⃛atib
-dzikir	d⃛ikiṙ
+khutbah	ḫutbaḥ
+pak Khatib	pak ḫatib
+dzikir	ḏikiṙ
 zamzam	zamzam
-ghafur	g⃛afuṙ
+ghafur	ġafuṙ
 faham	faham
 vakum	vakum
-tsanawiyah	s⃛anawiyaḥ
-shabar	ṣ⃛abaṙ
-syarat	ś⃛arat
-zhohir	dh⃛ohiṙ
+tsanawiyah	ṯanawiyaḥ
+shabar	s̤abaṙ
+syarat	šarat
+zhohir	ẓohiṙ
 # Seselan -in- with -an; panambang -a (p. 104)
 kandha	kaṇḍa
 kandhaa	kaṇḍaha
@@ -193,17 +193,17 @@ tinulisan	tinulisan
 karatanan	karatanan
 tinibanan	tinibanan
 # Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
-makhluk	mak⃛luk
+makhluk	maḫluk
 zaman	zaman
 fikir	fikiṙ
 vokal	vokal
 xenon	xěnon
 quran	quran
-khusus	k⃛usus
-ghaib	g⃛ahib
-tsunami	s⃛unami
-Shalat	ṣ⃛alat
-ḥaji	h⃛aji
+khusus	ḫusus
+ghaib	ġahib
+tsunami	ṯunami
+Shalat	s̤alat
+ḥaji	h̤aji
 Jum'at	jumʿat
 Ka‘bah	kaʿbaḥ
 # Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise

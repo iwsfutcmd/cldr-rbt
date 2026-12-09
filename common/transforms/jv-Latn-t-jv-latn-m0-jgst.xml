@@ -52,9 +52,9 @@ For terms of use, see http://www.unicode.org/copyright.html
 #   pangkon (/) instead of a third tier, unless the bottom is la, wa,
 #   cakra, keret or pengkal or the middle is a pasangan written beside
 #   the line, ha sa pa (KAJ p. 126): pelabuhan Gdansk → pělabuhan/ gdansk
-#   rekan with a combining three dots above, the cecak telu (KAJ p. 82):
-#       kh k⃛, gh g⃛, dz d⃛, ts s⃛, sh ṣ⃛, sy ś⃛, zh dh⃛, ḥ h⃛; f v z x
-#       and ‘ain ʿ stay
+#   rekan by the Arabic letter they write (KAJ p. 68; see the JGST
+#   transform): kh ḫ, gh ġ, dz ḏ, ts ṯ, sy š, zh ẓ, sh s̤, ḥ h̤; f v z x
+#   q and ‘ain ʿ stay
 #
 # What the Latin does not say, and what the transform does instead:
 #   - Aksara swara for names and loanwords: a capitalized word that
@@ -220,14 +220,14 @@ D → ḍ ;
 T → ṭ ;
 X → c \u0323 ;
 W → j \u0323 ;
-K → k \u20DB ;
-G → g \u20DB ;
-J → d \u20DB ;
-Q → d h \u20DB ;
-C → s \u20DB ;
-S → ṣ \u20DB ;
-Z → ś \u20DB ;
-H → h \u20DB ;
+K → h \u032E ;                   # ḫ
+G → g \u0307 ;                   # ġ
+J → d \u0331 ;                   # ḏ
+Q → z \u0323 ;                   # ẓ
+C → t \u0331 ;                   # ṯ
+S → s \u0324 ;                   # s̤
+Z → s \u030C ;                   # š
+H → h \u0324 ;                   # h̤
 
 :: NFC ;
 			]]></tRule>

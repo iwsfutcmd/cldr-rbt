@@ -45,17 +45,16 @@ For terms of use, see http://www.unicode.org/copyright.html
 # visible pangkon before a letter, written /, gets ZWNJ so that fonts do
 # not make a pasangan of what follows.
 #
-# Rekan: KAJ's JGST (p. 8) writes some with the JGST of a murda or
-# mahaprana letter (ḳa ꦏ꦳, g̣a ꦒ꦳, ṣa ꦰ꦳, śa ꦯ꦳), ha ꦲ꦳ and tha ꦡ꦳ like
-# ha and tha, and the rest as in PUJL. ḳ g̣ ṣ ś ha tha keep their
-# meaning from the JGST table here (ꦑ ꦓ ꦰ ꦯ ꦲ ꦡ, as in the murda
-# examples on p. 5); dz zh and KAJ's z f v x ‘ are read as rekan. Here a
-# combining three dots above (U+20DB, or the cecak telu ꦳ itself) after
-# the letter writes it: k⃛ ꦏ꦳, g⃛ ꦒ꦳, d⃛ ꦢ꦳, j⃛ ꦗ꦳, p⃛ ꦥ꦳, w⃛ ꦮ꦳,
-# s⃛ ꦱ꦳, ṣ⃛ ꦰ꦳, ś⃛ ꦯ꦳, h⃛ ꦲ꦳, ḍ⃛ ꦝ꦳, th⃛ ꦡ꦳, dh⃛ ꦣ꦳, ḳ⃛ ꦑ꦳, ṅ⃛ ꦔ꦳.
-# Letters JGST does not otherwise use are rekan too: f ꦥ꦳, v ꦮ꦳,
-# z ꦗ꦳, x ꦑ꦳, and ‘ain ʿ (or ‘ ’ ' between letters, or ‘ before one)
-# ꦔ꦳; KAJ's dz ꦢ꦳ and zh ꦣ꦳ too.
+# Rekan are romanized by the Arabic letter they write, as in DMG and
+# ISO 233: ḫ ꦏ꦳, ġ ꦒ꦳, ḏ ꦢ꦳, ṯ ꦱ꦳, š ꦯ꦳, ẓ ꦣ꦳, z ꦗ꦳, ʿ ꦔ꦳, and f ꦥ꦳,
+# v ꦮ꦳, x ꦑ꦳, q ꦐ. Where DMG has a dot below that JGST already uses
+# (ḥ wignyan, ṣ ꦰ, ḍ ꦝ, ṭ ꦛ), the rekan takes two dots below: h̤ ꦲ꦳
+# (ح), s̤ ꦰ꦳ (ص), d̤ ꦝ꦳ (ض), t̤ ꦡ꦳ (ط). ‘ain is also ‘ ’ ' between
+# letters, or ‘ before one.
+# KAJ's JGST for rekan (p. 8) reuses ḳ g̣ ṣ ś, which are the aspirates
+# ꦑ ꦓ ꦰ ꦯ here as in its table (pp. iii-v); its dz and zh are read as
+# ḏ and ẓ. Any other letter + cecak telu can be written with U+20DB
+# COMBINING THREE DOTS ABOVE, or with ꦳ itself, after the letter.
 #
 # Also accepted: è for é, e ĕ ə for ě, ā ī ū as precomposed or not,
 # capitals (aksara has no case).
@@ -113,7 +112,17 @@ $num = [0-9 ꧈ ꧇] ;
 # 3. Consonants and the signs that are not vowels
 ######################################################################
 
-d z → ꦢ꦳ ;                         # KAJ's rekan dza, zha (p. 8)
+h \u032E → ꦏ꦳ ;                     # ḫ خ
+g \u0307 → ꦒ꦳ ;                     # ġ غ
+d \u0331 → ꦢ꦳ ;                     # ḏ ذ
+t \u0331 → ꦱ꦳ ;                     # ṯ ث
+s \u030C → ꦯ꦳ ;                     # š ش
+z \u0323 → ꦣ꦳ ;                     # ẓ ظ
+h \u0324 → ꦲ꦳ ;                     # h̤ ح
+s \u0324 → ꦰ꦳ ;                     # s̤ ص
+d \u0324 → ꦝ꦳ ;                     # d̤ ض (Traditional, p. 68)
+t \u0324 → ꦡ꦳ ;                     # t̤ ط
+d z → ꦢ꦳ ;                         # KAJ's dza, zha (p. 8)
 z h → ꦣ꦳ ;
 k \u0323 → ꦑ ;
 k → ꦏ ;
