@@ -7,6 +7,11 @@ they can be copied across as they are.
 | Transform | From → to | Orthography | Notes |
 |---|---|---|---|
 | `jv-Java-t-jv-latn` | Javanese in Latin → aksara Jawa | Tata Tulis Aksara Jawa, Simplified (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn.md) |
+| `jv-Latn-t-jv-latn-m0-jgst` | Javanese in Latin (PUJL) → JGST | Tata Tulis Aksara Jawa, Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-latn-m0-jgst.md) |
+| `jv-Java-t-jv-latn-m0-jgst` | JGST → aksara Jawa | JGST, letter for letter (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn-m0-jgst.md) |
+
+For Traditional aksara from everyday Latin, chain the last two:
+`jv-Latn-t-jv-latn-m0-jgst; jv-Java-t-jv-latn-m0-jgst`.
 
 ## Layout
 
@@ -25,3 +30,14 @@ python3 tools/test_transforms.py jv-Java-t-jv-latn
 ```
 
 In a CLDR checkout, after copying the files in, CLDR's own `TestTransforms` runs the same data.
+
+## Upstreaming
+
+`m0-jgst` names the Javanese General System of Transliteration, which CLDR does not have yet. It
+goes into `common/bcp47/transform.xml` with the transforms:
+
+```xml
+<type name="jgst" description="Javanese General System of Transliteration (Kongres Aksara Jawa I, 2021)" since="49"/>
+```
+
+(`since` is the CLDR release that takes it.)

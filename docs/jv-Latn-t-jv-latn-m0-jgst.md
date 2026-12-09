@@ -1,0 +1,89 @@
+# jv-Latn-t-jv-latn-m0-jgst: Javanese, PUJL → JGST (Traditional)
+
+Converts Javanese in everyday Latin (PUJL) into JGST, the letter-for-letter Latin of
+*Tata Tulis Aksara Jawa*. It spells as KAJ's **Traditional** (*tradisional*) system does, so the
+JGST shows every choice that system makes. [jv-Java-t-jv-latn-m0-jgst](jv-Java-t-jv-latn-m0-jgst.md)
+then writes it in aksara. Chained, they turn everyday Latin into Traditional aksara:
+
+```
+jv-Latn-t-jv-latn-m0-jgst ; jv-Java-t-jv-latn-m0-jgst
+```
+
+*bangkit* → *baṅkit* → ꦧꦔ꧀ꦏꦶꦠ꧀, *karsa* → *kaṙṣa* → ꦏꦂꦰ, *kanthil* → *kaṇṭil* → ꦏꦟ꧀ꦛꦶꦭ꧀.
+
+For the Simplified system, use [jv-Java-t-jv-latn](jv-Java-t-jv-latn.md).
+
+## Source
+
+Tim Kongres Aksara Jawa I Yogyakarta. *Tata Tulis Aksara Jawa: Simplified dan Tradisional*.
+Yogyakarta: Dinas Kebudayaan (Kundha Kabudayan) DIY, 2021 (KAJ): its Traditional system and BAB II.
+Page numbers below are KAJ's printed pages. KAJ prints
+Traditional examples in aksara and PUJL, not JGST. The test data has 158 of them, and the chain of
+the two transforms gives KAJ's own aksara for each, as checked on page images. The expected JGST is
+the JGST that gives it.
+
+## What it does
+
+| | PUJL | JGST | Aksara | KAJ |
+|---|---|---|---|---|
+| Wignyan only at the end of a word; inside one, ha takes a pasangan | gajah, mahkota | gajaḥ, mahkota | ꦒꦗꦃ, ꦩꦲ꧀ꦏꦺꦴꦠ | p. 84 |
+| Cecak only at the end of a word | kacang, bangkit | kacaŋ, baṅkit | ꦏꦕꦁ, ꦧꦔ꧀ꦏꦶꦠ꧀ | p. 85 |
+| Layar inside a word: the next letter doubled… | karma, parkir, perlu | kaṙmma, paṙkkiṙ, pěṙllu | ꦏꦂꦩ꧀ꦩ, ꦥꦂꦏ꧀ꦏꦶꦂ, ꦥꦼꦂꦭ꧀ꦭꦸ | pp. 84, 98 |
+| …or mahaprana: sa → ṣa, na → ṇa, ya → ya with pengkal | karsa, warna, sakarya | kaṙṣa, waṙṇa, sakaṙyỿa | ꦏꦂꦰ, ꦮꦂꦟ, ꦱꦏꦂꦪꦾ | pp. 70, 84, 97 |
+| …but not before ha, nga, nya, or closing a word | dirham, kernya, smart | diṙham, kěṙña, smaṙt | ꦢꦶꦂꦲꦩ꧀, ꦏꦼꦂꦚ, ꦱ꧀ꦩꦂꦠ꧀ | pp. 84, 127 |
+| n before c j → ña; before ṭ ḍ (PUJL th dh) → ṇa | kanca, kendhil | kañca, kěṇḍil | ꦏꦚ꧀ꦕ, ꦏꦼꦟ꧀ꦝꦶꦭ꧀ | pp. 98, 128 |
+| s before c j → śa; before ṭ ḍ k → ṣa | pascima, pesthi, miskin | paścima, pěṣṭi, miṣkin | ꦥꦯ꧀ꦕꦶꦩ, ꦥꦼꦰ꧀ꦛꦶ, ꦩꦶꦰ꧀ꦏꦶꦤ꧀ | pp. 125, 128-129 |
+| k + s in a word → kṣa; across words, plain | paksa, Pak Salim | pakṣa, pak salim | ꦥꦏ꧀ꦰ, ꦥꦏ꧀ꦱꦭꦶꦩ꧀ | pp. 126, 129 |
+| PUJL dh th are ḍa ṭa (ꦝ ꦛ), not dha tha (ꦣ ꦡ) | dhuwit, thithik | ḍuwit, ṭiṭik | ꦝꦸꦮꦶꦠ꧀, ꦛꦶꦛꦶꦏ꧀ | p. 129 |
+| ha starting a word, and between a, o and a vowel | ana, taun, hoaks | hana, tahun, hohakṣ | ꦲꦤ, ꦠꦲꦸꦤ꧀, ꦲꦺꦴꦲꦏ꧀ꦰ꧀ | pp. 124-127 |
+| ya after i e é, wa after u | biologi, buat | biyologi, buwat | ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ, ꦧꦸꦮꦠ꧀ | p. 128 |
+| A nasal prefix that does not fuse takes ha | ndadi, mbuwang | handadi, hambuwaŋ | ꦲꦤ꧀ꦢꦢꦶ, ꦲꦩ꧀ꦧꦸꦮꦁ | p. 101 |
+| eu is pepet with tarung | reungeu | ṛöṅö | ꦉꦴꦔꦼꦴ | p. 67 |
+| Cakra, keret, pengkal after a consonant | krasa, prelu, setya | kŕasa, pŕělu, sětỿa | ꦏꦿꦱ, ꦥꦽꦭꦸ, ꦱꦼꦠꦾ | p. 85 |
+| re, le: pa cerek, nga lelet; pasangan la + pepet after a consonant in a word | resik, lenga, klebu | ṛsik, ḷṅa, klěbu | ꦉꦱꦶꦏ꧀, ꦊꦔ, ꦏ꧀ꦭꦼꦧꦸ | pp. 67, 86, 97 |
+| Three tiers only over la, wa, cakra, keret, pengkal, or beside pasangan ha sa pa; else pangkon | mènèk klapa, nulis status | ménék klapa, nulis status | ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ, ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀ | p. 126 |
+| Rekan: cecak telu as U+20DB | khutbah, syarat, zaman | k⃛utbaḥ, ś⃛arat, zaman | ꦏ꦳ꦸꦠ꧀ꦧꦃ, ꦯ꦳ꦫꦠ꧀, ꦗ꦳ꦩꦤ꧀ | p. 68 |
+
+An example of the third-tier rule: *pelabuhan Gdansk* gives *pělabuhan/ gdanṣk*, because the ga
+of *Gdansk* would sit under the pasangan of *-han* with da under it.
+
+Rekan come from kh gh dz z zh ts sh sy f v x q, ḥ, and ‘ain (ʿ, or ‘ ’ ' between letters):
+k⃛ g⃛ d⃛ z dh⃛ s⃛ ṣ⃛ ś⃛ f v x q h⃛ ʿ. JGST keeps f v z x q ʿ as they are. The
+[JGST doc](jv-Java-t-jv-latn-m0-jgst.md#rekan-an-extension) explains the three dots.
+
+## What it cannot know
+
+- **Swara.** KAJ writes the vowel-initial syllables of names and loanwords with aksara swara
+  (*Abdul*, *impor*, *aurat*) and those of native words with ha. As in jv-Java-t-jv-latn, a
+  vowel-initial word that is capitalized and comes after another word, a comma or a hyphen begins
+  with swara, which is a bare vowel in JGST. Ai and Au there are the swara ai and au, ꜽ and ꜷ.
+  Every other vowel starting a word gets ha.
+- **Roots and affixes.** KAJ states the assimilation rules for roots (*tembung lingga*) and
+  prefixed words. Here they apply wherever the letters meet in a word.
+- **Etymology.** Murda, dirgha (ā ī ū) and mahaprana letters that come from Sanskrit (*dharma*
+  with ꦣ) are not marked in PUJL. Neither are ض and ط, which PUJL writes dh and th (p. 68).
+
+## Where KAJ disagrees with itself
+
+- *kandha* is ꦏꦤ꧀ꦝ on p. 98, with na, beside *tandha* ꦠꦟ꧀ꦝ and *randha* ꦫꦟ꧀ꦝ in the same
+  table, and against rule k (p. 128). This transform writes ꦟ.
+- *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84. This
+  transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
+
+## Not the same as the Simplified transform
+
+- The layar rule (p. 84) applies to every word, loans and names included: *kertas* →
+  *kěṙttas* ꦏꦼꦂꦠ꧀ꦠꦱ꧀. Simplified writes ꦏꦼꦂꦠꦱ꧀.
+- Two a's take panglancar ha (*lungaa* ꦭꦸꦔꦲ, p. 127). Simplified writes swara a (*maaf* ꦩꦄꦥ꦳꧀).
+- An o before a vowel takes ha (*hoaks*, p. 127). Simplified writes wa.
+- A nasal or s before a pasangan of another class, and ks in a word: see the table above.
+  Simplified keeps na and sa there (*kanca* ꦏꦤ꧀ꦕ, *paksa* ꦥꦏ꧀ꦱ).
+- Medial h and ng take a pasangan, where Simplified writes wignyan and cecak (*mahkota*
+  ꦩꦃꦏꦺꦴꦠ, *bangkit* ꦧꦁꦏꦶꦠ꧀).
+
+## Output conventions
+
+- JGST is written in lowercase, in NFC.
+- Spaces, hyphens, digits and punctuation pass through. jv-Java-t-jv-latn-m0-jgst handles them.
+- Abbreviations with a full stop are spelled as syllables, as in jv-Java-t-jv-latn:
+  *R.M.* → *ra,ma,*.

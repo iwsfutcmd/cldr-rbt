@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE supplementalData SYSTEM "../../common/dtd/ldmlSupplemental.dtd">
+<!--
+Copyright © 1991-2026 Unicode, Inc.
+CLDR data files are interpreted according to the LDML specification (http://unicode.org/reports/tr35/)
+For terms of use, see http://www.unicode.org/copyright.html
+-->
+<supplementalData>
+	<version number="$Revision$"/>
+	<transforms>
+		<transform source="jv_Latn" target="jv_Java" variant="JGST" direction="forward" draft="contributed" alias="jv-Java-t-jv-latn-m0-jgst">
+		<!-- The transform described in prose:
+		  Javanese in the Javanese General System of Transliteration (JGST), the
+		  letter-for-letter Latin of Tata Tulis Aksara Jawa (Kongres Aksara Jawa I,
+		  Yogyakarta, 2021), to Javanese script (aksara Jawa).
+		-->
+			<tRule><![CDATA[
+#
+# Javanese: JGST Latin → Javanese script (jv-Latn/JGST → jv-Java)
+#
+# Input is the Javanese General System of Transliteration (JGST), the
+# letter-for-letter Latin of Tata Tulis Aksara Jawa: Simplified dan
+# Tradisional (Kongres Aksara Jawa I, Yogyakarta, 2021), pp. ii-ix.
+# Every aksara has its own Latin, so this transform makes no spelling
+# choices: it writes what the JGST says. jv-Latn-t-jv-latn-m0-jgst
+# makes JGST from everyday Latin (PUJL) in KAJ's Traditional system.
+#
+#   consonants  k ḳ q g g̣ ṅ c c̣ j jh/jạ jñ ñ ṭ ṭh ḍ ḍh ṇ t th d dh n
+#               p p̣ b ḅ m y r ṟ l w ś ṣ s h
+#                 ꦏ ꦑ ꦐ ꦒ ꦓ ꦔ ꦕ ꦖ ꦗ ꦙ ꦘ ꦚ ꦛ ꦜ ꦝ ꦞ ꦟ ꦠ ꦡ ꦢ ꦣ ꦤ
+#                 ꦥ ꦦ ꦧ ꦨ ꦩ ꦪ ꦫ ꦬ ꦭ ꦮ ꦯ ꦰ ꦱ ꦲ
+#   medials     ŕ cakra ꦿ, ŕě keret ꦽ, ỿ pengkal ꦾ
+#   vowels      a ā i ī u ū é ꜽ o õ ꜹ ã ě ö: after a consonant the
+#               sandhangan (ꦴ ꦶ ꦷ ꦸ ꦹ ꦺ ꦻ ꦺꦴ ꦺꦵ ꦻꦴ ꦻꦵ ꦼ ꦼꦴ), anywhere
+#               else aksara swara (ꦄ ꦄꦴ ꦆ ꦇ ꦈ ꦈꦴ ꦌ ꦍ ꦎ … ꦄꦼ)
+#   swara only  ṛ ꦉ, ṛö ꦉꦴ, ḷ ꦊ, ḷö ꦋ, ꜷ ꦎꦴ
+#   finals      ṙ (ṝ) layar ꦂ, ŋ cecak ꦁ, ḥ wignyan ꦃ, ṃ candrabindu ꦀ
+#   pangkon     / : bapak/ hibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ
+#   punctuation , ꧈  . ꧉  : and quotation marks ꧇; 2 after a letter is
+#               pangrangkep ꧏ; numbers are Javanese digits in pada pangkat
+#
+# A consonant with no vowel takes the next consonant or swara as its
+# pasangan, in a word or across a space (KAJ writes no spaces): JGST has
+# no other way to say it. Before anything else it takes pangkon. A
+# visible pangkon before a letter, written /, gets ZWNJ so that fonts do
+# not make a pasangan of what follows.
+#
+# Rekan: KAJ's JGST writes them with the letter that carries the cecak
+# telu (kha as ḳa, sya as śa), which loses the difference. Here a
+# combining three dots above (U+20DB, or the cecak telu ꦳ itself) after
+# the letter writes it: k⃛ ꦏ꦳, g⃛ ꦒ꦳, d⃛ ꦢ꦳, j⃛ ꦗ꦳, p⃛ ꦥ꦳, w⃛ ꦮ꦳,
+# s⃛ ꦱ꦳, ṣ⃛ ꦰ꦳, ś⃛ ꦯ꦳, h⃛ ꦲ꦳, ḍ⃛ ꦝ꦳, th⃛ ꦡ꦳, dh⃛ ꦣ꦳, ḳ⃛ ꦑ꦳, ṅ⃛ ꦔ꦳.
+# Letters JGST does not otherwise use are rekan too: f ꦥ꦳, v ꦮ꦳,
+# z ꦗ꦳, x ꦑ꦳, and ‘ain ʿ (or ‘ ’ ' between letters) ꦔ꦳.
+#
+# Also accepted: è for é, e ĕ ə for ě, ā ī ū as precomposed or not,
+# capitals (aksara has no case).
+#
+
+:: [[:Latin:][:Common:][:Inherited:][:Javanese:]] ;
+
+:: NFD ;
+:: Lower ;
+
+######################################################################
+# 1. Spelling variants
+######################################################################
+
+e \u0300 → e \u0301 ;            # è = é
+e \u0306 → e \u030C ;            # ĕ = ě
+ə → e \u030C ;
+꦳ → \u20DB ;                # cecak telu typed in the Latin
+[:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;
+
+$hyphen = [\- ‐ ‑] ;
+[:L:] [:M:]* { $hyphen } [:L:] → ' ' ;
+
+[“ ” „ \" « »] → '"' ;
+
+:: Null ;
+
+',' [:Zs:]* '"' → '"' ;
+'"' [:Zs:]* ',' → '"' ;
+([. ? !]) '"' → '"' $1 ;
+
+######################################################################
+# 2. Numbers (KAJ pp. 27-28, 87-89). 2 after a letter is pangrangkep
+#    (KAJ p. 95): pirang2 → ꦥꦶꦫꦁꧏ
+######################################################################
+
+[[:L:][:M:]] { 2 } [^0-9] → ꧏ ;
+[0-9] { [. ,] } [0-9] [0-9] [0-9] [^0-9] → ;    # thousands: 10.000
+[0-9] { [. , \:] } [0-9] → ꧈ ;          # decimals, times: 0,5
+
+:: Null ;
+
+$num = [0-9 ꧈ ꧇] ;
+[^$num] { ([0-9]) → ꧇ | $1 ;
+([0-9]) } [^0-9 ꧈] → $1 ꧇ ;
+
+:: Null ;
+
+0 → ꧐ ; 1 → ꧑ ; 2 → ꧒ ; 3 → ꧓ ; 4 → ꧔ ;
+5 → ꧕ ; 6 → ꧖ ; 7 → ꧗ ; 8 → ꧘ ; 9 → ꧙ ;
+꧇ { ',' → ;
+
+######################################################################
+# 3. Consonants and the signs that are not vowels
+######################################################################
+
+k \u0323 → ꦑ ;
+k → ꦏ ;
+q → ꦐ ;
+g \u0323 → ꦓ ;
+g → ꦒ ;
+n \u0307 → ꦔ ;
+c \u0323 → ꦖ ;
+c → ꦕ ;
+j n \u0303 → ꦘ ;
+j h → ꦙ ;
+j a \u0323 → ꦙ a ;                 # KAJ's jạ
+j → ꦗ ;
+n \u0303 → ꦚ ;
+t \u0323 h → ꦜ ;
+t \u0323 → ꦛ ;
+d \u0323 h → ꦞ ;
+d \u0323 → ꦝ ;
+n \u0323 → ꦟ ;
+t h → ꦡ ;
+t → ꦠ ;
+d h → ꦣ ;
+d → ꦢ ;
+n → ꦤ ;
+p \u0323 → ꦦ ;
+p → ꦥ ;
+b \u0323 → ꦨ ;
+b → ꦧ ;
+m \u0323 → ꦀ ;
+m → ꦩ ;
+ỿ → ꦾ ;
+y → ꦪ ;
+r \u0301 e \u030C → ꦽ ;
+r \u0301 → ꦿ ;
+r \u0323 \u0304 → ꦂ ;              # ṝ
+r \u0323 [o e] [\u0308 \u030C] → ꦉꦴ ;   # ṛö (KAJ p. 7; p. vi prints ṛě)
+r \u0323 → ꦉ ;
+r \u0307 → ꦂ ;
+r \u0331 → ꦬ ;
+r → ꦫ ;
+l \u0323 o \u0308 → ꦋ ;
+l \u0323 → ꦊ ;
+l → ꦭ ;
+w → ꦮ ;
+s \u0301 → ꦯ ;
+s \u0323 → ꦰ ;
+s → ꦱ ;
+h \u0323 → ꦃ ;
+h → ꦲ ;
+ŋ → ꦁ ;
+f → ꦥ꦳ ;
+v → ꦮ꦳ ;
+z → ꦗ꦳ ;
+x → ꦑ꦳ ;
+ʿ → ꦔ꦳ ;
+\u20DB → ꦳ ;
+
+:: Null ;
+
+######################################################################
+# 4. Pangkon and pasangan. Vowels are still Latin, so a consonant right
+#    before one is in its syllable.
+######################################################################
+
+$C = [ꦏ-ꦲ] ;
+$K = [$C ꦳ ꦿ ꦾ] ;
+$S = [ꦄ-ꦎ] ;
+$V = [a e i o u ꜽ ꜷ ꜹ] ;
+$sp = [:Zs:] ;
+
+$K { '/' } $sp* [$C $S $V] → ꧀ \u200C ;
+$K { '/' → ꧀ ;
+($K) } [꦳ ꦿ ꦾ ꦽ $V '/'] → $1 ;
+($K) } $sp* [$C $S $V] → $1 ꧀ ;          # pasangan, in a word or across
+($K) → $1 ꧀ ;                            # before punctuation, digits, the end
+
+:: Null ;
+
+######################################################################
+# 5. Aksara swara: a vowel with no consonant right before it
+######################################################################
+
+$K { ([a e i o u ꜽ ꜷ ꜹ]) → $1 ;
+a \u0304 → ꦄꦴ ;
+a [\u0303 \u0323]? → ꦄ ;
+i \u0304 → ꦇ ;
+i → ꦆ ;
+u \u0304 → ꦈꦴ ;
+u → ꦈ ;
+e \u0301 → ꦌ ;
+o \u0308 → ꦄꦼꦴ ;
+e \u030C? → ꦄꦼ ;                         # KAJ p. 7
+o \u0303? → ꦎ ;
+ꜽ → ꦍ ;
+[ꜷ ꜹ] → ꦎꦴ ;
+
+:: Null ;
+
+######################################################################
+# 6. Sandhangan, and no spaces between words
+######################################################################
+
+a \u0304 → ꦴ ;
+a \u0303 → ꦻꦵ ;
+a → ;
+i \u0304 → ꦷ ;
+i → ꦶ ;
+u \u0304 → ꦹ ;
+u → ꦸ ;
+e \u0301 → ꦺ ;
+e \u030C? → ꦼ ;
+o \u0308 → ꦼꦴ ;
+o \u0303 → ꦺꦵ ;
+o → ꦺꦴ ;
+ꜽ → ꦻ ;
+[ꜷ ꜹ] → ꦻꦴ ;
+
+[[:L:][:M:]\u200C] { [:Zs:]+ } [:L:] → ;
+
+:: Null ;
+
+######################################################################
+# 7. Punctuation (KAJ pp. 24, 90-95)
+######################################################################
+
+# Pangkon does the work of pada lingsa: bapak, hibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ
+꧀ { ',' [:Zs:]* } [ꦄ-ꦲ] → \u200C ;
+꧀ \u200C? { ',' [:Zs:]* → ;
+꧀ { [. ? !] → ꧈ ;
+[, ;] → ꧈ ;
+[. ? !] → ꧉ ;
+[\: \"] → ꧇ ;
+
+:: NFC ;
+			]]></tRule>
+		</transform>
+	</transforms>
+</supplementalData>

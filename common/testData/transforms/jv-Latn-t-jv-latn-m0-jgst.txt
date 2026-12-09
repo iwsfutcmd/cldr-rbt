@@ -1,0 +1,217 @@
+# jv-Latn-t-jv-latn-m0-jgst: Latin Javanese (PUJL) → JGST, in the Traditional system
+# Orthography: Tata Tulis Aksara Jawa, Traditional (Kongres Aksara Jawa I, 2021); "p. n" is its printed page.
+# KAJ prints aksara, not JGST: the JGST expected for its examples is the one whose aksara
+# (jv-Java-t-jv-latn-m0-jgst) is KAJ's own, checked on page images. Groups with no page are this
+# transform's own choices; see docs/jv-Latn-t-jv-latn-m0-jgst.md.
+# Wignyan and layar inside a word (p. 84)
+gajah	gajaḥ
+mahkota	mahkota
+sawah	sawaḥ
+brahmana	bŕahmana
+omah	homaḥ
+bahtera	bahtěra
+karsa	kaṙṣa
+dirham	diṙham
+karma	kaṙmma
+parngat	paṙṅat
+parkir	paṙkkiṙ
+kernya	kěṙña
+# Cecak inside a word, pangkon, cakra, keret, pengkal (p. 85)
+kacang	kacaŋ
+bangkit	baṅkit
+bawang	bawaŋ
+pangkur	paṅkuṙ
+lawang	lawaŋ
+kanggo	kaṅgo
+bapak	bapak
+bapak, ibu	bapak, hibu
+bapak.	bapak.
+krasa	kŕasa
+prelu	pŕělu
+setya	sětỿa
+# Pa cerek, nga lelet, swara dirgha (p. 67)
+resik-resik	ṛsik-ṛsik
+legeg-legeg	ḷgěg-ḷgěg
+reungeu	ṛöṅö
+heleu	hěḷö
+# Taling tarung, wanda sigeg (p. 70)
+nangka	naṅka
+kanca	kañca
+tangga	taṅga
+sakarya	sakaṙyỿa
+anak	hanak
+sigar	sigaṙ
+dal	dal
+panah	panaḥ
+pang	paŋ
+# Kata dasar (p. 97)
+massa	massa
+banyu	bañu
+lenga	ḷṅa
+prahara	pŕahara
+baé	bahé
+punika	punika
+warna	waṙṇa
+perlu	pěṙllu
+makaten	makatěn
+# Kata dasar: nasal before a pasangan (p. 98)
+tampa	tampa
+tandha	taṇḍa
+randha	raṇḍa
+rangka	raṅka
+ramba	ramba
+sangga	saṅga
+# Ha; nasal and s before a pasangan of another class (p. 125)
+pisahan	pisahan
+taun	tahun
+saha	saha
+paugeran	pahugěran
+wahana	wahana
+maido	mahido
+mangkat	maṅkat
+inggih	hiṅgiḥ
+anggo	haṅgo
+unggul	huṅgul
+pancal	pañcal
+anjlog	hañjlog
+mancur	mañcuṙ
+mesjid	měśjid
+pascima	paścima
+unjuk	huñjuk
+kanthong	kaṇṭoŋ
+pandhèrèk	paṇḍérék
+kanthil	kaṇṭil
+rendhang	ṛṇḍaŋ
+mundhak	muṇḍak
+pesthi	pěṣṭi
+randhu	raṇḍu
+susdhuk	suṣḍuk
+# Dental class; kṣa in a word, ksa across words; three tiers (p. 126)
+anteb	hantěb
+èstu	héstu
+anteng	hantěŋ
+mustika	mustika
+andum	handum
+kasdu	kasdu
+peksa	pěkṣa
+paksi	pakṣi
+bakso	bakṣo
+Pak Salim	pak salim
+Pak Sigit	pak sigit
+tumbas susu	tumbas susu
+anak kyai	hanak kỿahi
+mènèk klapa	ménék klapa
+liwat kreteg	liwat kŕětěg
+mangan kwèni	maṅan kwéni
+nulis status	nulis status
+jurusan psikologi	jurusan psikologi
+# Rangkep sigeg; ya and wa with pangkon; panglancar ha (p. 127)
+smart	smaṙt
+hoaks	hohakṣ
+mènstruasi	ménstŕuwasi
+taktik dan strategi	taktik dan stŕatěgi
+boy	boy
+wow	wow
+joyko	joyko
+royko	royko
+réynaldi	réynaldi
+lungaa	luṅaha
+macaa	macaha
+gawaa	gawaha
+jagaa	jagaha
+Zaénal	zahénal
+baik	bahik
+jauh	jahuḥ
+saos	sahos
+# Panglancar ya and wa; na before ca ja and dha tha (p. 128)
+balia	baliya
+tangia	taṅiya
+mrènèa	mŕénéya
+biologi	biyologi
+géografi	géyogŕafi
+kréasi	kŕéyasi
+turua	turuwa
+metua	mětuwa
+mlebua	mlěbuwa
+buat	buwat
+suatu	suwatu
+peluang	pěluwaŋ
+kanji	kañji
+kuncung	kuñcuŋ
+kendhil	kěṇḍil
+# Sa before dha tha ca ja ka; ka with pasangan ṣa (p. 129)
+kasdhut	kaṣḍut
+miskin	miṣkin
+masker	maṣkěṙ
+muskil	muṣkil
+paksa	pakṣa
+muksa	mukṣa
+# Hanuswara prefixes (pp. 100-101)
+nantang	nantaŋ
+nyamber	ñamběṙ
+ngelir	ṅěliṙ
+ngédan	ṅédan
+ngrusak	ṅŕusak
+nglamar	ṅlamaṙ
+ngyakinaké	ṅỿakinaké
+mulang	mulaŋ
+nyulik	ñulik
+mangan	maṅan
+ndadi	handadi
+ndhedher	haṇḍěḍěṙ
+mbuwang	hambuwaŋ
+panembah	paněmbaḥ
+panyerat	pañěrat
+# Rekan (p. 68)
+khutbah	k⃛utbaḥ
+pak Khatib	pak k⃛atib
+dzikir	d⃛ikiṙ
+zamzam	zamzam
+ghafur	g⃛afuṙ
+faham	faham
+vakum	vakum
+tsanawiyah	s⃛anawiyaḥ
+shabar	ṣ⃛abaṙ
+syarat	ś⃛arat
+zhohir	dh⃛ohiṙ
+# Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
+makhluk	mak⃛luk
+zaman	zaman
+fikir	fikiṙ
+vokal	vokal
+xenon	xěnon
+quran	quran
+khusus	k⃛usus
+ghaib	g⃛ahib
+tsunami	s⃛unami
+Shalat	ṣ⃛alat
+ḥaji	h⃛aji
+Jum'at	jumʿat
+Ka‘bah	kaʿbaḥ
+# Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise
+ngajak Abdul	ṅajak abdul
+agama Islam	hagama islam
+Undang-Undang	hundaŋ-undaŋ
+Aku mangan sega.	haku maṅan sěga.
+# Third tier: allowed over la, wa, cakra, keret, pengkal or beside a pasangan ha sa pa (KAJ p. 126), else pangkon
+anak nglumpuk	hanak ṅlumpuk
+benik klambi	běnik klambi
+wis mlebu	wis mlěbu
+pelabuhan Gdansk	pělabuhan/ gdanṣk
+# Wignyan, cecak, layar before a hyphen or the end; reduplication
+omah-omah	homaḥ-homaḥ
+pirang-pirang	piraŋ-piraŋ
+dharma	ḍaṙmma
+Ngabdurrahman	ṅabduṙrahman
+sastra	sastŕa
+taksih	takṣiḥ
+# Scholarly spellings in the input
+ḍuwit	ḍuwit
+ñañi	ñañi
+ṅaṅa	ṅaṅa
+# Numbers and punctuation pass through
+jam 3	jam 3
+10.000	10.000
+tanggal 17 Maret 2020	taṅgal 17 maṛt 2020
+Dhèwèké kandha, “Ora sida”.	ḍéwéké kaṇḍa, “hora sida”.
+R.M. Sularta	ra,ma, sulaṙtta
