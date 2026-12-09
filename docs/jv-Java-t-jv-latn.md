@@ -80,8 +80,9 @@ swara (below).
   between letters (*arek-arek*) counts as a space. Spaces next to pada and numbers are kept. KAJ's
   examples differ on this (p. 30), and keeping them also keeps line-breaking opportunities there.
 - **Pangkon as punctuation** (p. 24). After a dead consonant a comma is dropped, with no space
-  after it, because pangkon does lingsa's work: *bapak, ibu* ꦧꦥꦏ꧀ꦲꦶꦧꦸ. A full stop becomes
-  pada lingsa: *bapak.* ꦧꦥꦏ꧀꧈.
+  after it, because pangkon does lingsa's work: *bapak, ibu* ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ. A letter after
+  that pangkon gets ZWNJ (U+200C) before it, so that fonts show the pangkon and do not make a
+  pasangan of the letter. A full stop becomes pada lingsa: *bapak.* ꦧꦥꦏ꧀꧈.
 - **Other punctuation** (pp. 29-31):
   - `,` and `;` → pada lingsa ꧈.
   - `.`, `?` and `!` → pada lungsi ꧉.

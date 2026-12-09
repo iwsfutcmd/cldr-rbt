@@ -86,11 +86,11 @@ bedhil angin	ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀
 abang-abang	ꦲꦧꦁꦲꦧꦁ
 lårå	ꦭꦫ
 # Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
-Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀ꦧꦏꦾꦸꦩꦁꦱꦏ꧀ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
+Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
 Tamu sing rawuh ana 42.	ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉
 Senèn, 8 Juli 1996, pukul 8.45	ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇
 Jakèt kuwi rega 325.000	ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇
-Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
+Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀‌ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
 Ibu ngendika, “Sapa kancamu mau?”	ꦲꦶꦧꦸꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥꦏꦤ꧀ꦕꦩꦸꦩꦲꦸ꧇꧉
 ana?	ꦲꦤ꧉
 wis turu.	ꦮꦶꦱ꧀ꦠꦸꦫꦸ꧉
@@ -136,7 +136,7 @@ karo Alèxa	ꦏꦫꦺꦴꦄꦭꦺꦑ꦳
 Jum'at	ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀
 Ka’bah	ꦏꦔ꦳꧀ꦧꦃ
 # KAJ examples of pangkon and pada (pp. 24, 29-31)
-bapak, ibu	ꦧꦥꦏ꧀ꦲꦶꦧꦸ
+bapak, ibu	ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ
 bapak.	ꦧꦥꦏ꧀꧈
 Bapak saré, ibu wungu.	ꦧꦥꦏ꧀ꦱꦫꦺ꧈ ꦲꦶꦧꦸꦮꦸꦔꦸ꧉
 Simbah sampun dhahar.	ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉

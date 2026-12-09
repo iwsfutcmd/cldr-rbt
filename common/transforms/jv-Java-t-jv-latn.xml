@@ -264,7 +264,9 @@ o → ꦺꦴ ;
 
 # Pangkon already does the work of pada lingsa, with no space after it;
 # ending a sentence, it takes pada lingsa where other letters take pada
-# lungsi (KAJ p. 24): bapak, ibu → ꦧꦥꦏ꧀ꦲꦶꦧꦸ, bapak. → ꦧꦥꦏ꧀꧈
+# lungsi (KAJ p. 24): bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ, bapak. → ꦧꦥꦏ꧀꧈
+# Before a letter it gets ZWNJ, or fonts read a pasangan.
+꧀ { ',' [:Zs:]* } [ꦄ-ꦲ] → \u200C ;
 ꧀ { ',' [:Zs:]* → ;
 ꧀ { [. ? !] → ꧈ ;
 [, ;] → ꧈ ;
