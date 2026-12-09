@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE supplementalData SYSTEM "../../common/dtd/ldmlSupplemental.dtd">
+<!--
+Copyright © 1991-2026 Unicode, Inc.
+CLDR data files are interpreted according to the LDML specification (http://unicode.org/reports/tr35/)
+For terms of use, see http://www.unicode.org/copyright.html
+-->
+<supplementalData>
+	<version number="$Revision$"/>
+	<transforms>
+		<transform source="jv_Latn" target="jv_Java" direction="forward" draft="contributed" alias="jv-Java-t-jv-latn">
+		<!-- The transform described in prose:
+		  Javanese written in Latin script to Javanese script (aksara Jawa),
+		  following the Pedoman Penulisan Aksara Jawa (1996) for both scripts.
+		-->
+			<tRule><![CDATA[
+#
+# Javanese: Latin → Javanese script (jv-Latn → jv-Java)
+#
+# Orthography, for both scripts: Pedoman Penulisan Aksara Jawa (Yogyakarta:
+# Yayasan Pustaka Nusatama, 1996, 3rd printing 2003), adopted in 1996 by
+# the provinces of DIY, Central Java and East Java. Section numbers below
+# (I.A, II.B.4 …) are the Pedoman's.
+#
+# Input is Latin Javanese as the Pedoman writes it:
+#   e (also ê ě ĕ ə) = pepet; é è = taling; o = taling tarung;
+#   a = the inherent vowel, said [a] or [ɔ] (IV.A.3);
+#   digraphs dh th ng ny; rekan letters kh dz gh f v z (I.D).
+#
+# What the Latin does not say, and what the transform does instead:
+#   - Aksara murda (I.B) are optional, for names: not used.
+#   - Aksara swara (I.C) mark loanwords: every syllable with no consonant
+#     before its vowel is written with ha (so aula → ꦲꦲꦸꦭ, not ꦄꦈꦭ).
+#   - A consonant doubled across a morpheme boundary (IV.B.1-2:
+#     adusana → ꦲꦢꦸꦱ꧀ꦱꦤ, mareni → ꦩꦉꦤ꧀ꦤꦶ) needs morphology: not doubled.
+#   - nc nj are written with na, the Pedoman's choice to match the Latin
+#     (IV.A.3 note 2); nya is also allowed there.
+#   - Medial ng closes its syllable (cecak) even before r l w y; only at
+#     the start of a word are ngr ngl… clusters on nga.
+#   - Only single-letter abbreviations (R.M.) are recognized (V.C.3);
+#     foreign words that stay in Latin (VI.9) are not, and plain e in a
+#     loanword is read as pepet.
+#
+
+# Javanese letters pass between the steps below, so the filter lets them in.
+:: [[:Latin:][:Common:][:Inherited:][:Javanese:]] ;
+
+:: NFD ;
+:: Lower ;
+
+######################################################################
+# 1. Spelling variants → the Pedoman's letters
+######################################################################
+
+e [̀ ́] → é ;                # è é: taling
+d ̣ → dh ;                        # ḍ ṭ = dh th
+t ̣ → th ;
+n ̃ → ny ;                        # ñ
+n ̇ → ng ;                        # ṅ
+ŋ → ng ;
+ə → e ;
+q → k ;
+x → ks ;
+[:Latin:] { [̀-ͯ]+ → ;       # any other diacritic: ê ě ô å …
+
+:: NFC ;
+
+# A hyphen between letters (arek-arek) joins like a space.
+[:L:] { [\- ‐ ‑] } [:L:] → ' ' ;
+
+# Quotation marks become pada pangkat (V.E.3), which also absorbs a comma
+# next to it; a full stop, ? or ! inside the closing mark moves after it.
+[“ ” „ " « »] → '"' ;
+
+:: Null ;
+
+',' [:Zs:]* '"' → '"' ;
+'"' [:Zs:]* ',' → '"' ;
+([. ? !]) '"' → '"' $1 ;
+
+######################################################################
+# 2. Numbers: Javanese digits between pada pangkat (IV.D.2)
+######################################################################
+
+[0-9] { [. ,] } [0-9] [0-9] [0-9] [^0-9] → ;    # thousands: 325.000
+[0-9] { [. , :] } [0-9] → ꧈ ;           # decimals, times: 8.45
+
+:: Null ;
+
+$num = [0-9 ꧈ ꧇] ;
+[^$num] { ([0-9]) → ꧇ | $1 ;
+([0-9]) } [^0-9 ꧈] → $1 ꧇ ;
+
+:: Null ;
+
+0 → ꧐ ; 1 → ꧑ ; 2 → ꧒ ; 3 → ꧓ ; 4 → ꧔ ;
+5 → ꧕ ; 6 → ꧖ ; 7 → ꧗ ; 8 → ꧘ ; 9 → ꧙ ;
+꧇ { ',' → ;                             # 1996, pukul → ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀
+
+######################################################################
+# 3. A nasal starting a word before a stop is written with ha (IV.B.6):
+#    ndadi → andadi, mbuwang → ambuwang, nggawa → anggawa
+######################################################################
+
+$L = [:L:] ;
+[^$L] { (m) } [b p] → a $1 ;
+[^$L] { (n) } [d t c j] → a $1 ;
+[^$L] { (n g) } [g k] → a $1 ;
+
+# A single letter with a full stop is an abbreviation (V.C.3): the letter's
+# syllable and pada lingsa. R.M. Sularta → ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
+[^$L] { ([b-d f-h j-n p r-t v-z]) '.' → $1 a ',' ;
+
+:: Null ;
+
+######################################################################
+# 4. A vowel with no consonant before it is carried by ha:
+#    abang → habang, baé → bahé, Kyai → kyahi
+######################################################################
+
+$latinCons = [b c d f g h j k l m n p r s t v w y z] ;
+$latinVowel = [a e é i o u] ;
+[^$latinCons] { ($latinVowel) → h $1 ;
+
+:: Null ;
+
+######################################################################
+# 5. Consonants → aksara (I.A, I.D). Rekan get placeholders that the
+#    lowercased input cannot hold: K kha, D dza, G gha, F fa/va, Z za.
+######################################################################
+
+k h → K ;
+d z → D ;
+g h → G ;
+[f v] → F ;
+z → Z ;
+d h → ꦝ ;
+t h → ꦛ ;
+n g → ꦔ ;
+n y → ꦚ ;
+h → ꦲ ; n → ꦤ ; c → ꦕ ; r → ꦫ ; k → ꦏ ;
+d → ꦢ ; t → ꦠ ; s → ꦱ ; w → ꦮ ; l → ꦭ ;
+p → ꦥ ; j → ꦗ ; y → ꦪ ; m → ꦩ ; g → ꦒ ; b → ꦧ ;
+
+:: Null ;
+
+######################################################################
+# 6. Consonants in their syllables. Vowels are still Latin here, so a
+#    context can tell a consonant in a cluster from one after a vowel.
+######################################################################
+
+$C = [ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ K D G F Z] ;
+$V = [a e é i o u] ;
+$sp = [:Zs:] ;
+$wordStart = [^[:L:][:M:]] ;
+
+# Consonants whose pasangan hangs below the line; ha, sa, pa and fa are
+# written after it instead (I.A note 1).
+$below = [$C - [ꦲ ꦱ ꦥ F]] ;
+
+# re and le (II.A.2b) are pa cerek and nga lelet; after a dead consonant
+# they are pasangan pa cerek and pasangan la with pepet.
+꧀ $sp* { ꦫ e → ꦉ ;
+$C { ꦫ e → ꦽ ;                          # keret: kreteg, tresna (III.2)
+ꦫ e → ꦉ ;
+꧀ $sp* { ꦭ e → ꦭꦼ ;
+ꦭ e → ꦊ ;
+
+# h r ng closing a syllable: wignyan, layar, cecak (II.B.1-3)
+ꦲ } $V → ꦲ ;
+ꦲ → ꦃ ;
+
+$C { ꦫ } $V → ꦿ ;                       # cakra: prajurit, sasra (III.1)
+ꦫ } $V → ꦫ ;
+ꦫ → ꦂ ;
+
+$wordStart { ꦔ } [ꦫ ꦪ] → ꦔ ;            # ngrungu
+$wordStart { ꦔ } [ꦭ ꦮ] → ꦔ ꧀ ;           # nglumpuk
+ꦔ } $V → ꦔ ;
+ꦔ → ꦁ ;
+
+$C { ꦪ } $V → ꦾ ;                       # péngkal: tyas, kyai (III.3)
+
+($C) } [ꦫ ꦪ] → $1 ;                     # bears cakra or péngkal
+
+# Pangkon instead of a third tier (II.B.4c):
+# benik klambi → ꦧꦼꦤꦶꦏ꧀ ꦏ꧀ꦭꦩ꧀ꦧꦶ, not ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ
+($C) } $sp* [$below - [ꦔ]] [$below - [ꦫ ꦪ]] → $1 ꧀ ‌ ;
+
+($C) } $sp* $C → $1 ꧀ ;                  # pasangan, in a word or across
+($C) } $V → $1 ;
+($C) → $1 ꧀ ;                            # before punctuation, digits, the end
+
+:: Null ;
+
+######################################################################
+# 7. Vowels (II.A), and no spaces between words
+######################################################################
+
+a → ;
+i → ꦶ ;
+u → ꦸ ;
+e → ꦼ ;
+é → ꦺ ;
+o → ꦺꦴ ;
+
+[[:L:][:M:]\u200C] { $sp+ } [:L:] → ;
+
+:: Null ;
+
+######################################################################
+# 8. Punctuation (V) and rekan
+######################################################################
+
+# Pangkon already does the work of pada lingsa (II.B.4b); ending a
+# sentence, it takes pada lingsa where other letters take pada lungsi.
+꧀ { ',' → ;
+꧀ { [. ? !] → ꧈ ;
+[, ;] → ꧈ ;
+[. ? !] → ꧉ ;
+[\: '"'] → ꧇ ;
+
+K → ꦏ꦳ ;
+D → ꦢ꦳ ;
+G → ꦒ꦳ ;
+F → ꦥ꦳ ;
+Z → ꦗ꦳ ;
+
+:: NFC ;
+			]]></tRule>
+		</transform>
+	</transforms>
+</supplementalData>

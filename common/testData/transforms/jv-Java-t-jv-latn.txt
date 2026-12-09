@@ -1,0 +1,99 @@
+# jv-Java-t-jv-latn: Latin Javanese → aksara Jawa
+# Orthography: Pedoman Penulisan Aksara Jawa (1996). Section numbers are the Pedoman's;
+# the expected forms were checked against its printed examples.
+# Pasangan and the closing sandhangan wignyan, layar, cecak (I.A, II.B)
+gajah	ꦒꦗꦃ
+bolah	ꦧꦺꦴꦭꦃ
+cahya	ꦕꦃꦪ
+wahyu	ꦮꦃꦪꦸ
+mayar	ꦩꦪꦂ
+kursi	ꦏꦸꦂꦱꦶ
+pawarta	ꦥꦮꦂꦠ
+bawang	ꦧꦮꦁ
+ringkes	ꦫꦶꦁꦏꦼꦱ꧀
+pinggir	ꦥꦶꦁꦒꦶꦂ
+aben ajeng	ꦲꦧꦼꦤ꧀ꦲꦗꦼꦁ
+arek-arek	ꦲꦉꦏ꧀ꦲꦉꦏ꧀
+samak buku	ꦱꦩꦏ꧀ꦧꦸꦏꦸ
+massa	ꦩꦱ꧀ꦱ
+banyu	ꦧꦚꦸ
+urip	ꦲꦸꦫꦶꦥ꧀
+prahara	ꦥꦿꦲꦫ
+kanca	ꦏꦤ꧀ꦕ
+nyuwun	ꦚꦸꦮꦸꦤ꧀
+omah	ꦲꦺꦴꦩꦃ
+éling	ꦲꦺꦭꦶꦁ
+ngisi	ꦔꦶꦱꦶ
+# Pepet, pa cerek and nga lelet; after a dead consonant, pasangan pa cerek and pasangan la with pepet (II.A.2)
+enem	ꦲꦼꦤꦼꦩ꧀
+seger	ꦱꦼꦒꦼꦂ
+remed-remeden bèn remuk	ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀
+karem emping lan lemper	ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦭꦼꦩ꧀ꦥꦼꦂ
+legeg-legeg lenggah ijèn	ꦊꦒꦼꦒ꧀ꦭꦼꦒꦼꦒ꧀ꦭꦼꦁꦒꦃꦲꦶꦗꦺꦤ꧀
+salak sepet lan pelem legi	ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦭꦼꦒꦶ
+lenga	ꦊꦔ
+kêlingan	ꦏꦼꦭꦶꦔꦤ꧀
+sêndhok	ꦱꦼꦤ꧀ꦝꦺꦴꦏ꧀
+# Cakra, keret, péngkal, panjingan (III)
+grana	ꦒꦿꦤ
+saprapat	ꦱꦥꦿꦥꦠ꧀
+arep nrajang	ꦲꦉꦥ꧀ꦤꦿꦗꦁ
+sambel trasi	ꦱꦩ꧀ꦧꦼꦭ꧀ꦠꦿꦱꦶ
+kroco	ꦏꦿꦺꦴꦕꦺꦴ
+kréta	ꦏꦿꦺꦠ
+cangkring	ꦕꦁꦏꦿꦶꦁ
+anggrèk	ꦲꦁꦒꦿꦺꦏ꧀
+Sri	ꦱꦿꦶ
+kreteg	ꦏꦽꦠꦼꦒ꧀
+KRETEG	ꦏꦽꦠꦼꦒ꧀
+tresna	ꦠꦽꦱ꧀ꦤ
+srengéngé	ꦱꦽꦔꦺꦔꦺ
+trenggiling	ꦠꦽꦁꦒꦶꦭꦶꦁ
+asrep	ꦲꦱꦽꦥ꧀
+bludreg	ꦧ꧀ꦭꦸꦢꦽꦒ꧀
+tyas	ꦠꦾꦱ꧀
+fidyah	ꦥ꦳ꦶꦢꦾꦃ
+Dyah Pitaloka	ꦢꦾꦃꦥꦶꦠꦭꦺꦴꦏ
+kapyarsa	ꦏꦥꦾꦂꦱ
+Kyai	ꦏꦾꦲꦶ
+dwitunggal	ꦢ꧀ꦮꦶꦠꦸꦁꦒꦭ꧀
+klapa	ꦏ꧀ꦭꦥ
+Islam	ꦲꦶꦱ꧀ꦭꦩ꧀
+mlaku	ꦩ꧀ꦭꦏꦸ
+ngrungu	ꦔꦿꦸꦔꦸ
+nglumpuk	ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+# Pangkon, not a third tier of stacking (II.B.4c); these lines hold U+200C ZWNJ after the pangkon
+benik klambi	ꦧꦼꦤꦶꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ
+ngedhuk blumbang	ꦔꦼꦝꦸꦏ꧀‌ꦧ꧀ꦭꦸꦩ꧀ꦧꦁ
+rimbag dwipurwa	ꦫꦶꦩ꧀ꦧꦒ꧀‌ꦢ꧀ꦮꦶꦥꦸꦂꦮ
+adol klasa	ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ
+# Rekan (I.D)
+khatib arep khutbah	ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ
+wong dzalim kesèd dzikir	ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ
+fungsiné vitamin	ꦥ꦳ꦸꦁꦱꦶꦤꦺꦥ꦳ꦶꦠꦩꦶꦤ꧀
+zakat	ꦗ꦳ꦏꦠ꧀
+Ghazali	ꦒ꦳ꦗ꦳ꦭꦶ
+# Words (IV): ha for a vowel with no consonant, a nasal prefix with ha, compounds and dwilingga
+baé	ꦧꦲꦺ
+prau	ꦥꦿꦲꦸ
+ndadi	ꦲꦤ꧀ꦢꦢꦶ
+mbuwang	ꦲꦩ꧀ꦧꦸꦮꦁ
+nggawa	ꦲꦁꦒꦮ
+nggih	ꦲꦁꦒꦶꦃ
+njaluk	ꦲꦤ꧀ꦗꦭꦸꦏ꧀
+mangan ati	ꦩꦔꦤ꧀ꦲꦠꦶ
+bedhil angin	ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀
+abang-abang	ꦲꦧꦁꦲꦧꦁ
+lårå	ꦭꦫ
+# Numbers and punctuation (IV.D, V)
+Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀ ꦧꦏꦾꦸꦩꦁꦱꦏ꧀ ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
+Tamu sing rawuh ana 42.	ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉
+Senèn, 8 Juli 1996, pukul 8.45	ꦱꦼꦤꦺꦤ꧀ ꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇
+Jakèt kuwi rega 325.000	ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇
+Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀ ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
+Ibu ngendika, “Sapa kancamu mau?”	ꦲꦶꦧꦸꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥꦏꦤ꧀ꦕꦩꦸꦩꦲꦸ꧇꧉
+ana?	ꦲꦤ꧉
+wis turu.	ꦮꦶꦱ꧀ꦠꦸꦫꦸ꧉
+R.M. Sularta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
+G.B.P.H. Puger	ꦒ꧈ꦧ꧈ꦥ꧈ꦲ꧈ ꦥꦸꦒꦼꦂ
+kebo 5, sapi 7	ꦏꦼꦧꦺꦴ ꧇꧕꧇ ꦱꦥꦶ ꧇꧗꧇
