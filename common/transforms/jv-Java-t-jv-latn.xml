@@ -103,6 +103,7 @@ s \u0323 → S ;                   # ṣ = rekan sha
 ə → e ;
 ʿ → N ;                          # ‘ain
 [:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → N ;   # between letters: Jum'at, Ka‘bah
+[^[:L:][:M:]] { \u2018 } [:L:] → N ;     # before one: ‘idul (KAJ p. 8)
 [[:Latin:] ꦄ ꦆ ꦈ ꦌ ꦎ ꦼ] { [\u0300-\u036F]+ → ;   # any other diacritic: ê ě ô å …
 
 :: NFC ;
@@ -246,7 +247,7 @@ $C { ꦪ } $V → ꦾ ;                       # pengkal: setya, kyai
 # Pangkon instead of a third tier:
 # benik klambi → ꦧꦼꦤꦶꦏ꧀ ꦏ꧀ꦭꦩ꧀ꦧꦶ, not ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ
 # anak nglumpuk → ꦲꦤꦏ꧀ ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ (nga at the start of a word keeps la under it)
-($C) } $sp* $below [$below - [ꦫ ꦪ]] → $1 ꧀ \u200C ;
+($C) } $sp* $below $sp* [$below - [ꦫ ꦪ]] → $1 ꧀ \u200C ;
 
 ($C) } $sp* [$C $S] → $1 ꧀ ;             # pasangan, in a word or across
 ($C) } $V → $1 ;

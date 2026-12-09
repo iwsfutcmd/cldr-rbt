@@ -67,6 +67,7 @@ ngedhuk blumbang	ꦔꦼꦝꦸꦏ꧀‌ꦧ꧀ꦭꦸꦩ꧀ꦧꦁ
 rimbag dwipurwa	ꦫꦶꦩ꧀ꦧꦒ꧀‌ꦢ꧀ꦮꦶꦥꦸꦂꦮ
 adol klasa	ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ
 anak nglumpuk	ꦲꦤꦏ꧀‌ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+anak k lumpuk	ꦲꦤꦏ꧀‌ꦏ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
 # Rekan (KAJ p. 8)
 khatib arep khutbah	ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ
 wong dzalim kesèd dzikir	ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ
@@ -124,6 +125,7 @@ pak khatib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
 idul qurban	ꦲꦶꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
 Muḥammad	ꦩꦸꦲ꦳ꦩ꧀ꦩꦢ꧀
 ʿidul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+‘idul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
 ghafur	ꦒ꦳ꦥ꦳ꦸꦂ
 faham	ꦥ꦳ꦲꦩ꧀
 vakum	ꦮ꦳ꦏꦸꦩ꧀

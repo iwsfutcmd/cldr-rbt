@@ -9,8 +9,10 @@ they can be copied across as they are.
 | `jv-Java-t-jv-latn` | Javanese in Latin → aksara Jawa | Tata Tulis Aksara Jawa, Simplified (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn.md) |
 | `jv-Latn-t-jv-latn-m0-jgst` | Javanese in Latin (PUJL) → JGST | Tata Tulis Aksara Jawa, Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-latn-m0-jgst.md) |
 | `jv-Java-t-jv-latn-m0-jgst` | JGST → aksara Jawa | JGST, letter for letter (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn-m0-jgst.md) |
+| `jv-Latn-t-jv-java-m0-jgst` | aksara Jawa → JGST | JGST, letter for letter (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java-m0-jgst.md); the inverse of the last |
+| `jv-Latn-t-jv-java` | aksara Jawa → Javanese in Latin (PUJL) | Simplified and Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java.md); lossy |
 
-For Traditional aksara from everyday Latin, chain the last two:
+For Traditional aksara from everyday Latin, chain the second and third:
 `jv-Latn-t-jv-latn-m0-jgst; jv-Java-t-jv-latn-m0-jgst`.
 
 ## Layout
@@ -19,7 +21,8 @@ For Traditional aksara from everyday Latin, chain the last two:
 - `common/testData/transforms/<id>.txt`: its test cases, in the format CLDR's `TestTransforms`
   reads (source, tab, expected; `#` starts a comment; no blank lines).
 - `docs/<id>.md`: sources, decisions and known limits for each transform.
-- `tools/test_transforms.py`: runs the test data with PyICU.
+- `tools/test_transforms.py`: runs the test data with PyICU, and checks that each reverse transform
+  round-trips through the one it inverts.
 
 ## Testing
 

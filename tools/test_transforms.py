@@ -7,6 +7,11 @@ CLDR's own TestTransforms reads: source TAB expected, '#' starts a comment.
 
     python3 tools/test_transforms.py [id ...]
 
+A transform that is the inverse of another (ROUND_TRIPS) is also checked
+the other way: the other transform must turn its output back into its
+input, for every input in its test data (except groups whose title says
+"one way") and every expected output in the other transform's test data.
+
 Needs PyICU (pip install PyICU). Exits non-zero on any failure.
 """
 
@@ -20,6 +25,12 @@ import icu
 ROOT = Path(__file__).resolve().parent.parent
 TRANSFORMS = ROOT / "common" / "transforms"
 TEST_DATA = ROOT / "common" / "testData" / "transforms"
+
+# reverse transform → the transform that undoes it
+ROUND_TRIPS = {
+    "jv-Latn-t-jv-java-m0-jgst": "jv-Java-t-jv-latn-m0-jgst",
+    "jv-Latn-t-jv-java": "jv-Java-t-jv-latn",
+}
 
 
 def load(xml_path: Path) -> icu.Transliterator:
@@ -42,6 +53,40 @@ def visible(s: str) -> str:
     )
 
 
+def cases_of(transform_id: str):
+    """Yield (line number, source, expected, group title) from the test data."""
+    data = TEST_DATA / f"{transform_id}.txt"
+    group = ""
+    for n, line in enumerate(data.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith("#"):
+            group = line
+            continue
+        source, expected = line.split("\t")[:2]
+        yield n, source, expected, group
+
+
+def round_trip(transform_id: str) -> int:
+    back_id = ROUND_TRIPS[transform_id]
+    tr, back = load(TRANSFORMS / f"{transform_id}.xml"), load(TRANSFORMS / f"{back_id}.xml")
+    inputs = [s for _, s, _, g in cases_of(transform_id) if "one way" not in g]
+    inputs += [e for _, _, e, _ in cases_of(back_id)]
+    inputs = list(dict.fromkeys(inputs))
+    failures = 0
+    for source in inputs:
+        there = tr.transliterate(source)
+        again = back.transliterate(there)
+        if again != source:
+            failures += 1
+            print(f"{transform_id} then {back_id}: {source}  {visible(source)}")
+            print(f"  via {there}")
+            print(f"  got {again}  {visible(again)}")
+    print(f"{transform_id} then {back_id}: {len(inputs) - failures}/{len(inputs)} round-trip")
+    return failures
+
+
 def run(transform_id: str) -> int:
     tr = load(TRANSFORMS / f"{transform_id}.xml")
     failures = cases = 0
@@ -59,6 +104,8 @@ def run(transform_id: str) -> int:
             print(f"  expected {expected}  {visible(expected)}")
             print(f"  got      {got}  {visible(got)}")
     print(f"{transform_id}: {cases - failures}/{cases} passed")
+    if transform_id in ROUND_TRIPS:
+        failures += round_trip(transform_id)
     return failures
 
 

@@ -1,0 +1,366 @@
+# jv-Latn-t-jv-java: aksara Jawa → Latin Javanese (PUJL)
+# Orthography: Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, 2021); "p. n" is its printed page.
+# The aksara are those of the test data of jv-Java-t-jv-latn (groups keep their titles) and the Traditional
+# examples of jv-Latn-t-jv-latn-m0-jgst. jv-Java-t-jv-latn turns every expected Latin in the Simplified groups
+# back into its aksara.
+# Where a word starts: ha is not written; ha after wignyan or a dead consonant, swara (capitalized), pa cerek and nga lelet start a word; a space splits letters PUJL would read together
+ꦲꦏꦸ	aku
+ꦩꦔꦤ꧀ꦲꦠꦶ	mangan ati
+ꦫꦮꦸꦃꦲꦤ	rawuh ana
+ꦮꦺꦴꦁꦲꦥꦶꦏ꧀	wonghapik
+ꦧꦪꦂꦲꦸꦠꦁ	bayarhutang
+ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
+ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃ	gusti Allah
+ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	iki nglumpuk
+ꦱꦼꦒꦔꦿꦸꦱꦏ꧀	sega ngrusak
+ꦭꦤ꧀ꦒꦼꦭꦱ꧀	lan gelas
+ꦱꦼꦫꦠ꧀ꦫꦩ	serat rama
+ꦠꦸꦩꦿꦥ꧀ꦪꦸꦠ	tumrap yuta
+ꦮꦶꦠ꧀ꦱꦮꦺꦴ	wit sawo
+ꦧꦥꦏ꧀ꦉꦩꦸꦏ꧀	bapak remuk
+ꦥꦼꦊꦩ꧀ꦊꦒꦶ	pelem legi
+# ˆ where a capital cannot say swara: at the start of a sentence, inside a word
+ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	ˆAllah akbar
+ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀꧈ ꦄꦭ꧀ꦭꦃ	maturnuwun. ˆAllah
+ꦉꦄꦼ	reˆe
+# Pangkon + ZWNJ: a comma, or nothing where it stands for a third tier (p. 126); pada pangkat as quotation marks (p. 31); abbreviations (p. 30)
+ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ	bapak, ibu
+ꦧꦼꦤꦶꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ	benikklambi
+ꦲꦤꦏ꧀‌ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anak nglumpuk
+ꦲꦶꦧꦸꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥꦏꦤ꧀ꦕꦩꦸꦩꦲꦸ꧇꧉	ibungendika, “sapakancamumahu”.
+ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ	R.M. sularta
+ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ	senén, 8 juli
+# Pasangan and the closing sandhangan wignyan, layar, cecak (I.A, II.B)
+ꦒꦗꦃ	gajah
+ꦧꦺꦴꦭꦃ	bolah
+ꦕꦃꦪ	cahya
+ꦮꦃꦪꦸ	wahyu
+ꦩꦪꦂ	mayar
+ꦏꦸꦂꦱꦶ	kursi
+ꦥꦮꦂꦠ	pawarta
+ꦧꦮꦁ	bawang
+ꦫꦶꦁꦏꦼꦱ꧀	ringkes
+ꦥꦶꦁꦒꦶꦂ	pinggir
+ꦲꦧꦼꦤ꧀ꦲꦗꦼꦁ	aben ajeng
+ꦲꦉꦏ꧀ꦲꦉꦏ꧀	arek arek
+ꦱꦩꦏ꧀ꦧꦸꦏꦸ	samakbuku
+ꦩꦱ꧀ꦱ	massa
+ꦧꦚꦸ	banyu
+ꦲꦸꦫꦶꦥ꧀	urip
+ꦥꦿꦲꦫ	prahara
+ꦏꦤ꧀ꦕ	kanca
+ꦚꦸꦮꦸꦤ꧀	nyuwun
+ꦲꦺꦴꦩꦃ	omah
+ꦲꦺꦭꦶꦁ	éling
+ꦔꦶꦱꦶ	ngisi
+# Pepet, pa cerek and nga lelet (II.A.2); after a dead consonant, pasangan pa cerek, and for le pasangan la with pepet in a word, pasangan nga lelet across words (KAJ p. 7)
+ꦲꦼꦤꦼꦩ꧀	enem
+ꦱꦼꦒꦼꦂ	seger
+ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀	remed remedenbén remuk
+ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ	karem empinglan lemper
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀	legeg legeg lenggah ijén
+ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦊꦒꦶ	salaksepetlanpelem legi
+ꦊꦔ	lenga
+ꦏꦼꦭꦶꦔꦤ꧀	kelingan
+ꦱꦼꦤ꧀ꦝꦺꦴꦏ꧀	sendhok
+# Cakra, keret, péngkal, panjingan (III)
+ꦒꦿꦤ	grana
+ꦱꦥꦿꦥꦠ꧀	saprapat
+ꦲꦉꦥ꧀ꦤꦿꦗꦁ	arepnrajang
+ꦱꦩ꧀ꦧꦼꦭ꧀ꦠꦿꦱꦶ	sambeltrasi
+ꦏꦿꦺꦴꦕꦺꦴ	kroco
+ꦏꦿꦺꦠ	kréta
+ꦕꦁꦏꦿꦶꦁ	cangkring
+ꦲꦁꦒꦿꦺꦏ꧀	anggrék
+ꦱꦿꦶ	sri
+ꦏꦽꦠꦼꦒ꧀	kreteg
+ꦠꦽꦱ꧀ꦤ	tresna
+ꦱꦽꦔꦺꦔꦺ	srengéngé
+ꦠꦽꦁꦒꦶꦭꦶꦁ	trenggiling
+ꦲꦱꦽꦥ꧀	asrep
+ꦧ꧀ꦭꦸꦢꦽꦒ꧀	bludreg
+ꦠꦾꦱ꧀	tyas
+ꦥ꦳ꦶꦢꦾꦃ	fidyah
+ꦢꦾꦃꦥꦶꦠꦭꦺꦴꦏ	dyahpitaloka
+ꦏꦥꦾꦂꦱ	kapyarsa
+ꦏꦾꦲꦶ	kyahi
+ꦢ꧀ꦮꦶꦠꦸꦁꦒꦭ꧀	dwitunggal
+ꦏ꧀ꦭꦥ	klapa
+ꦩ꧀ꦭꦏꦸ	mlaku
+ꦔꦿꦸꦔꦸ	ngrungu
+ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	nglumpuk
+# Pangkon, not a third tier of stacking (II.B.4c); these lines hold U+200C ZWNJ after the pangkon
+ꦔꦼꦝꦸꦏ꧀‌ꦧ꧀ꦭꦸꦩ꧀ꦧꦁ	ngedhukblumbang
+ꦫꦶꦩ꧀ꦧꦒ꧀‌ꦢ꧀ꦮꦶꦥꦸꦂꦮ	rimbagdwipurwa
+ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ	adolklasa
+ꦲꦤꦏ꧀‌ꦏ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anakklumpuk
+# Rekan (KAJ p. 8)
+ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ	khatib arepkhutbah
+ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ	wongdzalimkeséddzikir
+ꦥ꦳ꦸꦁꦱꦶꦤꦺꦮ꦳ꦶꦠꦩꦶꦤ꧀	fungsinévitamin
+ꦗ꦳ꦏꦠ꧀	zakat
+ꦒ꦳ꦗ꦳ꦭꦶ	ghazali
+# Words (IV): ha for a vowel with no consonant, a nasal prefix with ha, compounds and dwilingga
+ꦧꦲꦺ	bahé
+ꦥꦿꦲꦸ	prahu
+ꦲꦤ꧀ꦢꦢꦶ	andadi
+ꦲꦩ꧀ꦧꦸꦮꦁ	ambuwang
+ꦲꦁꦒꦮ	anggawa
+ꦲꦁꦒꦶꦃ	anggih
+ꦲꦤ꧀ꦗꦭꦸꦏ꧀	anjaluk
+ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀	bedhil angin
+ꦲꦧꦁꦲꦧꦁ	abanghabang
+ꦭꦫ	lara
+# Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
+ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈	bapakmacul, bakyumangsak, akuhangonsapi, adhikudolanan ijén.
+ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉	tamusingrawuh ana 42.
+ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇	senén, 8 juli 1996 pukul 8,45
+ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇	jakétkuwirega 325000
+ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀‌ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈	akuhareptukubalapecah: mangkok, piring, cangkir, lan gelas.
+ꦲꦤ꧉	ana.
+ꦮꦶꦱ꧀ꦠꦸꦫꦸ꧉	wisturu.
+ꦒ꧈ꦧ꧈ꦥ꧈ꦲ꧈ ꦥꦸꦒꦼꦂ	G.B.P.H. puger
+ꦏꦼꦧꦺꦴ ꧇꧕꧇ ꦱꦥꦶ ꧇꧗꧇	kebo 5 sapi 7
+# Aksara swara: a capitalized word that does not start a sentence (KAJ pp. 6-7); one that does keeps ha
+ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀	agama Islam
+ꦲꦶꦱ꧀ꦭꦩ꧀	islam
+ꦩꦶꦠꦸꦫꦸꦠ꧀ꦈꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	miturut Undang Undang
+ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀	kertas Emas
+ꦏꦫꦺꦴꦌꦭꦺꦏ꧀ꦠꦿꦶꦏ꧀	karo Éléktrik
+ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ	akumangansega
+# Two vowels in a word (KAJ pp. 58-62): aa swara, eu swara u, ya and wa glides, ha after a
+ꦩꦄꦥ꦳꧀	maaf
+ꦠꦄꦠ꧀	taat
+ꦤꦺꦈꦠꦿꦺꦴꦤ꧀	néutron
+ꦱꦺꦴꦱꦶꦪꦭ꧀	sosiyal
+ꦥꦱꦶꦪꦺꦤ꧀	pasiyén
+ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ	géyografi
+ꦫꦢꦶꦪꦺꦴ	radiyo
+ꦏꦸꦮꦭꦶꦠꦱ꧀	kuwalitas
+ꦏꦸꦮꦶꦠꦤ꧀ꦱꦶ	kuwitansi
+ꦱꦲꦶꦏꦶ	sahiki
+ꦩꦲꦸ	mahu
+# More rekan (KAJ p. 8)
+ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀	pakkhatib
+ꦲꦶꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀	idulqurban
+ꦩꦸꦲ꦳ꦩ꧀ꦩꦢ꧀	muḥammad
+ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ	‘idulfitri
+ꦒ꦳ꦥ꦳ꦸꦂ	ghafur
+ꦥ꦳ꦲꦩ꧀	faham
+ꦮ꦳ꦏꦸꦩ꧀	vakum
+ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀	zamzam
+ꦱ꦳ꦤꦮꦶꦪꦃ	tsanawiyah
+ꦰ꦳ꦧꦂ	shabar
+ꦯ꦳ꦫꦠ꧀	syarat
+ꦝ꦳ꦺꦴꦲꦶꦂ	zhohir
+ꦏꦫꦺꦴꦄꦭꦺꦑ꦳	karo Aléxa
+ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀	jum‘at
+ꦏꦔ꦳꧀ꦧꦃ	ka‘bah
+# KAJ examples of pangkon and pada (pp. 24, 29-31)
+ꦧꦥꦏ꧀꧈	bapak.
+ꦧꦥꦏ꧀ꦱꦫꦺ꧈ ꦲꦶꦧꦸꦮꦸꦔꦸ꧉	bapaksaré, ibuwungu.
+ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉	simbahsampundhahar.
+ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉	dhéwékékandha, “orasida”.
+ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀꧈	maturnuwun.
+ꦠꦁꦏꦶꦧꦚꦸꦲꦶꦏꦶꦲꦩꦺꦴꦠ꧀ ꧇꧑꧐꧐꧐꧐꧇ ꦭꦶꦠꦼꦂ	tangkibanyuhikihamot 10000 liter
+꧇꧐꧈꧕꧇	0,5
+# Sandhangan wyanjana, prefixes, infixes (KAJ pp. 24, 40-41)
+ꦏꦿꦱ	krasa
+ꦥꦽꦭꦸ	prelu
+ꦱꦼꦠꦾ	setya
+ꦔꦿꦸꦱꦏ꧀	ngrusak
+ꦏꦼꦉꦭꦶꦥ꧀	kerelip
+ꦏꦽꦭꦶꦥ꧀	krelip
+# ˆ (U+02C6) before a vowel marks swara wherever it stands (for a converter that knows the word); ^ is read the same
+ꦥꦏ꧀ꦄꦭꦶ	pak Ali
+ꦌꦫꦺꦴꦥ	ˆÉropa
+ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ	ˆEkonomi
+# ê is pepet, as in the Dutch-era spelling
+ꦥꦼꦥꦼꦠ꧀	pepet
+# Traditional aksara (KAJ's examples; one way): murda, mahaprana and dirga are written as the plain letter and vowel
+ꦩꦲ꧀ꦏꦺꦴꦠ	mahkota
+ꦱꦮꦃ	sawah
+ꦧꦿꦲ꧀ꦩꦤ	brahmana
+ꦧꦲ꧀ꦠꦼꦫ	bahtera
+ꦏꦂꦰ	karsa
+ꦢꦶꦂꦲꦩ꧀	dirham
+ꦏꦂꦩ꧀ꦩ	karma
+ꦥꦂꦔꦠ꧀	parngat
+ꦥꦂꦏ꧀ꦏꦶꦂ	parkir
+ꦏꦼꦂꦚ	kernya
+ꦏꦕꦁ	kacang
+ꦧꦔ꧀ꦏꦶꦠ꧀	bangkit
+ꦥꦔ꧀ꦏꦸꦂ	pangkur
+ꦭꦮꦁ	lawang
+ꦏꦔ꧀ꦒꦺꦴ	kanggo
+ꦧꦥꦏ꧀	bapak
+ꦉꦱꦶꦏ꧀ꦉꦱꦶꦏ꧀	resik resik
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀	legeg legeg
+ꦉꦴꦔꦼꦴ	rengeu
+ꦲꦼꦋ	ele
+ꦤꦔ꧀ꦏ	nangka
+ꦏꦚ꧀ꦕ	kanca
+ꦠꦔ꧀ꦒ	tangga
+ꦱꦏꦂꦪꦾ	sakarya
+ꦲꦤꦏ꧀	anak
+ꦱꦶꦒꦂ	sigar
+ꦢꦭ꧀	dal
+ꦥꦤꦃ	panah
+ꦥꦁ	pang
+ꦥꦸꦤꦶꦏ	punika
+ꦮꦂꦟ	warna
+ꦥꦼꦂꦭ꧀ꦭꦸ	perlu
+ꦩꦏꦠꦼꦤ꧀	makaten
+ꦠꦩ꧀ꦥ	tampa
+ꦠꦟ꧀ꦝ	tandha
+ꦫꦟ꧀ꦝ	randha
+ꦫꦔ꧀ꦏ	rangka
+ꦫꦩ꧀ꦧ	ramba
+ꦱꦔ꧀ꦒ	sangga
+ꦥꦶꦱꦲꦤ꧀	pisahan
+ꦠꦲꦸꦤ꧀	tahun
+ꦱꦲ	saha
+ꦥꦲꦸꦒꦼꦫꦤ꧀	pahugeran
+ꦮꦲꦤ	wahana
+ꦩꦲꦶꦢꦺꦴ	mahido
+ꦩꦔ꧀ꦏꦠ꧀	mangkat
+ꦲꦶꦔ꧀ꦒꦶꦃ	inggih
+ꦲꦔ꧀ꦒꦺꦴ	anggo
+ꦲꦸꦔ꧀ꦒꦸꦭ꧀	unggul
+ꦥꦚ꧀ꦕꦭ꧀	pancal
+ꦲꦚ꧀ꦗ꧀ꦭꦺꦴꦒ꧀	anjlog
+ꦩꦚ꧀ꦕꦸꦂ	mancur
+ꦩꦼꦯ꧀ꦗꦶꦢ꧀	mesjid
+ꦥꦯ꧀ꦕꦶꦩ	pascima
+ꦲꦸꦚ꧀ꦗꦸꦏ꧀	unjuk
+ꦏꦟ꧀ꦛꦺꦴꦁ	kanthong
+ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	pandhérék
+ꦏꦟ꧀ꦛꦶꦭ꧀	kanthil
+ꦉꦟ꧀ꦝꦁ	rendhang
+ꦩꦸꦟ꧀ꦝꦏ꧀	mundhak
+ꦥꦼꦰ꧀ꦛꦶ	pesthi
+ꦫꦟ꧀ꦝꦸ	randhu
+ꦱꦸꦰ꧀ꦝꦸꦏ꧀	susdhuk
+ꦲꦤ꧀ꦠꦼꦧ꧀	anteb
+ꦲꦺꦱ꧀ꦠꦸ	éstu
+ꦲꦤ꧀ꦠꦼꦁ	anteng
+ꦩꦸꦱ꧀ꦠꦶꦏ	mustika
+ꦲꦤ꧀ꦢꦸꦩ꧀	andum
+ꦏꦱ꧀ꦢꦸ	kasdu
+ꦥꦼꦏ꧀ꦰ	peksa
+ꦥꦏ꧀ꦰꦶ	paksi
+ꦧꦏ꧀ꦰꦺꦴ	bakso
+ꦥꦏ꧀ꦱꦭꦶꦩ꧀	paksalim
+ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀	paksigit
+ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ	tumbassusu
+ꦲꦤꦏ꧀ꦏꦾꦲꦶ	anakkyahi
+ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménékklapa
+ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀	liwatkreteg
+ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ	mangankwéni
+ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀	nulisstatus
+ꦗꦸꦫꦸꦱꦤ꧀ꦥ꧀ꦱꦶꦏꦺꦴꦭꦺꦴꦒꦶ	jurusanpsikologi
+ꦱ꧀ꦩꦂꦠ꧀	smart
+ꦲꦺꦴꦲꦏ꧀ꦰ꧀	ohaks
+ꦩꦺꦤ꧀ꦱ꧀ꦠꦿꦸꦮꦱꦶ	ménstruwasi
+ꦠꦏ꧀ꦠꦶꦏ꧀ꦢꦤ꧀ꦱ꧀ꦠꦿꦠꦼꦒꦶ	taktikdanstrategi
+ꦧꦺꦴꦪ꧀	boy
+ꦮꦺꦴꦮ꧀	wow
+ꦗꦺꦴꦪ꧀ꦏꦺꦴ	joyko
+ꦫꦺꦴꦪ꧀ꦏꦺꦴ	royko
+ꦫꦺꦪ꧀ꦤꦭ꧀ꦢꦶ	réynaldi
+ꦭꦸꦔꦲ	lungaha
+ꦩꦕꦲ	macaha
+ꦒꦮꦲ	gawaha
+ꦗꦒꦲ	jagaha
+ꦗ꦳ꦲꦺꦤꦭ꧀	zahénal
+ꦧꦲꦶꦏ꧀	bahik
+ꦗꦲꦸꦃ	jahuh
+ꦱꦲꦺꦴꦱ꧀	sahos
+ꦧꦭꦶꦪ	baliya
+ꦠꦔꦶꦪ	tangiya
+ꦩꦿꦺꦤꦺꦪ	mrénéya
+ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ	biyologi
+ꦏꦿꦺꦪꦱꦶ	kréyasi
+ꦠꦸꦫꦸꦮ	turuwa
+ꦩꦼꦠꦸꦮ	metuwa
+ꦩ꧀ꦭꦼꦧꦸꦮ	mlebuwa
+ꦧꦸꦮꦠ꧀	buwat
+ꦱꦸꦮꦠꦸ	suwatu
+ꦥꦼꦭꦸꦮꦁ	peluwang
+ꦏꦚ꧀ꦗꦶ	kanji
+ꦏꦸꦚ꧀ꦕꦸꦁ	kuncung
+ꦏꦼꦟ꧀ꦝꦶꦭ꧀	kendhil
+ꦏꦰ꧀ꦝꦸꦠ꧀	kasdhut
+ꦩꦶꦰ꧀ꦏꦶꦤ꧀	miskin
+ꦩꦰ꧀ꦏꦼꦂ	masker
+ꦩꦸꦰ꧀ꦏꦶꦭ꧀	muskil
+ꦥꦏ꧀ꦰ	paksa
+ꦩꦸꦏ꧀ꦰ	muksa
+ꦤꦤ꧀ꦠꦁ	nantang
+ꦚꦩ꧀ꦧꦼꦂ	nyamber
+ꦔꦼꦭꦶꦂ	ngelir
+ꦔꦺꦢꦤ꧀	ngédan
+ꦔ꧀ꦭꦩꦂ	nglamar
+ꦔꦾꦏꦶꦤꦏꦺ	ngyakinaké
+ꦩꦸꦭꦁ	mulang
+ꦚꦸꦭꦶꦏ꧀	nyulik
+ꦩꦔꦤ꧀	mangan
+ꦲꦟ꧀ꦝꦼꦝꦼꦂ	andhedher
+ꦥꦤꦼꦩ꧀ꦧꦃ	panembah
+ꦥꦚꦼꦫꦠ꧀	panyerat
+ꦏ꦳ꦸꦠ꧀ꦧꦃ	khutbah
+ꦢ꦳ꦶꦏꦶꦂ	dzikir
+ꦣ꦳ꦺꦴꦲꦶꦂ	zhohir
+ꦏꦟ꧀ꦝ	kandha
+ꦏꦟ꧀ꦝꦲ	kandhaha
+ꦫꦸꦩꦔ꧀ꦱ	rumangsa
+ꦫꦸꦩꦔ꧀ꦱꦲ	rumangsaha
+ꦱꦶꦤꦩꦏꦤ꧀	sinamakan
+ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀	tinindhihan
+ꦭꦶꦤꦏꦺꦴꦤꦤ꧀	linakonan
+ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀	tinampanan
+ꦥꦶꦤꦪꦸꦔꦤ꧀	pinayungan
+ꦮꦶꦤꦼꦝꦏꦤ꧀	winedhakan
+ꦚꦿꦶꦪꦺꦴꦱꦶ	nyriyosi
+ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ	digandhuli
+ꦏꦊꦧꦼꦠꦤ꧀	kalebetan
+ꦠꦶꦤꦸꦭꦶꦱꦤ꧀	tinulisan
+ꦏꦫꦠꦤꦤ꧀	karatanan
+ꦠꦶꦤꦶꦧꦤꦤ꧀	tinibanan
+ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ	dakslonjoraké
+ꦩꦏ꦳꧀ꦭꦸꦏ꧀	makhluk
+ꦗ꦳ꦩꦤ꧀	zaman
+ꦥ꦳ꦶꦏꦶꦂ	fikir
+ꦮ꦳ꦺꦴꦏꦭ꧀	vokal
+ꦑ꦳ꦼꦤꦺꦴꦤ꧀	xenon
+ꦐꦸꦫꦤ꧀	quran
+ꦏ꦳ꦸꦱꦸꦱ꧀	khusus
+ꦒ꦳ꦲꦶꦧ꧀	ghahib
+ꦱ꦳ꦸꦤꦩꦶ	tsunami
+ꦰ꦳ꦭꦠ꧀	shalat
+ꦲ꦳ꦗꦶ	ḥaji
+ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	undang Undang
+ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	akumangansega.
+ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anak nglumpuk
+ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benikklambi
+ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlebu
+ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pelabuhan gdansk
+ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	omah omah
+ꦥꦶꦫꦁꦥꦶꦫꦁ	pirangpirang
+ꦝꦂꦩ꧀ꦩ	dharma
+ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀	ngabdurrahman
+ꦱꦱ꧀ꦠꦿ	sastra
+ꦠꦏ꧀ꦰꦶꦃ	taksih
+ꦝꦸꦮꦶꦠ꧀	dhuwit
+ꦚꦚꦶ	nyanyi
+ꦔꦔ	nganga
+ꦗꦩ꧀ ꧇꧓꧇	jam 3
+꧇꧑꧐꧐꧐꧐꧇	10000
+ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇	tanggal 17 maret 2020
+ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉	dhéwékékandha, “orasida”.
+ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ	R.M. sularta
+ꦖꦤ꧀ꦢꦿ	candra
+ꦙꦤꦏ	janaka
+ꦄꦏꦸ	ˆAku
+ꦧꦼꦫꦱ꧀ꦏꦸ	berasku
+ꦠꦱ꧀ꦏꦸ꧉	tasku.

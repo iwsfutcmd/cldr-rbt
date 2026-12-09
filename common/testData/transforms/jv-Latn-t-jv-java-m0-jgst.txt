@@ -1,0 +1,282 @@
+# jv-Latn-t-jv-java-m0-jgst: aksara Jawa → JGST
+# JGST as in Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, 2021), pp. ii-ix; "p. n" is its printed page.
+# The aksara are those of the test data of jv-Java-t-jv-latn-m0-jgst and jv-Latn-t-jv-latn-m0-jgst
+# (groups keep their titles); jv-Java-t-jv-latn-m0-jgst turns every expected JGST here back into its aksara.
+# Where letters alone would read otherwise: ˆ before swara after a dead consonant or for ě ö after ṛ ḷ; a space between letters that would read as one; / for a visible pangkon
+ꦥꦏ꧀ꦄꦭꦶ	pakˆali
+ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀	kěṙtasˆěmas
+ꦗꦒꦠ꧀ꦲꦤ	jagat hana
+ꦠꦢ꧀ꦲꦤ	tad hana
+ꦛꦛ꧀ꦲꦤ	ṭaṭ hana
+ꦝꦝ꧀ꦲꦤ	ḍaḍ hana
+ꦫꦗ꧀ꦲꦤ	raj hana
+ꦗꦒꦢ꧀ꦗ꦳ꦲꦶꦫ꧀	jagad zahir
+ꦩꦸꦏꦗ꦳꧀ꦲꦤ	mukaz hana
+ꦫꦗ꧀ꦚꦤ	raj ñana
+ꦉꦄꦼ	ṛˆě
+ꦉꦄꦼꦴ	ṛˆö
+ꦊꦄꦼꦴ	ḷˆö
+ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ	bapak/hibu
+# JGST letters, one syllable each (pp. ii-vi)
+ꦏꦑꦐꦒꦓꦔꦕꦖꦗꦘꦙꦙꦚꦛꦜꦝꦞꦟꦠꦡꦢꦣꦤꦥꦦꦧꦨꦩꦪꦫꦬꦭꦮꦯꦰꦱꦲ	kaḳaqagag̣aṅacac̣ajajñaj̣aj̣añaṭaṭhaḍaḍhaṇatathadadhanapap̣abaḅamayaraṟalawaśaṣasaha
+ꦄꦄꦴꦆꦇꦈꦈꦴꦎꦴꦉꦉꦴꦊꦋꦌꦍꦎꦄꦼ	aāiīuūꜷṛṛöḷḷöéꜽoě
+ꦏꦏꦴꦏꦶꦏꦷꦏꦸꦏꦹꦏꦺꦏꦻꦏꦺꦴꦏꦺꦵꦏꦻꦴꦏꦻꦵꦏꦼꦏꦼꦴ	kakākikīkukūkékꜽkokõkꜹkãkěkö
+ꦏꦿꦏꦽꦏꦾꦏꦂꦏꦂꦏꦁꦏꦃꦏꦀꦏꦫ꧀	kŕakŕěkỿakaṙkaṙkaŋkaḥkaṃkar
+# / is pangkon; a visible one before a letter gets ZWNJ. Word-final consonants take the next word as pasangan
+ꦕꦕꦃ	cacaḥ
+ꦧꦧꦂ	babaṙ
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀	ḷgěgḷgěg
+ꦥꦶꦫꦁꧏ	piraŋ2
+# Rekan, by the Arabic letter (DMG); two dots below where JGST has the dot-below letter
+ꦏ꦳ꦒ꦳ꦢ꦳ꦱ꦳ꦯ꦳ꦣ꦳ꦗ꦳ꦔ꦳ꦥ꦳ꦮ꦳ꦑ꦳ꦐ	ḫaġaḏaṯašaẓazaʿafavaxaqa
+ꦲ꦳ꦰ꦳ꦝ꦳ꦡ꦳	h̤as̤ad̤at̤a
+# Any letter with cecak telu: U+20DB after it, or ꦳ itself
+ꦏ꦳ꦔ꦳ꦭ꦳ꦑ꦳	ḫaʿal⃛axa
+ꦏ꦳	ḫa
+# KAJ's own JGST for rekan (p. 8, Simplified section), where it is not ambiguous
+ꦢ꦳ꦶꦏꦶꦂ	ḏikiṙ
+ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀	zamzam
+ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ	ʿidulfitŕi
+ꦥ꦳ꦲꦩ꧀	faham
+ꦮ꦳ꦏꦸꦩ꧀	vakum
+ꦣ꦳ꦺꦴꦲꦶꦂ	ẓohiṙ
+ꦄꦭꦺꦑ꦳	aléxa
+ꦆꦐꦿ	iqŕa
+ꦆꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀	idulquṙban
+# KAJ's murda examples (p. 5): ḳ g̣ ṣ ś are ꦑ ꦓ ꦰ ꦯ, not rekan
+ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀	ḳaŋjěŋśunanḳuduś
+ꦦꦑꦸꦄꦭꦩ꧀	p̣aḳualam
+ꦨꦸꦢꦶꦲꦂꦙ	ḅudihaṙj̣a
+ꦓꦸꦯ꧀ꦡꦶꦙꦪ	g̣uśthij̣aya
+# ˆ (or ^) before a vowel: swara there, as after a space
+ꦩꦄꦥ꦳꧀	maaf
+# Variants of KAJ's spellings: jạ (the PDF text layer) and jh for j̣; ṛě (p. ii) for ṛö
+ꦙꦪ	j̣aya
+ꦉꦴꦔꦼꦴ	ṛöṅö
+# Wignyan and layar inside a word (p. 84)
+ꦒꦗꦃ	gajaḥ
+ꦩꦲ꧀ꦏꦺꦴꦠ	mahkota
+ꦱꦮꦃ	sawaḥ
+ꦧꦿꦲ꧀ꦩꦤ	bŕahmana
+ꦲꦺꦴꦩꦃ	homaḥ
+ꦧꦲ꧀ꦠꦼꦫ	bahtěra
+ꦏꦂꦰ	kaṙṣa
+ꦢꦶꦂꦲꦩ꧀	diṙham
+ꦏꦂꦩ꧀ꦩ	kaṙmma
+ꦥꦂꦔꦠ꧀	paṙṅat
+ꦥꦂꦏ꧀ꦏꦶꦂ	paṙkkiṙ
+ꦏꦼꦂꦚ	kěṙña
+# Cecak inside a word, pangkon, cakra, keret, pengkal (p. 85)
+ꦏꦕꦁ	kacaŋ
+ꦧꦔ꧀ꦏꦶꦠ꧀	baṅkit
+ꦧꦮꦁ	bawaŋ
+ꦥꦔ꧀ꦏꦸꦂ	paṅkuṙ
+ꦭꦮꦁ	lawaŋ
+ꦏꦔ꧀ꦒꦺꦴ	kaṅgo
+ꦧꦥꦏ꧀	bapak
+ꦧꦥꦏ꧀꧈	bapak.
+ꦏꦿꦱ	kŕasa
+ꦥꦽꦭꦸ	pŕělu
+ꦱꦼꦠꦾ	sětỿa
+# Pa cerek, nga lelet, swara dirgha (p. 67)
+ꦉꦱꦶꦏ꧀ꦉꦱꦶꦏ꧀	ṛsikṛsik
+ꦲꦼꦋ	hěḷö
+# Taling tarung, wanda sigeg (p. 70)
+ꦤꦔ꧀ꦏ	naṅka
+ꦏꦚ꧀ꦕ	kañca
+ꦠꦔ꧀ꦒ	taṅga
+ꦱꦏꦂꦪꦾ	sakaṙyỿa
+ꦲꦤꦏ꧀	hanak
+ꦱꦶꦒꦂ	sigaṙ
+ꦢꦭ꧀	dal
+ꦥꦤꦃ	panaḥ
+ꦥꦁ	paŋ
+# Kata dasar (p. 97)
+ꦩꦱ꧀ꦱ	massa
+ꦧꦚꦸ	bañu
+ꦊꦔ	ḷṅa
+ꦥꦿꦲꦫ	pŕahara
+ꦧꦲꦺ	bahé
+ꦥꦸꦤꦶꦏ	punika
+ꦮꦂꦟ	waṙṇa
+ꦥꦼꦂꦭ꧀ꦭꦸ	pěṙllu
+ꦩꦏꦠꦼꦤ꧀	makatěn
+# Kata dasar: nasal before a pasangan (p. 98)
+ꦠꦩ꧀ꦥ	tampa
+ꦠꦟ꧀ꦝ	taṇḍa
+ꦫꦟ꧀ꦝ	raṇḍa
+ꦫꦔ꧀ꦏ	raṅka
+ꦫꦩ꧀ꦧ	ramba
+ꦱꦔ꧀ꦒ	saṅga
+# Ha; nasal and s before a pasangan of another class (p. 125)
+ꦥꦶꦱꦲꦤ꧀	pisahan
+ꦠꦲꦸꦤ꧀	tahun
+ꦱꦲ	saha
+ꦥꦲꦸꦒꦼꦫꦤ꧀	pahugěran
+ꦮꦲꦤ	wahana
+ꦩꦲꦶꦢꦺꦴ	mahido
+ꦩꦔ꧀ꦏꦠ꧀	maṅkat
+ꦲꦶꦔ꧀ꦒꦶꦃ	hiṅgiḥ
+ꦲꦔ꧀ꦒꦺꦴ	haṅgo
+ꦲꦸꦔ꧀ꦒꦸꦭ꧀	huṅgul
+ꦥꦚ꧀ꦕꦭ꧀	pañcal
+ꦲꦚ꧀ꦗ꧀ꦭꦺꦴꦒ꧀	hañjlog
+ꦩꦚ꧀ꦕꦸꦂ	mañcuṙ
+ꦩꦼꦯ꧀ꦗꦶꦢ꧀	měśjid
+ꦥꦯ꧀ꦕꦶꦩ	paścima
+ꦲꦸꦚ꧀ꦗꦸꦏ꧀	huñjuk
+ꦏꦟ꧀ꦛꦺꦴꦁ	kaṇṭoŋ
+ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	paṇḍérék
+ꦏꦟ꧀ꦛꦶꦭ꧀	kaṇṭil
+ꦉꦟ꧀ꦝꦁ	ṛṇḍaŋ
+ꦩꦸꦟ꧀ꦝꦏ꧀	muṇḍak
+ꦥꦼꦰ꧀ꦛꦶ	pěṣṭi
+ꦫꦟ꧀ꦝꦸ	raṇḍu
+ꦱꦸꦰ꧀ꦝꦸꦏ꧀	suṣḍuk
+# Dental class; kṣa in a word, ksa across words; three tiers (p. 126)
+ꦲꦤ꧀ꦠꦼꦧ꧀	hantěb
+ꦲꦺꦱ꧀ꦠꦸ	héstu
+ꦲꦤ꧀ꦠꦼꦁ	hantěŋ
+ꦩꦸꦱ꧀ꦠꦶꦏ	mustika
+ꦲꦤ꧀ꦢꦸꦩ꧀	handum
+ꦏꦱ꧀ꦢꦸ	kasdu
+ꦥꦼꦏ꧀ꦰ	pěkṣa
+ꦥꦏ꧀ꦰꦶ	pakṣi
+ꦧꦏ꧀ꦰꦺꦴ	bakṣo
+ꦥꦏ꧀ꦱꦭꦶꦩ꧀	paksalim
+ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀	paksigit
+ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ	tumbassusu
+ꦲꦤꦏ꧀ꦏꦾꦲꦶ	hanakkỿahi
+ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménékklapa
+ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀	liwatkŕětěg
+ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ	maṅankwéni
+ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀	nulisstatus
+ꦗꦸꦫꦸꦱꦤ꧀ꦥ꧀ꦱꦶꦏꦺꦴꦭꦺꦴꦒꦶ	jurusanpsikologi
+# Rangkep sigeg; ya and wa with pangkon; panglancar ha (p. 127)
+ꦱ꧀ꦩꦂꦠ꧀	smaṙt
+ꦲꦺꦴꦲꦏ꧀ꦰ꧀	hohakṣ
+ꦩꦺꦤ꧀ꦱ꧀ꦠꦿꦸꦮꦱꦶ	ménstŕuwasi
+ꦠꦏ꧀ꦠꦶꦏ꧀ꦢꦤ꧀ꦱ꧀ꦠꦿꦠꦼꦒꦶ	taktikdanstŕatěgi
+ꦧꦺꦴꦪ꧀	boy
+ꦮꦺꦴꦮ꧀	wow
+ꦗꦺꦴꦪ꧀ꦏꦺꦴ	joyko
+ꦫꦺꦴꦪ꧀ꦏꦺꦴ	royko
+ꦫꦺꦪ꧀ꦤꦭ꧀ꦢꦶ	réynaldi
+ꦭꦸꦔꦲ	luṅaha
+ꦩꦕꦲ	macaha
+ꦒꦮꦲ	gawaha
+ꦗꦒꦲ	jagaha
+ꦗ꦳ꦲꦺꦤꦭ꧀	zahénal
+ꦧꦲꦶꦏ꧀	bahik
+ꦗꦲꦸꦃ	jahuḥ
+ꦱꦲꦺꦴꦱ꧀	sahos
+# Panglancar ya and wa; na before ca ja and dha tha (p. 128)
+ꦧꦭꦶꦪ	baliya
+ꦠꦔꦶꦪ	taṅiya
+ꦩꦿꦺꦤꦺꦪ	mŕénéya
+ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ	biyologi
+ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ	géyogŕafi
+ꦏꦿꦺꦪꦱꦶ	kŕéyasi
+ꦠꦸꦫꦸꦮ	turuwa
+ꦩꦼꦠꦸꦮ	mětuwa
+ꦩ꧀ꦭꦼꦧꦸꦮ	mlěbuwa
+ꦧꦸꦮꦠ꧀	buwat
+ꦱꦸꦮꦠꦸ	suwatu
+ꦥꦼꦭꦸꦮꦁ	pěluwaŋ
+ꦏꦚ꧀ꦗꦶ	kañji
+ꦏꦸꦚ꧀ꦕꦸꦁ	kuñcuŋ
+ꦏꦼꦟ꧀ꦝꦶꦭ꧀	kěṇḍil
+# Sa before dha tha ca ja ka; ka with pasangan ṣa (p. 129)
+ꦏꦰ꧀ꦝꦸꦠ꧀	kaṣḍut
+ꦩꦶꦰ꧀ꦏꦶꦤ꧀	miṣkin
+ꦩꦰ꧀ꦏꦼꦂ	maṣkěṙ
+ꦩꦸꦰ꧀ꦏꦶꦭ꧀	muṣkil
+ꦥꦏ꧀ꦰ	pakṣa
+ꦩꦸꦏ꧀ꦰ	mukṣa
+# Hanuswara prefixes (pp. 100-101)
+ꦤꦤ꧀ꦠꦁ	nantaŋ
+ꦚꦩ꧀ꦧꦼꦂ	ñamběṙ
+ꦔꦼꦭꦶꦂ	ṅěliṙ
+ꦔꦺꦢꦤ꧀	ṅédan
+ꦔꦿꦸꦱꦏ꧀	ṅŕusak
+ꦔ꧀ꦭꦩꦂ	ṅlamaṙ
+ꦔꦾꦏꦶꦤꦏꦺ	ṅỿakinaké
+ꦩꦸꦭꦁ	mulaŋ
+ꦚꦸꦭꦶꦏ꧀	ñulik
+ꦩꦔꦤ꧀	maṅan
+ꦲꦤ꧀ꦢꦢꦶ	handadi
+ꦲꦟ꧀ꦝꦼꦝꦼꦂ	haṇḍěḍěṙ
+ꦲꦩ꧀ꦧꦸꦮꦁ	hambuwaŋ
+ꦥꦤꦼꦩ꧀ꦧꦃ	paněmbaḥ
+ꦥꦚꦼꦫꦠ꧀	pañěrat
+# Rekan (p. 68)
+ꦏ꦳ꦸꦠ꧀ꦧꦃ	ḫutbaḥ
+ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀	pakḫatib
+ꦒ꦳ꦥ꦳ꦸꦂ	ġafuṙ
+ꦱ꦳ꦤꦮꦶꦪꦃ	ṯanawiyaḥ
+ꦰ꦳ꦧꦂ	s̤abaṙ
+ꦯ꦳ꦫꦠ꧀	šarat
+# Seselan -in- with -an; panambang -a (p. 104)
+ꦏꦟ꧀ꦝ	kaṇḍa
+ꦏꦟ꧀ꦝꦲ	kaṇḍaha
+ꦫꦸꦩꦔ꧀ꦱ	rumaṅsa
+ꦫꦸꦩꦔ꧀ꦱꦲ	rumaṅsaha
+ꦱꦶꦤꦩꦏꦤ꧀	sinamakan
+ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀	tiniṇḍihan
+ꦭꦶꦤꦏꦺꦴꦤꦤ꧀	linakonan
+ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀	tinampanan
+ꦥꦶꦤꦪꦸꦔꦤ꧀	pinayuṅan
+ꦮꦶꦤꦼꦝꦏꦤ꧀	winěḍakan
+# Panambang -i and -an: no doubled consonant in Traditional (p. 108)
+ꦚꦿꦶꦪꦺꦴꦱꦶ	ñŕiyosi
+ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ	digaṇḍuli
+ꦏꦊꦧꦼꦠꦤ꧀	kaḷbětan
+ꦠꦶꦤꦸꦭꦶꦱꦤ꧀	tinulisan
+ꦏꦫꦠꦤꦤ꧀	karatanan
+ꦠꦶꦤꦶꦧꦤꦤ꧀	tinibanan
+# Ater-ater dak- before a root with s: kṣa across the prefix (p. 117)
+ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ	dakṣloñjoraké
+# This transform's choices: numbers, punctuation and the rest, from the PUJL cases
+ꦩꦏ꦳꧀ꦭꦸꦏ꧀	maḫluk
+ꦗ꦳ꦩꦤ꧀	zaman
+ꦥ꦳ꦶꦏꦶꦂ	fikiṙ
+ꦮ꦳ꦺꦴꦏꦭ꧀	vokal
+ꦑ꦳ꦼꦤꦺꦴꦤ꧀	xěnon
+ꦐꦸꦫꦤ꧀	quran
+ꦏ꦳ꦸꦱꦸꦱ꧀	ḫusus
+ꦒ꦳ꦲꦶꦧ꧀	ġahib
+ꦱ꦳ꦸꦤꦩꦶ	ṯunami
+ꦰ꦳ꦭꦠ꧀	s̤alat
+ꦲ꦳ꦗꦶ	h̤aji
+ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀	jumʿat
+ꦏꦔ꦳꧀ꦧꦃ	kaʿbaḥ
+ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ṅajakˆabdul
+ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀	hagamaislam
+ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	hundaŋundaŋ
+ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	hakumaṅansěga.
+ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	hanakṅlumpuk
+ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	běnikklambi
+ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlěbu
+ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pělabuhan/gdanṣk
+ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	homaḥhomaḥ
+ꦥꦶꦫꦁꦥꦶꦫꦁ	piraŋpiraŋ
+ꦝꦂꦩ꧀ꦩ	ḍaṙmma
+ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀	ṅabduṙrahman
+ꦱꦱ꧀ꦠꦿ	sastŕa
+ꦠꦏ꧀ꦰꦶꦃ	takṣiḥ
+ꦝꦸꦮꦶꦠ꧀	ḍuwit
+ꦚꦚꦶ	ñañi
+ꦔꦔ	ṅaṅa
+ꦗꦩ꧀ ꧇꧓꧇	jam 3
+꧇꧑꧐꧐꧐꧐꧇	10000
+ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇	taṅgal 17 maṛt 2020
+ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉	ḍéwékékaṇḍa:horasida:.
+ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ	ra,ma, sulaṙtta
+ꦖꦤ꧀ꦢꦿ	c̣andŕa
+ꦙꦤꦏ	j̣anaka
+ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	allaḥhakbaṙ
+ꦄꦏꦸ	aku
+ꦧꦼꦫꦱ꧀ꦏꦸ	běrasku
+ꦠꦱ꧀ꦏꦸ꧉	tasku.
+ꦱꦼꦫꦠ꧀ꦫꦩ	sěratrama
+ꦥꦼꦥꦼꦠ꧀	pěpět

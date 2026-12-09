@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE supplementalData SYSTEM "../../common/dtd/ldmlSupplemental.dtd">
+<!--
+Copyright © 1991-2026 Unicode, Inc.
+CLDR data files are interpreted according to the LDML specification (http://unicode.org/reports/tr35/)
+For terms of use, see http://www.unicode.org/copyright.html
+-->
+<supplementalData>
+	<version number="$Revision$"/>
+	<transforms>
+		<transform source="jv_Java" target="jv_Latn" direction="forward" draft="contributed" alias="jv-Latn-t-jv-java">
+		<!-- The transform described in prose:
+		  Javanese script (aksara Jawa) to Javanese in everyday Latin (PUJL), as
+		  Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, Yogyakarta, 2021) pairs
+		  them. Reads Simplified and Traditional aksara; what PUJL does not write
+		  (murda, mahaprana, dirga) is lost.
+		-->
+			<tRule><![CDATA[
+#
+# Javanese: Javanese script → Latin (jv-Java → jv-Latn)
+#
+# Output is everyday Latin Javanese (PUJL), as Tata Tulis Aksara Jawa:
+# Simplified dan Tradisional (Kongres Aksara Jawa I, Yogyakarta, 2021)
+# pairs it with aksara: e = pepet, é = taling, o = taling tarung. It
+# reads Simplified and Traditional aksara alike. jv-Java-t-jv-latn turns
+# its output back into the same Simplified aksara.
+#
+# PUJL does not write what only aksara distinguish, so this transform
+# is lossy: murda and mahaprana are the plain letter, dirga the plain
+# vowel; for those, use jv-Latn-t-jv-java-m0-jgst. Aksara are written
+# without spaces, so words run on, except where the aksara show where a
+# word starts:
+#   - ha starting a word is not written (ꦲꦏꦸ → aku); elsewhere it is h;
+#   - swara after a word is a capitalized word (KAJ pp. 6-7):
+#     ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀ → ngajak Abdul. In a word, aa and éu take swara
+#     (maaf, néutron); where neither a capital nor that can say it, the
+#     swara takes ˆ (U+02C6): ꦄꦭ꧀ꦭꦃ at the start of a sentence → ˆallah;
+#   - a word starts after a dead consonant before pa cerek, nga lelet,
+#     or a pasangan that PUJL would read with it as one letter or a
+#     cluster (lan gelas, serat rama, arek arek), and at nga before la,
+#     wa, cakra and pengkal;
+#   - pangkon + ZWNJ is a comma, or a space where it stands for a
+#     third tier (KAJ p. 126).
+# Taling is é throughout: the aksara do not say é or è.
+#
+
+:: [[:Javanese:][:Common:][:Inherited:]] ;
+
+$kill = [꦳-꧀] ;           # cecak telu, sandhangan, medials, pangkon
+$after = [ꦴ-꧀] ;          # the same, after cecak telu
+$letter = [ꦀ-ꦲ] ;
+$cons = [ꦏ-ꦲ] ;
+$vowelSwara = [ꦄ ꦅ ꦆ ꦇ ꦈ ꦌ ꦍ ꦎ] ;
+$wordStart = [^[:L:][:M:] ‘] ;
+$prevWord = [[:L:][:M:][:N:] , ;] ;
+
+
+######################################################################
+# 1. Rekan (KAJ p. 8)
+######################################################################
+
+ꦔ꦳ } ꧀ [^ꦀ-ꦲ] → ʿ ;            # ‘ain not before a letter: ʿ
+ꦔ꦳ } ꧀ $ → ʿ ;
+ꦏ꦳ } $after → kh ;  ꦏ꦳ → kha ;
+ꦒ꦳ } $after → gh ;  ꦒ꦳ → gha ;
+ꦢ꦳ } $after → dz ;  ꦢ꦳ → dza ;
+ꦱ꦳ } $after → ts ;  ꦱ꦳ → tsa ;
+ꦯ꦳ } $after → sy ;  ꦯ꦳ → sya ;
+ꦝ꦳ } $after → zh ;  ꦝ꦳ → zha ;
+ꦣ꦳ } $after → zh ;  ꦣ꦳ → zha ;
+ꦗ꦳ } $after → z ;  ꦗ꦳ → za ;
+ꦔ꦳ } $after → ‘ ;  ꦔ꦳ → ‘a ;
+ꦲ꦳ } $after → ḥ ;  ꦲ꦳ → ḥa ;
+ꦰ꦳ } $after → sh ;  ꦰ꦳ → sha ;
+ꦭ꦳ } $after → dl ;  ꦭ꦳ → dla ;
+ꦡ꦳ } $after → th ;  ꦡ꦳ → tha ;
+ꦥ꦳ } $after → f ;  ꦥ꦳ → fa ;
+ꦮ꦳ } $after → v ;  ꦮ꦳ → va ;
+ꦑ꦳ } $after → x ;  ꦑ꦳ → xa ;
+꦳ → ;                          # cecak telu on any other letter
+
+######################################################################
+# 2. Consonants, with the inherent a unless a sign follows. Murda and
+#    mahaprana are written as the plain letter.
+######################################################################
+
+# A letter and pada lingsa run on is an abbreviation (KAJ p. 30):
+# ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ → R.M. sularta
+
+$wordStart { ꦧ ꧈ } $letter → B '.' ;  [A-Z] '.' { ꦧ ꧈ → B '.' ;
+$wordStart { ꦕ ꧈ } $letter → C '.' ;  [A-Z] '.' { ꦕ ꧈ → C '.' ;
+$wordStart { ꦢ ꧈ } $letter → D '.' ;  [A-Z] '.' { ꦢ ꧈ → D '.' ;
+$wordStart { ꦒ ꧈ } $letter → G '.' ;  [A-Z] '.' { ꦒ ꧈ → G '.' ;
+$wordStart { ꦲ ꧈ } $letter → H '.' ;  [A-Z] '.' { ꦲ ꧈ → H '.' ;
+$wordStart { ꦗ ꧈ } $letter → J '.' ;  [A-Z] '.' { ꦗ ꧈ → J '.' ;
+$wordStart { ꦏ ꧈ } $letter → K '.' ;  [A-Z] '.' { ꦏ ꧈ → K '.' ;
+$wordStart { ꦭ ꧈ } $letter → L '.' ;  [A-Z] '.' { ꦭ ꧈ → L '.' ;
+$wordStart { ꦩ ꧈ } $letter → M '.' ;  [A-Z] '.' { ꦩ ꧈ → M '.' ;
+$wordStart { ꦤ ꧈ } $letter → N '.' ;  [A-Z] '.' { ꦤ ꧈ → N '.' ;
+$wordStart { ꦥ ꧈ } $letter → P '.' ;  [A-Z] '.' { ꦥ ꧈ → P '.' ;
+$wordStart { ꦐ ꧈ } $letter → Q '.' ;  [A-Z] '.' { ꦐ ꧈ → Q '.' ;
+$wordStart { ꦫ ꧈ } $letter → R '.' ;  [A-Z] '.' { ꦫ ꧈ → R '.' ;
+$wordStart { ꦱ ꧈ } $letter → S '.' ;  [A-Z] '.' { ꦱ ꧈ → S '.' ;
+$wordStart { ꦠ ꧈ } $letter → T '.' ;  [A-Z] '.' { ꦠ ꧈ → T '.' ;
+$wordStart { ꦮ ꧈ } $letter → W '.' ;  [A-Z] '.' { ꦮ ꧈ → W '.' ;
+$wordStart { ꦪ ꧈ } $letter → Y '.' ;  [A-Z] '.' { ꦪ ꧈ → Y '.' ;
+
+# ha starting a word is not written: ꦲꦏꦸ → aku. Inside a word it is h.
+$wordStart { ꦲ } [ꦴ-ꦼ] → ;
+$wordStart { ꦲ → a ;
+ꦲ } $kill → h ;  ꦲ → ha ;
+
+# nga starting a word before la, wa, cakra, pengkal (KAJ p. 41) starts a
+# word even where the aksara run on: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ → iki nglumpuk
+[[:L:][:M:]] { ꦔ } [ꦿ ꦾ] → ' ' ng ;
+[[:L:][:M:]] { ꦔ } ꧀ [ꦭ ꦮ] → ' ' ng ;
+ꦔ } $kill → ng ;  ꦔ → nga ;
+
+
+# Traditional: nc nj are written with nya (KAJ p. 38), a consonant after
+# layar is doubled (rangkep sigeg, p. 127), ya after layar takes pengkal
+ꦚ } ꧀ [ꦕ ꦖ ꦗ ꦙ] → n ;
+r { ꦏ ꧀ } ꦏ → ;
+r { ꦑ ꧀ } ꦑ → ;
+r { ꦐ ꧀ } ꦐ → ;
+r { ꦒ ꧀ } ꦒ → ;
+r { ꦓ ꧀ } ꦓ → ;
+r { ꦕ ꧀ } ꦕ → ;
+r { ꦖ ꧀ } ꦖ → ;
+r { ꦗ ꧀ } ꦗ → ;
+r { ꦙ ꧀ } ꦙ → ;
+r { ꦘ ꧀ } ꦘ → ;
+r { ꦚ ꧀ } ꦚ → ;
+r { ꦛ ꧀ } ꦛ → ;
+r { ꦜ ꧀ } ꦜ → ;
+r { ꦝ ꧀ } ꦝ → ;
+r { ꦞ ꧀ } ꦞ → ;
+r { ꦟ ꧀ } ꦟ → ;
+r { ꦠ ꧀ } ꦠ → ;
+r { ꦡ ꧀ } ꦡ → ;
+r { ꦢ ꧀ } ꦢ → ;
+r { ꦣ ꧀ } ꦣ → ;
+r { ꦤ ꧀ } ꦤ → ;
+r { ꦥ ꧀ } ꦥ → ;
+r { ꦦ ꧀ } ꦦ → ;
+r { ꦧ ꧀ } ꦧ → ;
+r { ꦨ ꧀ } ꦨ → ;
+r { ꦩ ꧀ } ꦩ → ;
+r { ꦪ ꧀ } ꦪ → ;
+r { ꦫ ꧀ } ꦫ → ;
+r { ꦬ ꧀ } ꦬ → ;
+r { ꦭ ꧀ } ꦭ → ;
+r { ꦮ ꧀ } ꦮ → ;
+r { ꦯ ꧀ } ꦯ → ;
+r { ꦰ ꧀ } ꦰ → ;
+r { ꦱ ꧀ } ꦱ → ;
+r { ꦪ } ꦾ → ;
+
+ꦏ } $kill → k ;  ꦏ → ka ;
+ꦑ } $kill → k ;  ꦑ → ka ;
+ꦐ } $kill → q ;  ꦐ → qa ;
+ꦒ } $kill → g ;  ꦒ → ga ;
+ꦓ } $kill → g ;  ꦓ → ga ;
+ꦕ } $kill → c ;  ꦕ → ca ;
+ꦖ } $kill → c ;  ꦖ → ca ;
+ꦗ } $kill → j ;  ꦗ → ja ;
+ꦙ } $kill → j ;  ꦙ → ja ;
+ꦘ } $kill → ny ;  ꦘ → nya ;
+ꦚ } $kill → ny ;  ꦚ → nya ;
+ꦛ } $kill → th ;  ꦛ → tha ;
+ꦜ } $kill → th ;  ꦜ → tha ;
+ꦝ } $kill → dh ;  ꦝ → dha ;
+ꦞ } $kill → dh ;  ꦞ → dha ;
+ꦟ } $kill → n ;  ꦟ → na ;
+ꦠ } $kill → t ;  ꦠ → ta ;
+ꦡ } $kill → t ;  ꦡ → ta ;
+ꦢ } $kill → d ;  ꦢ → da ;
+ꦣ } $kill → dh ;  ꦣ → dha ;
+ꦤ } $kill → n ;  ꦤ → na ;
+ꦥ } $kill → p ;  ꦥ → pa ;
+ꦦ } $kill → p ;  ꦦ → pa ;
+ꦧ } $kill → b ;  ꦧ → ba ;
+ꦨ } $kill → b ;  ꦨ → ba ;
+ꦩ } $kill → m ;  ꦩ → ma ;
+ꦪ } $kill → y ;  ꦪ → ya ;
+ꦫ } $kill → r ;  ꦫ → ra ;
+ꦬ } $kill → r ;  ꦬ → ra ;
+ꦭ } $kill → l ;  ꦭ → la ;
+ꦮ } $kill → w ;  ꦮ → wa ;
+ꦯ } $kill → s ;  ꦯ → sa ;
+ꦰ } $kill → s ;  ꦰ → sa ;
+ꦱ } $kill → s ;  ꦱ → sa ;
+
+######################################################################
+# 3. Medials, sandhangan and the closing signs
+######################################################################
+
+ꦿ } $after → r ;  ꦿ → ra ;
+ꦾ } $after → y ;  ꦾ → ya ;
+ꦽ → re ;
+
+ꦺ ꦴ → o ;
+ꦺ ꦵ → o ;
+ꦻ ꦴ → au ;
+ꦻ ꦵ → a ;
+ꦼ ꦴ → eu ;
+ꦴ → a ;
+[ꦶ ꦷ] → i ;
+[ꦸ ꦹ] → u ;
+ꦺ → é ;
+ꦻ → ai ;
+ꦼ → e ;
+
+# Ha after wignyan starts a word: rawuh ana. (After cecak and layar it
+# may not: panghasilan, dirham.)
+ꦃ } ꦲ → 'h ' ;
+[ꦀ ꦁ] → ng ;
+ꦂ → r ;
+ꦃ → h ;
+
+######################################################################
+# 4. Aksara swara
+######################################################################
+
+# Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
+a { ꦄ } [^ꦼ ꦴ] → a ;
+[e é] { ꦈ } [^ꦴ] → u ;
+
+# After a word: a capitalized word, with a space if the aksara have none
+$prevWord [:Zs:]+ { ꦄ ꦼ ꦴ } $letter → Eu ;
+$prevWord [:Zs:]+ { ꦄ ꦼ } $letter → E ;
+$prevWord [:Zs:]+ { ꦄ ꦴ? } $letter → A ;
+$prevWord [:Zs:]+ { [ꦅ ꦆ ꦇ] } $letter → I ;
+$prevWord [:Zs:]+ { ꦈ ꦴ? } $letter → U ;
+$prevWord [:Zs:]+ { ꦌ } $letter → É ;
+$prevWord [:Zs:]+ { ꦍ } $letter → Ai ;
+$prevWord [:Zs:]+ { ꦎ ꦴ } $letter → Au ;
+$prevWord [:Zs:]+ { ꦎ } $letter → O ;
+[[:L:][:M:]] { ꦄ ꦼ ꦴ } $letter → ' ' Eu ;
+[[:L:][:M:]] { ꦄ ꦼ } $letter → ' ' E ;
+[[:L:][:M:]] { ꦄ ꦴ? } $letter → ' ' A ;
+[[:L:][:M:]] { [ꦅ ꦆ ꦇ] } $letter → ' ' I ;
+[[:L:][:M:]] { ꦈ ꦴ? } $letter → ' ' U ;
+[[:L:][:M:]] { ꦌ } $letter → ' ' É ;
+[[:L:][:M:]] { ꦍ } $letter → ' ' Ai ;
+[[:L:][:M:]] { ꦎ ꦴ } $letter → ' ' Au ;
+[[:L:][:M:]] { ꦎ } $letter → ' ' O ;
+
+# Anywhere else: ˆ, with a capital where a word starts
+$wordStart { ꦄ ꦼ ꦴ → \u02C6 Eu ;
+$wordStart { ꦄ ꦼ → \u02C6 E ;
+$wordStart { ꦄ ꦴ? → \u02C6 A ;
+$wordStart { [ꦅ ꦆ ꦇ] → \u02C6 I ;
+$wordStart { ꦈ ꦴ? → \u02C6 U ;
+$wordStart { ꦌ → \u02C6 É ;
+$wordStart { ꦍ → \u02C6 Ai ;
+$wordStart { ꦎ ꦴ → \u02C6 Au ;
+$wordStart { ꦎ → \u02C6 O ;
+ꦄ ꦼ ꦴ → \u02C6 eu ;
+ꦄ ꦼ → \u02C6 e ;
+ꦄ ꦴ? → \u02C6 a ;
+[ꦅ ꦆ ꦇ] → \u02C6 i ;
+ꦈ ꦴ? → \u02C6 u ;
+ꦌ → \u02C6 é ;
+ꦍ → \u02C6 ai ;
+ꦎ ꦴ → \u02C6 au ;
+ꦎ → \u02C6 o ;
+
+ꦉ ꦴ? → re ;                    # pa cerek
+[ꦊ ꦋ] → le ;                   # nga lelet
+
+######################################################################
+# 5. Pangkon. Before a pasangan it is not written. Before pa cerek, nga
+#    lelet and swara a word starts (KAJ p. 7).
+######################################################################
+
+$below = [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ;          # pasangan that hang below the line
+$third = $below ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] ;
+n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
+꧀ \u200C } $third → ;   # a visible pangkon instead of a third tier
+꧀ \u200C → ', ' ;                       # bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ (KAJ p. 24)
+꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
+# Pasangan ha: in a Javanese word a consonant does not close a syllable
+# before ha, so a word starts (mangan ati, not manganhati)
+꧀ } ꦲ → ' ' ;
+꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
+# PUJL would read these as one letter or a cluster, so a word starts
+# here too: lan gelas, not langelas (ng); serat rama, not seratrama
+# (tr is cakra)
+n { ꧀ } [ꦒ ꦓ] → ' ' ;
+t { ꧀ } [ꦱ ꦯ ꦰ] → ' ' ;
+d { ꧀ } [ꦗ ꦝ ꦣ] ꦳ → ' ' ;
+ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # Traditional ng inside a word: pangrasa
+꧀ } [ꦫ ꦬ ꦪ] → ' ' ;
+꧀ ꧈ → '.' ;                            # pada lingsa after pangkon ends a sentence
+꧀ → ;
+\u200C → ;
+
+######################################################################
+# 6. Numbers and punctuation
+######################################################################
+
+꧇ } [꧐-꧙] → ;
+[0-9] { ꧇ → ;
+꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
+꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ → 2 ;                                 # pangrangkep
+# Pada pangkat (KAJ p. 31) between letters opens a quotation, which a
+# comma before it joins; before a full stop or at the end it closes one;
+# elsewhere it is a colon
+[[:L:][:M:]] { ꧇ } $letter → ', “' ;
+꧇ } $letter → '“' ;
+[[:L:][:M:]] { ꧇ } [꧈ ꧉] → '”' ;
+[[:L:][:M:]] { ꧇ } $ → '”' ;
+꧈ → ',' ;
+꧉ → '.' ;
+꧇ → ':' ;
+
+:: NFC ;
+			]]></tRule>
+		</transform>
+	</transforms>
+</supplementalData>
