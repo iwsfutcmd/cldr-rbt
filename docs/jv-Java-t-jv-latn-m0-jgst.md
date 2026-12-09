@@ -31,7 +31,7 @@ were checked on page images, not the PDF's text layer.
 | ṛ ṛö ḷ ḷö | ꦉ ꦉꦴ ꦊ ꦋ | |
 | ṙ (ṝ) ŋ ḥ ṃ | layar ꦂ, cecak ꦁ, wignyan ꦃ, candrabindu ꦀ | |
 | / | pangkon ꧀ | |
-| ^ before a vowel | swara there, as after a space | *ma^af* ꦩꦄꦥ꦳꧀, *pak^ali* ꦥꦏ꧀ꦄꦭꦶ |
+| ˆ (U+02C6) or ^ before a vowel | swara there, as after a space | *maˆaf* ꦩꦄꦥ꦳꧀, *pakˆali* ꦥꦏ꧀ꦄꦭꦶ |
 | , . : " | ꧈ ꧉ ꧇ ꧇ | |
 | 2 after a letter | pangrangkep ꧏ | *piraŋ2* ꦥꦶꦫꦁꧏ |
 | digits | ꧐-꧙ between pada pangkat | *10.000* ꧇꧑꧐꧐꧐꧐꧇ |

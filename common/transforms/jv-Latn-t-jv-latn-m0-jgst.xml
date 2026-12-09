@@ -90,7 +90,8 @@ $prevWord [:Zs:]+ { A u } $lc → ꜷ ;
 [:L:] $hyphen { A u } $lc → ꜷ ;
 $prevWord [:Zs:]+ { ([AEIOU]) } [:M:]* $lc → $1 ;
 [:L:] $hyphen { ([AEIOU]) } [:M:]* $lc → $1 ;
-'^' { ([aeiouAEIOU]) → $1 ;       # ^ marks swara: kept, so no ha or glide
+'^' → \u02C6 ;                    # ^ for ˆ
+\u02C6 { ([aeiouAEIOU]) → $1 ;    # ˆ marks swara: kept, so no ha or glide
 [^[:L:][:M:]] { ([aeiouAEIOU]) → h $1 ;
 
 :: Lower ;
@@ -232,9 +233,9 @@ S → s \u0324 ;                   # s̤
 Z → s \u030C ;                   # š
 H → h \u0324 ;                   # h̤
 
-# ^ stays only where JGST needs it: after a letter, inside a word
-[^[:L:][:M:]] { '^' → ;
-'^' } [^[:L:]] → ;
+# ˆ stays only where JGST needs it: after a letter, inside a word
+[^[:L:][:M:]] { \u02C6 → ;
+\u02C6 } [^[:L:]] → ;
 
 :: NFC ;
 			]]></tRule>

@@ -35,6 +35,10 @@ idul quṙban/	ꦆꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
 p̣aḳu alam/	ꦦꦑꦸꦄꦭꦩ꧀
 ḅudi haṙj̣a	ꦨꦸꦢꦶꦲꦂꦙ
 g̣uśthi j̣aya	ꦓꦸꦯ꧀ꦡꦶꦙꦪ
+# ˆ (or ^) before a vowel: swara there, as after a space
+maˆaf	ꦩꦄꦥ꦳꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
+ma^af	ꦩꦄꦥ꦳꧀
 # Variants of KAJ's spellings: jạ (the PDF text layer) and jh for j̣; ṛě (p. ii) for ṛö
 jạya	ꦙꦪ
 jhaya	ꦙꦪ
@@ -269,8 +273,8 @@ ra,ma, sulaṙtta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ
 c̣andŕa	ꦖꦤ꧀ꦢꦿ
 j̣anaka	ꦙꦤꦏ
 allaḥ hakbaṙ	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
-ma^af	ꦩꦄꦥ꦳꧀
-pak^ali	ꦥꦏ꧀ꦄꦭꦶ
+maˆaf	ꦩꦄꦥ꦳꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
 aku	ꦄꦏꦸ
 běrasku	ꦧꦼꦫꦱ꧀ꦏꦸ
 tasku.	ꦠꦱ꧀ꦏꦸ꧉

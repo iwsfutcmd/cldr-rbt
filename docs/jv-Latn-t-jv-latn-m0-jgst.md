@@ -58,8 +58,9 @@ the letters.
   (*Abdul*, *impor*, *aurat*) and those of native words with ha. As in jv-Java-t-jv-latn, a
   vowel-initial word that is capitalized and comes after another word, a comma or a hyphen begins
   with swara, which is a bare vowel in JGST. Ai and Au there are the swara ai and au, ꜽ and ꜷ.
-  Every other vowel starting a word gets ha. `^` before a vowel asks for swara wherever it
-  stands (*^Allah* → *allaḥ*, *ma^af* → *ma^af*); JGST keeps the `^` only inside a word.
+  Every other vowel starting a word gets ha. `ˆ` (U+02C6, or `^`) before a vowel asks for swara
+  wherever it stands (*ˆAllah* → *allaḥ*, *maˆaf* → *maˆaf*); JGST keeps the `ˆ` only inside a
+  word. See [jv-Java-t-jv-latn](jv-Java-t-jv-latn.md) for the choice of mark.
 - **Roots and affixes.** KAJ states the assimilation rules for roots (*tembung lingga*) and
   prefixed words (pp. 125-129). Here they apply wherever the letters meet in a word. That is right
   across a prefix (KAJ p. 117: *dakslonjoraké* ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ, kṣa) and does not matter
@@ -70,16 +71,24 @@ the letters.
 
 ## Where KAJ disagrees with itself
 
+KAJ's letter tables give each aksara a Latin name; its spelling rules and examples spell words.
+Where the two disagree on what a PUJL letter means, this transform follows the words: PUJL is a
+spelling of Javanese, and Javanese has no aspirated stops, so the tables can only borrow labels
+for ꦑ ꦓ ꦣ ꦡ. This settles dh th (ꦝ ꦛ, not the ꦣ ꦡ of p. 131), sy sh (ꦯ꦳ ꦰ꦳, not the ꦯ ꦰ of
+p. v) and kh gh, below.
+
 - *kandha* is ꦏꦤ꧀ꦝ on p. 98, with na, beside *tandha* ꦠꦟ꧀ꦝ and *randha* ꦫꦟ꧀ꦝ in the same
   table. It is a misprint: the same word is ꦏꦟ꧀ꦝ on p. 92 and p. 104 (*kandha*,
   *kandhaa* ꦏꦟ꧀ꦝꦲ), as rule k (p. 128) requires. This transform writes ꦟ.
 - *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84: a misprint.
   This transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
 - **kh and gh.** The JGST table gives PUJL *kha* and *gha* to ꦑ and ꦓ (p. iii); the rekan tables
-  give them to ꦏ꦳ and ꦒ꦳ (pp. 8, 68). This transform follows the rekan tables, which are the rule
-  for spelling words (*khutbah*, *ghafur*), where p. iii only labels letters. *Check:* p. iii.
-- **ch and jh** have only the table (p. iii): ꦖ and ꦙ, JGST *c̣* and *j̣*. This transform follows
-  it, so *Chandra* gives *c̣andŕa* ꦖꦤ꧀ꦢꦿ.
+  give them to ꦏ꦳ and ꦒ꦳ (pp. 8, 68). This transform follows the rekan tables, which spell words
+  (*khutbah*, *ghafur*), where p. iii only labels letters. Settled, on the principle above.
+- **ch and jh** have only the table (p. iii): ꦖ and ꦙ, JGST *c̣* and *j̣*. No KAJ word spells
+  them, so the principle gives no answer and this transform follows the table: *Chandra* gives
+  *c̣andŕa* ꦖꦤ꧀ꦢꦿ. In real text, ch is mostly the pre-1972 spelling of kh and ḥ (*Muchtar*,
+  *Achmad*), which a dictionary has to settle.
 - The JGST letters themselves: see
   [jv-Java-t-jv-latn-m0-jgst](jv-Java-t-jv-latn-m0-jgst.md#where-kaj-disagrees-with-itself).
 

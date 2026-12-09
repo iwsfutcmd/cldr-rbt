@@ -47,9 +47,11 @@ swara (below).
   ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀. Every other vowel with no consonant before it is written with ha. This
   includes the first word of a sentence, which is capitalized whatever it is (*Aku mangan sega*
   ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ).
-  **`^` before a vowel asks for swara** wherever it stands, for text from a converter that knows
-  the word: *^Allah* ꦄꦭ꧀ꦭꦃ, *ma^af* ꦩꦄꦥ꦳꧀, *pak^ali* ꦥꦏ꧀ꦄꦭꦶ. `^` does not occur in Latin
-  Javanese, and the apostrophe already means ‘ain (*Jum'at*).
+  **`ˆ` before a vowel asks for swara** wherever it stands, for text from a converter that knows
+  the word: *ˆAllah* ꦄꦭ꧀ꦭꦃ, *maˆaf* ꦩꦄꦥ꦳꧀, *pakˆali* ꦥꦏ꧀ꦄꦭꦶ. The mark is U+02C6 MODIFIER LETTER
+  CIRCUMFLEX ACCENT: it does not occur in Latin Javanese, and as a letter (Lm) it keeps the word
+  one word for word segmentation, which `^` would split. `^` is read the same, for typing by hand.
+  The apostrophe, U+02BC included, already means ‘ain (*Jumʼat*).
 - **Two vowels in a word** (pp. 58-62):
   - aa takes swara: *maaf* ꦩꦄꦥ꦳꧀, *taat*.
   - u after e or é takes swara: *néutron* ꦤꦺꦈꦠꦿꦺꦴꦤ꧀.

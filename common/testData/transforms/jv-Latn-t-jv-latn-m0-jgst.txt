@@ -238,12 +238,13 @@ R.M. Sularta	ra,ma, sulaṙtta
 # ch and jh: ca murda and ja mahaprana, as KAJ's table has them (p. iii)
 Chandra	c̣andŕa
 Jhanaka	j̣anaka
-# ^ marks swara anywhere, for a converter that knows the word
-^Allah akbar	allaḥ hakbaṙ
-ngajak ^abdul	ṅajak abdul
-ma^af	ma^af
-Pak^ali	pak^ali
-^aku	aku
+# ˆ (U+02C6) marks swara anywhere, for a converter that knows the word; ^ is read as ˆ
+ˆAllah akbar	allaḥ hakbaṙ
+ngajak ˆabdul	ṅajak abdul
+maˆaf	maˆaf
+Pakˆali	pakˆali
+ˆaku	aku
+ma^af	maˆaf
 # s before the suffix -ku stays sa: KAJ's sa → ṣa rules are for roots and prefixed words (pp. 125-129)
 berasku	běrasku
 tasku.	tasku.

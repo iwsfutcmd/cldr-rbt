@@ -151,13 +151,14 @@ setya	ꦱꦼꦠꦾ
 ngrusak	ꦔꦿꦸꦱꦏ꧀
 kerelip	ꦏꦼꦉꦭꦶꦥ꧀
 krelip	ꦏꦽꦭꦶꦥ꧀
-# ^ before a vowel marks swara wherever it stands (for a converter that knows the word)
-^Allah akbar	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
-ngajak ^abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+# ˆ (U+02C6) before a vowel marks swara wherever it stands (for a converter that knows the word); ^ is read the same
+ˆAllah akbar	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
+ngajak ˆabdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+maˆaf	ꦩꦄꦥ꦳꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
+ˆéropa	ꦌꦫꦺꦴꦥ
+ˆekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ
 ma^af	ꦩꦄꦥ꦳꧀
-pak^ali	ꦥꦏ꧀ꦄꦭꦶ
-^éropa	ꦌꦫꦺꦴꦥ
-^ekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ
 # ê is pepet, as in the Dutch-era spelling
 Sêrat Rama	ꦱꦼꦫꦠ꧀ꦫꦩ
 pêpêt	ꦥꦼꦥꦼꦠ꧀
