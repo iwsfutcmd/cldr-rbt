@@ -234,7 +234,8 @@ $C { ꦪ } $V → ꦾ ;                       # pengkal: setya, kyai
 
 # Pangkon instead of a third tier:
 # benik klambi → ꦧꦼꦤꦶꦏ꧀ ꦏ꧀ꦭꦩ꧀ꦧꦶ, not ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ
-($C) } $sp* [$below - [ꦔ]] [$below - [ꦫ ꦪ]] → $1 ꧀ \u200C ;
+# anak nglumpuk → ꦲꦤꦏ꧀ ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ (nga at the start of a word keeps la under it)
+($C) } $sp* $below [$below - [ꦫ ꦪ]] → $1 ꧀ \u200C ;
 
 ($C) } $sp* [$C $S] → $1 ꧀ ;             # pasangan, in a word or across
 ($C) } $V → $1 ;
