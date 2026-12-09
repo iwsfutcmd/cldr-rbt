@@ -189,6 +189,24 @@ s⃛anawiyaḥ	ꦱ꦳ꦤꦮꦶꦪꦃ
 ṣ⃛abaṙ	ꦰ꦳ꦧꦂ
 ś⃛arat	ꦯ꦳ꦫꦠ꧀
 dh⃛ohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
+# Seselan -in- with -an; panambang -a (p. 104)
+kaṇḍa	ꦏꦟ꧀ꦝ
+kaṇḍaha	ꦏꦟ꧀ꦝꦲ
+rumaṅsa	ꦫꦸꦩꦔ꧀ꦱ
+rumaṅsaha	ꦫꦸꦩꦔ꧀ꦱꦲ
+sinamakan	ꦱꦶꦤꦩꦏꦤ꧀
+tiniṇḍihan	ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀
+linakonan	ꦭꦶꦤꦏꦺꦴꦤꦤ꧀
+tinampanan	ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀
+pinayuṅan	ꦥꦶꦤꦪꦸꦔꦤ꧀
+winěḍakan	ꦮꦶꦤꦼꦝꦏꦤ꧀
+# Panambang -i and -an: no doubled consonant in Traditional (p. 108)
+ñŕiyosi	ꦚꦿꦶꦪꦺꦴꦱꦶ
+digaṇḍuli	ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ
+kaḷbětan	ꦏꦊꦧꦼꦠꦤ꧀
+tinulisan	ꦠꦶꦤꦸꦭꦶꦱꦤ꧀
+karatanan	ꦏꦫꦠꦤꦤ꧀
+tinibanan	ꦠꦶꦤꦶꦧꦤꦤ꧀
 # This transform's choices: numbers, punctuation and the rest, from the PUJL cases
 mak⃛luk	ꦩꦏ꦳꧀ꦭꦸꦏ꧀
 zaman	ꦗ꦳ꦩꦤ꧀

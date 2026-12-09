@@ -106,7 +106,7 @@ These depend on what a word is or where it comes from, which the Latin does not 
 | Dirga for long vowels and diphthongs in loans: ꦍ, ꦎꦴ, muré ꦻ, raswadi ꦴ … (pp. 7, 58-62). | Not used; the Latin does not mark them. | *santai*: ꦱꦤ꧀ꦠꦲꦶ, not ꦱꦤ꧀ꦠꦻ; *aurat*: ꦲꦲꦸꦫꦠ꧀ |
 | Swara for some vowel pairs in loans, glides in others (*soal* vs *sempoa*, *piala* with ha). | One choice per pair, as above. | *soal*: ꦱꦺꦴꦮꦭ꧀ |
 | Murda for honorifics (optional). | Not used. | |
-| A consonant before a suffix vowel is doubled. | Not doubled. | *golèkana*: no ꦏ꧀ꦏ |
+| A consonant before a vowel-initial suffix is doubled (pp. 44-47): *tinulisan* ꦠꦶꦤꦸꦭꦶꦱ꧀ꦱꦤ꧀. Not inside a root (p. 51). | Not doubled. | *golèkana*: no ꦏ꧀ꦏ |
 | Foreign abbreviations by pronunciation (*SMP* ꦌꦱ꧀꧈ꦌꦩ꧀꧈ꦥꦺ꧉, p. 30). | Not recognized. | |
 | Rekan dla ꦭ꦳ and tha ꦡ꦳ (for ض ط). | dl and th are native Javanese here: *ndlosor*, *thithik*. | |
 | sh, ts and sy are always rekan. | The same, so a name with s + h such as *Mashuri* comes out with ꦰ꦳. | |

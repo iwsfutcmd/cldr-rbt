@@ -66,7 +66,8 @@ k⃛ g⃛ d⃛ z dh⃛ s⃛ ṣ⃛ ś⃛ f v x q h⃛ ʿ. JGST keeps f v z x q �
 ## Where KAJ disagrees with itself
 
 - *kandha* is ꦏꦤ꧀ꦝ on p. 98, with na, beside *tandha* ꦠꦟ꧀ꦝ and *randha* ꦫꦟ꧀ꦝ in the same
-  table, and against rule k (p. 128). This transform writes ꦟ.
+  table. It is most likely a misprint: the same word is ꦏꦟ꧀ꦝ on p. 92 and p. 104 (*kandha*,
+  *kandhaa* ꦏꦟ꧀ꦝꦲ), as rule k (p. 128) requires. This transform writes ꦟ.
 - *Airlangga* is ꦍꦂꦭꦁꦒ on p. 67, with cecak and no doubling, against the rules on p. 84. This
   transform follows the rules: ꦍꦂꦭ꧀ꦭꦔ꧀ꦒ.
 
@@ -80,6 +81,10 @@ k⃛ g⃛ d⃛ z dh⃛ s⃛ ṣ⃛ ś⃛ f v x q h⃛ ʿ. JGST keeps f v z x q �
   Simplified keeps na and sa there (*kanca* ꦏꦤ꧀ꦕ, *paksa* ꦥꦏ꧀ꦱ).
 - Medial h and ng take a pasangan, where Simplified writes wignyan and cecak (*mahkota*
   ꦩꦃꦏꦺꦴꦠ, *bangkit* ꦧꦁꦏꦶꦠ꧀).
+- A consonant before a vowel-initial suffix (-an, -i, -a, -ana, -ake…) is not doubled
+  (*tinulisan* ꦠꦶꦤꦸꦭꦶꦱꦤ꧀, pp. 107-108, rule a on p. 124). Simplified doubles it
+  (ꦠꦶꦤꦸꦭꦶꦱ꧀ꦱꦤ꧀, pp. 44-47), which jv-Java-t-jv-latn does not do either, for want of morphology.
+  Neither orthography doubles a consonant inside a root or before an infix (pp. 51, 97).
 
 ## Output conventions
 
