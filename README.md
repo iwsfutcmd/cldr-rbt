@@ -11,6 +11,8 @@ they can be copied across as they are.
 | `jv-Java-t-jv-latn-m0-jgst` | JGST → aksara Jawa | JGST, letter for letter (KAJ I, 2021) | [docs](docs/jv-Java-t-jv-latn-m0-jgst.md) |
 | `jv-Latn-t-jv-java-m0-jgst` | aksara Jawa → JGST | JGST, letter for letter (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java-m0-jgst.md); the inverse of the last |
 | `jv-Latn-t-jv-java` | aksara Jawa → Javanese in Latin (PUJL) | Simplified and Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java.md); lossy |
+| `jv-Latn-t-jv-java-m0-jgst-trad` | Traditional aksara Jawa → JGST, with word spaces | Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java-m0-jgst-trad.md) |
+| `jv-Latn-t-jv-java-m0-trad` | Traditional aksara Jawa → Javanese in Latin (PUJL), with word spaces | Traditional (KAJ I, 2021) | [docs](docs/jv-Latn-t-jv-java-m0-trad.md); lossy |
 
 For Traditional aksara from everyday Latin, chain the second and third:
 `jv-Latn-t-jv-latn-m0-jgst; jv-Java-t-jv-latn-m0-jgst`.
@@ -44,3 +46,8 @@ goes into `common/bcp47/transform.xml` with the transforms:
 ```
 
 (`since` is the CLDR release that takes it.)
+
+`m0-trad` and `m0-jgst-trad` name the readings of Traditional aksara, following CLDR's
+`und-Latn-t-und-ethi-m0-alaloc-geminate`, where a second m0 subtag names a variant of the first.
+`trad` would need a `<type>` in `transform.xml` too; the names are open to review before they go
+upstream.

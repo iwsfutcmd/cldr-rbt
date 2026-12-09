@@ -208,6 +208,8 @@ Shalat	s̤alat
 ḥaji	h̤aji
 Jum'at	jumʿat
 Ka‘bah	kaʿbaḥ
+‘idul fitri	ʿidul fitŕi
+madhhab	maḍ hab
 # Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise
 ngajak Abdul	ṅajak abdul
 agama Islam	hagama islam

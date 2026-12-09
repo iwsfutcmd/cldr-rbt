@@ -17,6 +17,8 @@ piraŋ2	ꦥꦶꦫꦁꧏ
 # Rekan, by the Arabic letter (DMG); two dots below where JGST has the dot-below letter
 ḫa ġa ḏa ṯa ša ẓa za ʿa fa va xa qa	ꦏ꦳ꦒ꦳ꦢ꦳ꦱ꦳ꦯ꦳ꦣ꦳ꦗ꦳ꦔ꦳ꦥ꦳ꦮ꦳ꦑ꦳ꦐ
 h̤a s̤a d̤a t̤a	ꦲ꦳ꦰ꦳ꦝ꦳ꦡ꦳
+fath̤	ꦥ꦳ꦠ꧀ꦲ꦳꧀
+ḫatḫa	ꦏ꦳ꦠ꧀ꦏ꦳
 # Any letter with cecak telu: U+20DB after it, or ꦳ itself
 k⃛a ṅ⃛a l⃛a ḳ⃛a	ꦏ꦳ꦔ꦳ꦭ꦳ꦑ꦳
 k꦳a	ꦏ꦳

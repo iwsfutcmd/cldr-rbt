@@ -11,6 +11,7 @@ A transform that is the inverse of another (ROUND_TRIPS) is also checked
 the other way: the other transform must turn its output back into its
 input, for every input in its test data (except groups whose title says
 "one way") and every expected output in the other transform's test data.
+Where the inverse is a chain of transforms, only the inputs are checked.
 
 Needs PyICU (pip install PyICU). Exits non-zero on any failure.
 """
@@ -26,10 +27,12 @@ ROOT = Path(__file__).resolve().parent.parent
 TRANSFORMS = ROOT / "common" / "transforms"
 TEST_DATA = ROOT / "common" / "testData" / "transforms"
 
-# reverse transform → the transform that undoes it
+# reverse transform → the transform, or chain of transforms, that undoes it
 ROUND_TRIPS = {
-    "jv-Latn-t-jv-java-m0-jgst": "jv-Java-t-jv-latn-m0-jgst",
-    "jv-Latn-t-jv-java": "jv-Java-t-jv-latn",
+    "jv-Latn-t-jv-java-m0-jgst": ("jv-Java-t-jv-latn-m0-jgst",),
+    "jv-Latn-t-jv-java": ("jv-Java-t-jv-latn",),
+    "jv-Latn-t-jv-java-m0-jgst-trad": ("jv-Java-t-jv-latn-m0-jgst",),
+    "jv-Latn-t-jv-java-m0-trad": ("jv-Latn-t-jv-latn-m0-jgst", "jv-Java-t-jv-latn-m0-jgst"),
 }
 
 
@@ -69,15 +72,20 @@ def cases_of(transform_id: str):
 
 
 def round_trip(transform_id: str) -> int:
-    back_id = ROUND_TRIPS[transform_id]
-    tr, back = load(TRANSFORMS / f"{transform_id}.xml"), load(TRANSFORMS / f"{back_id}.xml")
+    chain = ROUND_TRIPS[transform_id]
+    back_id = " ; ".join(chain)
+    tr = load(TRANSFORMS / f"{transform_id}.xml")
+    links = [load(TRANSFORMS / f"{i}.xml") for i in chain]
     inputs = [s for _, s, _, g in cases_of(transform_id) if "one way" not in g]
-    inputs += [e for _, _, e, _ in cases_of(back_id)]
+    if len(chain) == 1:
+        inputs += [e for _, _, e, _ in cases_of(chain[0])]
     inputs = list(dict.fromkeys(inputs))
     failures = 0
     for source in inputs:
         there = tr.transliterate(source)
-        again = back.transliterate(there)
+        again = there
+        for link in links:
+            again = link.transliterate(again)
         if again != source:
             failures += 1
             print(f"{transform_id} then {back_id}: {source}  {visible(source)}")

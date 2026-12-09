@@ -1,0 +1,271 @@
+# jv-Latn-t-jv-java-m0-trad: Traditional aksara Jawa → Latin Javanese (PUJL), with word spaces
+# Orthography: Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, 2021), Traditional; "p. n" is its printed page.
+# The aksara are Traditional: the test data of jv-Latn-t-jv-latn-m0-jgst through jv-Java-t-jv-latn-m0-jgst,
+# and KAJ's Traditional examples in that of jv-Java-t-jv-latn-m0-jgst (groups keep their titles).
+# The Traditional chain, jv-Latn-t-jv-latn-m0-jgst then jv-Java-t-jv-latn-m0-jgst, turns every expected
+# Latin here back into its aksara, except in the last group.
+# Word ends in Traditional spelling: after wignyan and cecak (KAJ pp. 84-85); after layar before swara or a consonant that is not doubled (p. 84); between k and sa, n or s and ca ja ṭa ḍa (pp. 125-129)
+ꦏꦕꦁꦲꦶꦗꦺꦴ	kacang ijo
+ꦒꦗꦃꦩꦠꦶ	gajah mati
+ꦧꦺꦴꦕꦃꦕꦶꦭꦶꦏ꧀	bocah cilik
+ꦮꦺꦴꦁꦭꦤꦁ	wong lanang
+ꦥꦱꦂꦏꦺꦴꦠ	pasar kota
+ꦧꦸꦧꦂꦱꦼꦏꦺꦴꦭꦃ	bubar sekolah
+ꦥꦱꦂꦆꦗꦺꦴ	pasar Ijo
+ꦥꦱꦂꦏ꧀ꦭꦼꦮꦼꦂ	pasar klewer
+ꦥꦱꦂꦱ꧀ꦭꦩꦼꦠ꧀	pasar slamet
+ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉	simbah sampun dhahar.
+ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃꦥꦫꦶꦁꦫꦲ꧀ꦩꦠ꧀꧈	gusti Allah paring rahmat.
+ꦥꦏ꧀ꦱꦭꦶꦩ꧀	pak salim
+ꦠꦸꦭꦶꦱ꧀ꦕꦫ	tulis cara
+ꦭꦤ꧀ꦝꦸꦮꦶꦠ꧀	lan dhuwit
+ꦭꦮꦁꦗꦼꦟ꧀ꦝꦺꦭ	lawang jendhéla
+ꦝꦸꦮꦶꦠ꧀ꦏꦼꦂꦠ꧀ꦠꦱ꧀	dhuwitkertas
+# Not word ends: the same signs and letters inside a word
+ꦧꦔ꧀ꦏꦶꦠ꧀	bangkit
+ꦩꦲ꧀ꦏꦺꦴꦠ	mahkota
+ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀	panghasilan
+ꦏꦂꦩ꧀ꦩ	karma
+ꦏꦂꦰ	karsa
+ꦮꦂꦟ	warna
+ꦱꦏꦂꦪꦾ	sakarya
+ꦥꦼꦂꦭ꧀ꦭꦸ	perlu
+ꦢꦶꦂꦲꦩ꧀	dirham
+ꦱ꧀ꦩꦂꦠ꧀	smart
+ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀	ngabdurrahman
+ꦏꦚ꧀ꦕ	kanca
+ꦏꦼꦟ꧀ꦝꦶꦭ꧀	kendhil
+ꦥꦯ꧀ꦕꦶꦩ	pascima
+ꦥꦼꦰ꧀ꦛꦶ	pesthi
+ꦩꦶꦰ꧀ꦏꦶꦤ꧀	miskin
+ꦥꦏ꧀ꦰ	paksa
+ꦧꦼꦫꦱ꧀ꦏꦸ	berasku
+ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ	dakslonjoraké
+# Wignyan and layar inside a word (p. 84)
+ꦒꦗꦃ	gajah
+ꦱꦮꦃ	sawah
+ꦧꦿꦲ꧀ꦩꦤ	brahmana
+ꦲꦺꦴꦩꦃ	omah
+ꦧꦲ꧀ꦠꦼꦫ	bahtera
+ꦥꦂꦔꦠ꧀	parngat
+ꦥꦂꦏ꧀ꦏꦶꦂ	parkir
+ꦏꦼꦂꦚ	kernya
+# Cecak inside a word, pangkon, cakra, keret, pengkal (p. 85)
+ꦏꦕꦁ	kacang
+ꦧꦮꦁ	bawang
+ꦥꦔ꧀ꦏꦸꦂ	pangkur
+ꦭꦮꦁ	lawang
+ꦏꦔ꧀ꦒꦺꦴ	kanggo
+ꦧꦥꦏ꧀	bapak
+ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ	bapak, ibu
+ꦧꦥꦏ꧀꧈	bapak.
+ꦏꦿꦱ	krasa
+ꦥꦽꦭꦸ	prelu
+ꦱꦼꦠꦾ	setya
+# Pa cerek, nga lelet, swara dirgha (p. 67)
+ꦉꦱꦶꦏ꧀ꦉꦱꦶꦏ꧀	resik resik
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀	legeg legeg
+ꦉꦴꦔꦼꦴ	reungeu
+ꦲꦼꦋ	eleu
+# Taling tarung, wanda sigeg (p. 70)
+ꦤꦔ꧀ꦏ	nangka
+ꦠꦔ꧀ꦒ	tangga
+ꦲꦤꦏ꧀	anak
+ꦱꦶꦒꦂ	sigar
+ꦢꦭ꧀	dal
+ꦥꦤꦃ	panah
+ꦥꦁ	pang
+# Kata dasar (p. 97)
+ꦩꦱ꧀ꦱ	massa
+ꦧꦚꦸ	banyu
+ꦊꦔ	lenga
+ꦥꦿꦲꦫ	prahara
+ꦧꦲꦺ	bahé
+ꦥꦸꦤꦶꦏ	punika
+ꦩꦏꦠꦼꦤ꧀	makaten
+# Kata dasar: nasal before a pasangan (p. 98)
+ꦠꦩ꧀ꦥ	tampa
+ꦠꦟ꧀ꦝ	tandha
+ꦫꦟ꧀ꦝ	randha
+ꦫꦔ꧀ꦏ	rangka
+ꦫꦩ꧀ꦧ	ramba
+ꦱꦔ꧀ꦒ	sangga
+# Ha; nasal and s before a pasangan of another class (p. 125)
+ꦥꦶꦱꦲꦤ꧀	pisahan
+ꦠꦲꦸꦤ꧀	tahun
+ꦱꦲ	saha
+ꦥꦲꦸꦒꦼꦫꦤ꧀	pahugeran
+ꦮꦲꦤ	wahana
+ꦩꦲꦶꦢꦺꦴ	mahido
+ꦩꦔ꧀ꦏꦠ꧀	mangkat
+ꦲꦶꦔ꧀ꦒꦶꦃ	inggih
+ꦲꦔ꧀ꦒꦺꦴ	anggo
+ꦲꦸꦔ꧀ꦒꦸꦭ꧀	unggul
+ꦥꦚ꧀ꦕꦭ꧀	pancal
+ꦲꦚ꧀ꦗ꧀ꦭꦺꦴꦒ꧀	anjlog
+ꦩꦚ꧀ꦕꦸꦂ	mancur
+ꦩꦼꦯ꧀ꦗꦶꦢ꧀	mesjid
+ꦲꦸꦚ꧀ꦗꦸꦏ꧀	unjuk
+ꦏꦟ꧀ꦛꦺꦴꦁ	kanthong
+ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	pandhérék
+ꦏꦟ꧀ꦛꦶꦭ꧀	kanthil
+ꦉꦟ꧀ꦝꦁ	rendhang
+ꦩꦸꦟ꧀ꦝꦏ꧀	mundhak
+ꦫꦟ꧀ꦝꦸ	randhu
+ꦱꦸꦰ꧀ꦝꦸꦏ꧀	susdhuk
+# Dental class; kṣa in a word, ksa across words; three tiers (p. 126)
+ꦲꦤ꧀ꦠꦼꦧ꧀	anteb
+ꦲꦺꦱ꧀ꦠꦸ	éstu
+ꦲꦤ꧀ꦠꦼꦁ	anteng
+ꦩꦸꦱ꧀ꦠꦶꦏ	mustika
+ꦲꦤ꧀ꦢꦸꦩ꧀	andum
+ꦏꦱ꧀ꦢꦸ	kasdu
+ꦥꦼꦏ꧀ꦰ	peksa
+ꦥꦏ꧀ꦰꦶ	paksi
+ꦧꦏ꧀ꦰꦺꦴ	bakso
+ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀	pak sigit
+ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ	tumbassusu
+ꦲꦤꦏ꧀ꦏꦾꦲꦶ	anakkyahi
+ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménékklapa
+ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀	liwatkreteg
+ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ	mangankwéni
+ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀	nulisstatus
+ꦗꦸꦫꦸꦱꦤ꧀ꦥ꧀ꦱꦶꦏꦺꦴꦭꦺꦴꦒꦶ	jurusanpsikologi
+# Rangkep sigeg; ya and wa with pangkon; panglancar ha (p. 127)
+ꦲꦺꦴꦲꦏ꧀ꦰ꧀	ohaks
+ꦩꦺꦤ꧀ꦱ꧀ꦠꦿꦸꦮꦱꦶ	ménstruwasi
+ꦠꦏ꧀ꦠꦶꦏ꧀ꦢꦤ꧀ꦱ꧀ꦠꦿꦠꦼꦒꦶ	taktikdanstrategi
+ꦧꦺꦴꦪ꧀	boy
+ꦮꦺꦴꦮ꧀	wow
+ꦗꦺꦴꦪ꧀ꦏꦺꦴ	joyko
+ꦫꦺꦴꦪ꧀ꦏꦺꦴ	royko
+ꦫꦺꦪ꧀ꦤꦭ꧀ꦢꦶ	réynaldi
+ꦭꦸꦔꦲ	lungaha
+ꦩꦕꦲ	macaha
+ꦒꦮꦲ	gawaha
+ꦗꦒꦲ	jagaha
+ꦗ꦳ꦲꦺꦤꦭ꧀	zahénal
+ꦧꦲꦶꦏ꧀	bahik
+ꦗꦲꦸꦃ	jahuh
+ꦱꦲꦺꦴꦱ꧀	sahos
+# Panglancar ya and wa; na before ca ja and dha tha (p. 128)
+ꦧꦭꦶꦪ	baliya
+ꦠꦔꦶꦪ	tangiya
+ꦩꦿꦺꦤꦺꦪ	mrénéya
+ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ	biyologi
+ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ	géyografi
+ꦏꦿꦺꦪꦱꦶ	kréyasi
+ꦠꦸꦫꦸꦮ	turuwa
+ꦩꦼꦠꦸꦮ	metuwa
+ꦩ꧀ꦭꦼꦧꦸꦮ	mlebuwa
+ꦧꦸꦮꦠ꧀	buwat
+ꦱꦸꦮꦠꦸ	suwatu
+ꦥꦼꦭꦸꦮꦁ	peluwang
+ꦏꦚ꧀ꦗꦶ	kanji
+ꦏꦸꦚ꧀ꦕꦸꦁ	kuncung
+# Sa before dha tha ca ja ka; ka with pasangan ṣa (p. 129)
+ꦏꦰ꧀ꦝꦸꦠ꧀	kasdhut
+ꦩꦰ꧀ꦏꦼꦂ	masker
+ꦩꦸꦰ꧀ꦏꦶꦭ꧀	muskil
+ꦩꦸꦏ꧀ꦰ	muksa
+# Hanuswara prefixes (pp. 100-101)
+ꦤꦤ꧀ꦠꦁ	nantang
+ꦚꦩ꧀ꦧꦼꦂ	nyamber
+ꦔꦼꦭꦶꦂ	ngelir
+ꦔꦺꦢꦤ꧀	ngédan
+ꦔꦿꦸꦱꦏ꧀	ngrusak
+ꦔ꧀ꦭꦩꦂ	nglamar
+ꦔꦾꦏꦶꦤꦏꦺ	ngyakinaké
+ꦩꦸꦭꦁ	mulang
+ꦚꦸꦭꦶꦏ꧀	nyulik
+ꦩꦔꦤ꧀	mangan
+ꦲꦤ꧀ꦢꦢꦶ	andadi
+ꦲꦟ꧀ꦝꦼꦝꦼꦂ	andhedher
+ꦲꦩ꧀ꦧꦸꦮꦁ	ambuwang
+ꦥꦤꦼꦩ꧀ꦧꦃ	panembah
+ꦥꦚꦼꦫꦠ꧀	panyerat
+# Rekan (p. 68)
+ꦏ꦳ꦸꦠ꧀ꦧꦃ	khutbah
+ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀	pakkhatib
+ꦢ꦳ꦶꦏꦶꦂ	dzikir
+ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀	zamzam
+ꦒ꦳ꦥ꦳ꦸꦂ	ghafur
+ꦥ꦳ꦲꦩ꧀	faham
+ꦮ꦳ꦏꦸꦩ꧀	vakum
+ꦱ꦳ꦤꦮꦶꦪꦃ	tsanawiyah
+ꦰ꦳ꦧꦂ	shabar
+ꦯ꦳ꦫꦠ꧀	syarat
+ꦣ꦳ꦺꦴꦲꦶꦂ	zhohir
+# Seselan -in- with -an; panambang -a (p. 104)
+ꦏꦟ꧀ꦝ	kandha
+ꦏꦟ꧀ꦝꦲ	kandhaha
+ꦫꦸꦩꦔ꧀ꦱ	rumangsa
+ꦫꦸꦩꦔ꧀ꦱꦲ	rumangsaha
+ꦱꦶꦤꦩꦏꦤ꧀	sinamakan
+ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀	tinindhihan
+ꦭꦶꦤꦏꦺꦴꦤꦤ꧀	linakonan
+ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀	tinampanan
+ꦥꦶꦤꦪꦸꦔꦤ꧀	pinayungan
+ꦮꦶꦤꦼꦝꦏꦤ꧀	winedhakan
+# Panambang -i and -an: no doubled consonant in Traditional (p. 108)
+ꦚꦿꦶꦪꦺꦴꦱꦶ	nyriyosi
+ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ	digandhuli
+ꦏꦊꦧꦼꦠꦤ꧀	kalebetan
+ꦠꦶꦤꦸꦭꦶꦱꦤ꧀	tinulisan
+ꦏꦫꦠꦤꦤ꧀	karatanan
+ꦠꦶꦤꦶꦧꦤꦤ꧀	tinibanan
+# Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
+ꦩꦏ꦳꧀ꦭꦸꦏ꧀	makhluk
+ꦗ꦳ꦩꦤ꧀	zaman
+ꦥ꦳ꦶꦏꦶꦂ	fikir
+ꦮ꦳ꦺꦴꦏꦭ꧀	vokal
+ꦑ꦳ꦼꦤꦺꦴꦤ꧀	xenon
+ꦐꦸꦫꦤ꧀	quran
+ꦏ꦳ꦸꦱꦸꦱ꧀	khusus
+ꦒ꦳ꦲꦶꦧ꧀	ghahib
+ꦱ꦳ꦸꦤꦩꦶ	tsunami
+ꦰ꦳ꦭꦠ꧀	shalat
+ꦲ꦳ꦗꦶ	ḥaji
+ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀	jum‘at
+ꦏꦔ꦳꧀ꦧꦃ	ka‘bah
+ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ	‘idulfitri
+ꦩꦝ꧀ꦲꦧ꧀	madh ab
+# Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise
+ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
+ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀	agama Islam
+ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	undang Undang
+ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	akumangansega.
+# Third tier: allowed over la, wa, cakra, keret, pengkal or beside a pasangan ha sa pa (KAJ p. 126), else pangkon
+ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anak nglumpuk
+ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benikklambi
+ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlebu
+ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pelabuhan gdansk
+# Wignyan, cecak, layar before a hyphen or the end; reduplication
+ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	omah omah
+ꦥꦶꦫꦁꦥꦶꦫꦁ	pirang pirang
+ꦝꦂꦩ꧀ꦩ	dharma
+ꦱꦱ꧀ꦠꦿ	sastra
+ꦠꦏ꧀ꦰꦶꦃ	taksih
+# Scholarly spellings in the input
+ꦝꦸꦮꦶꦠ꧀	dhuwit
+ꦚꦚꦶ	nyanyi
+ꦔꦔ	nganga
+# Numbers and punctuation pass through
+ꦗꦩ꧀ ꧇꧓꧇	jam 3
+꧇꧑꧐꧐꧐꧐꧇	10000
+ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇	tanggal 17 maret 2020
+ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉	dhéwékékandha, “orasida”.
+ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ	R.M. sularta
+# ˆ (U+02C6) marks swara anywhere, for a converter that knows the word; ^ is read as ˆ
+ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	ˆAllah akbar
+ꦩꦄꦥ꦳꧀	ma Af
+ꦥꦏ꧀ꦄꦭꦶ	pak Ali
+ꦄꦏꦸ	ˆAku
+# s before the suffix -ku stays sa: KAJ's sa → ṣa rules are for roots and prefixed words (pp. 125-129)
+ꦠꦱ꧀ꦏꦸ꧉	tasku.
+# ê is pepet, as in the Dutch-era spelling
+ꦱꦼꦫꦠ꧀ꦫꦩ	serat rama
+ꦥꦼꦥꦼꦠ꧀	pepet
+# Murda and mahaprana, which PUJL writes as the plain letter (one way)
+ꦖꦤ꧀ꦢꦿ	candra
+ꦙꦤꦏ	janaka

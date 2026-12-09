@@ -71,6 +71,9 @@ ya with pengkal after layar, *ꦱꦏꦂꦪꦾ* → *sakarya*; ng and h closing a
 need nothing (*ꦧꦔ꧀ꦏꦶꦠ꧀* → *bangkit*, *ꦩꦲ꧀ꦏꦺꦴꦠ* → *mahkota*). The output of Traditional aksara is
 not checked against jv-Java-t-jv-latn, which writes Simplified.
 
+For text known to be Traditional, [jv-Latn-t-jv-java-m0-trad](jv-Latn-t-jv-java-m0-trad.md) also
+puts in the word spaces that Traditional spelling shows (*ꦥꦱꦂꦏꦺꦴꦠ* → *pasar kota*).
+
 ## Limits
 
 - Words that start with h lose it (*hawa* → *awa*). A nasal prefix keeps the ha it is written with

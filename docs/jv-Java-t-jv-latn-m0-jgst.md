@@ -39,6 +39,9 @@ were checked on page images, not the PDF's text layer.
 Also accepted: è for é; e, ĕ, ə for ě; precomposed or decomposed letters; capitals (aksara has
 no case); jh and jạ for j̣; ṛě for ṛö. See [Where KAJ disagrees with itself](#where-kaj-disagrees-with-itself).
 
+th dh jh zh ṭh ḍh are digraphs only where the h has no mark below: *tḫ* is t + ḫ (ꦠ꧀ꦏ꦳), *th̤* t +
+h̤ (ꦠ꧀ꦲ꦳), as in *fath̤* ꦥ꦳ꦠ꧀ꦲ꦳꧀. Likewise *dẓ* is d + ẓ, not dz.
+
 ## What it does
 
 - **A vowel right after a consonant** is that consonant's sandhangan. **Any other vowel** is

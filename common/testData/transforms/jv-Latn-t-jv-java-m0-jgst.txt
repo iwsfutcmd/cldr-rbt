@@ -30,6 +30,8 @@
 # Rekan, by the Arabic letter (DMG); two dots below where JGST has the dot-below letter
 ꦏ꦳ꦒ꦳ꦢ꦳ꦱ꦳ꦯ꦳ꦣ꦳ꦗ꦳ꦔ꦳ꦥ꦳ꦮ꦳ꦑ꦳ꦐ	ḫaġaḏaṯašaẓazaʿafavaxaqa
 ꦲ꦳ꦰ꦳ꦝ꦳ꦡ꦳	h̤as̤ad̤at̤a
+ꦥ꦳ꦠ꧀ꦲ꦳꧀	fat h̤
+ꦏ꦳ꦠ꧀ꦏ꦳	ḫatḫa
 # Any letter with cecak telu: U+20DB after it, or ꦳ itself
 ꦏ꦳ꦔ꦳ꦭ꦳ꦑ꦳	ḫaʿal⃛axa
 ꦏ꦳	ḫa
@@ -280,3 +282,5 @@
 ꦠꦱ꧀ꦏꦸ꧉	tasku.
 ꦱꦼꦫꦠ꧀ꦫꦩ	sěratrama
 ꦥꦼꦥꦼꦠ꧀	pěpět
+# Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
+ꦩꦝ꧀ꦲꦧ꧀	maḍ hab

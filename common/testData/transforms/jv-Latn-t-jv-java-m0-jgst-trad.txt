@@ -1,0 +1,270 @@
+# jv-Latn-t-jv-java-m0-jgst-trad: Traditional aksara Jawa → JGST, with word spaces
+# JGST as in Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, 2021), pp. ii-ix; "p. n" is its printed page.
+# The aksara are Traditional: the test data of jv-Latn-t-jv-latn-m0-jgst through jv-Java-t-jv-latn-m0-jgst,
+# and KAJ's Traditional examples in that of jv-Java-t-jv-latn-m0-jgst (groups keep their titles).
+# jv-Java-t-jv-latn-m0-jgst turns every expected JGST here back into its aksara.
+# Word ends in Traditional spelling: after wignyan and cecak (KAJ pp. 84-85); after layar before swara or a consonant that is not doubled (p. 84); between k and sa, n or s and ca ja ṭa ḍa (pp. 125-129)
+ꦏꦕꦁꦲꦶꦗꦺꦴ	kacaŋ hijo
+ꦒꦗꦃꦩꦠꦶ	gajaḥ mati
+ꦧꦺꦴꦕꦃꦕꦶꦭꦶꦏ꧀	bocaḥ cilik
+ꦮꦺꦴꦁꦭꦤꦁ	woŋ lanaŋ
+ꦥꦱꦂꦏꦺꦴꦠ	pasaṙ kota
+ꦧꦸꦧꦂꦱꦼꦏꦺꦴꦭꦃ	bubaṙ sěkolaḥ
+ꦥꦱꦂꦆꦗꦺꦴ	pasaṙ ijo
+ꦥꦱꦂꦏ꧀ꦭꦼꦮꦼꦂ	pasaṙ klěwěṙ
+ꦥꦱꦂꦱ꧀ꦭꦩꦼꦠ꧀	pasaṙ slamět
+ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉	simbaḥ sampun ḍahaṙ.
+ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃꦥꦫꦶꦁꦫꦲ꧀ꦩꦠ꧀꧈	gustiallaḥ pariŋ rahmat.
+ꦥꦏ꧀ꦱꦭꦶꦩ꧀	pak salim
+ꦠꦸꦭꦶꦱ꧀ꦕꦫ	tulis cara
+ꦭꦤ꧀ꦝꦸꦮꦶꦠ꧀	lan ḍuwit
+ꦭꦮꦁꦗꦼꦟ꧀ꦝꦺꦭ	lawaŋ jěṇḍéla
+ꦝꦸꦮꦶꦠ꧀ꦏꦼꦂꦠ꧀ꦠꦱ꧀	ḍuwitkěṙttas
+# Not word ends: the same signs and letters inside a word
+ꦧꦔ꧀ꦏꦶꦠ꧀	baṅkit
+ꦩꦲ꧀ꦏꦺꦴꦠ	mahkota
+ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀	paṅhasilan
+ꦏꦂꦩ꧀ꦩ	kaṙmma
+ꦏꦂꦰ	kaṙṣa
+ꦮꦂꦟ	waṙṇa
+ꦱꦏꦂꦪꦾ	sakaṙyỿa
+ꦥꦼꦂꦭ꧀ꦭꦸ	pěṙllu
+ꦢꦶꦂꦲꦩ꧀	diṙham
+ꦱ꧀ꦩꦂꦠ꧀	smaṙt
+ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀	ṅabduṙrahman
+ꦏꦚ꧀ꦕ	kañca
+ꦏꦼꦟ꧀ꦝꦶꦭ꧀	kěṇḍil
+ꦥꦯ꧀ꦕꦶꦩ	paścima
+ꦥꦼꦰ꧀ꦛꦶ	pěṣṭi
+ꦩꦶꦰ꧀ꦏꦶꦤ꧀	miṣkin
+ꦥꦏ꧀ꦰ	pakṣa
+ꦧꦼꦫꦱ꧀ꦏꦸ	běrasku
+ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ	dakṣloñjoraké
+# Wignyan and layar inside a word (p. 84)
+ꦒꦗꦃ	gajaḥ
+ꦱꦮꦃ	sawaḥ
+ꦧꦿꦲ꧀ꦩꦤ	bŕahmana
+ꦲꦺꦴꦩꦃ	homaḥ
+ꦧꦲ꧀ꦠꦼꦫ	bahtěra
+ꦥꦂꦔꦠ꧀	paṙṅat
+ꦥꦂꦏ꧀ꦏꦶꦂ	paṙkkiṙ
+ꦏꦼꦂꦚ	kěṙña
+# Cecak inside a word, pangkon, cakra, keret, pengkal (p. 85)
+ꦏꦕꦁ	kacaŋ
+ꦧꦮꦁ	bawaŋ
+ꦥꦔ꧀ꦏꦸꦂ	paṅkuṙ
+ꦭꦮꦁ	lawaŋ
+ꦏꦔ꧀ꦒꦺꦴ	kaṅgo
+ꦧꦥꦏ꧀	bapak
+ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ	bapak/hibu
+ꦧꦥꦏ꧀꧈	bapak.
+ꦏꦿꦱ	kŕasa
+ꦥꦽꦭꦸ	pŕělu
+ꦱꦼꦠꦾ	sětỿa
+# Pa cerek, nga lelet, swara dirgha (p. 67)
+ꦉꦱꦶꦏ꧀ꦉꦱꦶꦏ꧀	ṛsikṛsik
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀	ḷgěgḷgěg
+ꦉꦴꦔꦼꦴ	ṛöṅö
+ꦲꦼꦋ	hěḷö
+# Taling tarung, wanda sigeg (p. 70)
+ꦤꦔ꧀ꦏ	naṅka
+ꦠꦔ꧀ꦒ	taṅga
+ꦲꦤꦏ꧀	hanak
+ꦱꦶꦒꦂ	sigaṙ
+ꦢꦭ꧀	dal
+ꦥꦤꦃ	panaḥ
+ꦥꦁ	paŋ
+# Kata dasar (p. 97)
+ꦩꦱ꧀ꦱ	massa
+ꦧꦚꦸ	bañu
+ꦊꦔ	ḷṅa
+ꦥꦿꦲꦫ	pŕahara
+ꦧꦲꦺ	bahé
+ꦥꦸꦤꦶꦏ	punika
+ꦩꦏꦠꦼꦤ꧀	makatěn
+# Kata dasar: nasal before a pasangan (p. 98)
+ꦠꦩ꧀ꦥ	tampa
+ꦠꦟ꧀ꦝ	taṇḍa
+ꦫꦟ꧀ꦝ	raṇḍa
+ꦫꦔ꧀ꦏ	raṅka
+ꦫꦩ꧀ꦧ	ramba
+ꦱꦔ꧀ꦒ	saṅga
+# Ha; nasal and s before a pasangan of another class (p. 125)
+ꦥꦶꦱꦲꦤ꧀	pisahan
+ꦠꦲꦸꦤ꧀	tahun
+ꦱꦲ	saha
+ꦥꦲꦸꦒꦼꦫꦤ꧀	pahugěran
+ꦮꦲꦤ	wahana
+ꦩꦲꦶꦢꦺꦴ	mahido
+ꦩꦔ꧀ꦏꦠ꧀	maṅkat
+ꦲꦶꦔ꧀ꦒꦶꦃ	hiṅgiḥ
+ꦲꦔ꧀ꦒꦺꦴ	haṅgo
+ꦲꦸꦔ꧀ꦒꦸꦭ꧀	huṅgul
+ꦥꦚ꧀ꦕꦭ꧀	pañcal
+ꦲꦚ꧀ꦗ꧀ꦭꦺꦴꦒ꧀	hañjlog
+ꦩꦚ꧀ꦕꦸꦂ	mañcuṙ
+ꦩꦼꦯ꧀ꦗꦶꦢ꧀	měśjid
+ꦲꦸꦚ꧀ꦗꦸꦏ꧀	huñjuk
+ꦏꦟ꧀ꦛꦺꦴꦁ	kaṇṭoŋ
+ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	paṇḍérék
+ꦏꦟ꧀ꦛꦶꦭ꧀	kaṇṭil
+ꦉꦟ꧀ꦝꦁ	ṛṇḍaŋ
+ꦩꦸꦟ꧀ꦝꦏ꧀	muṇḍak
+ꦫꦟ꧀ꦝꦸ	raṇḍu
+ꦱꦸꦰ꧀ꦝꦸꦏ꧀	suṣḍuk
+# Dental class; kṣa in a word, ksa across words; three tiers (p. 126)
+ꦲꦤ꧀ꦠꦼꦧ꧀	hantěb
+ꦲꦺꦱ꧀ꦠꦸ	héstu
+ꦲꦤ꧀ꦠꦼꦁ	hantěŋ
+ꦩꦸꦱ꧀ꦠꦶꦏ	mustika
+ꦲꦤ꧀ꦢꦸꦩ꧀	handum
+ꦏꦱ꧀ꦢꦸ	kasdu
+ꦥꦼꦏ꧀ꦰ	pěkṣa
+ꦥꦏ꧀ꦰꦶ	pakṣi
+ꦧꦏ꧀ꦰꦺꦴ	bakṣo
+ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀	pak sigit
+ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ	tumbassusu
+ꦲꦤꦏ꧀ꦏꦾꦲꦶ	hanakkỿahi
+ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménékklapa
+ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀	liwatkŕětěg
+ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ	maṅankwéni
+ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀	nulisstatus
+ꦗꦸꦫꦸꦱꦤ꧀ꦥ꧀ꦱꦶꦏꦺꦴꦭꦺꦴꦒꦶ	jurusanpsikologi
+# Rangkep sigeg; ya and wa with pangkon; panglancar ha (p. 127)
+ꦲꦺꦴꦲꦏ꧀ꦰ꧀	hohakṣ
+ꦩꦺꦤ꧀ꦱ꧀ꦠꦿꦸꦮꦱꦶ	ménstŕuwasi
+ꦠꦏ꧀ꦠꦶꦏ꧀ꦢꦤ꧀ꦱ꧀ꦠꦿꦠꦼꦒꦶ	taktikdanstŕatěgi
+ꦧꦺꦴꦪ꧀	boy
+ꦮꦺꦴꦮ꧀	wow
+ꦗꦺꦴꦪ꧀ꦏꦺꦴ	joyko
+ꦫꦺꦴꦪ꧀ꦏꦺꦴ	royko
+ꦫꦺꦪ꧀ꦤꦭ꧀ꦢꦶ	réynaldi
+ꦭꦸꦔꦲ	luṅaha
+ꦩꦕꦲ	macaha
+ꦒꦮꦲ	gawaha
+ꦗꦒꦲ	jagaha
+ꦗ꦳ꦲꦺꦤꦭ꧀	zahénal
+ꦧꦲꦶꦏ꧀	bahik
+ꦗꦲꦸꦃ	jahuḥ
+ꦱꦲꦺꦴꦱ꧀	sahos
+# Panglancar ya and wa; na before ca ja and dha tha (p. 128)
+ꦧꦭꦶꦪ	baliya
+ꦠꦔꦶꦪ	taṅiya
+ꦩꦿꦺꦤꦺꦪ	mŕénéya
+ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ	biyologi
+ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ	géyogŕafi
+ꦏꦿꦺꦪꦱꦶ	kŕéyasi
+ꦠꦸꦫꦸꦮ	turuwa
+ꦩꦼꦠꦸꦮ	mětuwa
+ꦩ꧀ꦭꦼꦧꦸꦮ	mlěbuwa
+ꦧꦸꦮꦠ꧀	buwat
+ꦱꦸꦮꦠꦸ	suwatu
+ꦥꦼꦭꦸꦮꦁ	pěluwaŋ
+ꦏꦚ꧀ꦗꦶ	kañji
+ꦏꦸꦚ꧀ꦕꦸꦁ	kuñcuŋ
+# Sa before dha tha ca ja ka; ka with pasangan ṣa (p. 129)
+ꦏꦰ꧀ꦝꦸꦠ꧀	kaṣḍut
+ꦩꦰ꧀ꦏꦼꦂ	maṣkěṙ
+ꦩꦸꦰ꧀ꦏꦶꦭ꧀	muṣkil
+ꦩꦸꦏ꧀ꦰ	mukṣa
+# Hanuswara prefixes (pp. 100-101)
+ꦤꦤ꧀ꦠꦁ	nantaŋ
+ꦚꦩ꧀ꦧꦼꦂ	ñamběṙ
+ꦔꦼꦭꦶꦂ	ṅěliṙ
+ꦔꦺꦢꦤ꧀	ṅédan
+ꦔꦿꦸꦱꦏ꧀	ṅŕusak
+ꦔ꧀ꦭꦩꦂ	ṅlamaṙ
+ꦔꦾꦏꦶꦤꦏꦺ	ṅỿakinaké
+ꦩꦸꦭꦁ	mulaŋ
+ꦚꦸꦭꦶꦏ꧀	ñulik
+ꦩꦔꦤ꧀	maṅan
+ꦲꦤ꧀ꦢꦢꦶ	handadi
+ꦲꦟ꧀ꦝꦼꦝꦼꦂ	haṇḍěḍěṙ
+ꦲꦩ꧀ꦧꦸꦮꦁ	hambuwaŋ
+ꦥꦤꦼꦩ꧀ꦧꦃ	paněmbaḥ
+ꦥꦚꦼꦫꦠ꧀	pañěrat
+# Rekan (p. 68)
+ꦏ꦳ꦸꦠ꧀ꦧꦃ	ḫutbaḥ
+ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀	pakḫatib
+ꦢ꦳ꦶꦏꦶꦂ	ḏikiṙ
+ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀	zamzam
+ꦒ꦳ꦥ꦳ꦸꦂ	ġafuṙ
+ꦥ꦳ꦲꦩ꧀	faham
+ꦮ꦳ꦏꦸꦩ꧀	vakum
+ꦱ꦳ꦤꦮꦶꦪꦃ	ṯanawiyaḥ
+ꦰ꦳ꦧꦂ	s̤abaṙ
+ꦯ꦳ꦫꦠ꧀	šarat
+ꦣ꦳ꦺꦴꦲꦶꦂ	ẓohiṙ
+# Seselan -in- with -an; panambang -a (p. 104)
+ꦏꦟ꧀ꦝ	kaṇḍa
+ꦏꦟ꧀ꦝꦲ	kaṇḍaha
+ꦫꦸꦩꦔ꧀ꦱ	rumaṅsa
+ꦫꦸꦩꦔ꧀ꦱꦲ	rumaṅsaha
+ꦱꦶꦤꦩꦏꦤ꧀	sinamakan
+ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀	tiniṇḍihan
+ꦭꦶꦤꦏꦺꦴꦤꦤ꧀	linakonan
+ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀	tinampanan
+ꦥꦶꦤꦪꦸꦔꦤ꧀	pinayuṅan
+ꦮꦶꦤꦼꦝꦏꦤ꧀	winěḍakan
+# Panambang -i and -an: no doubled consonant in Traditional (p. 108)
+ꦚꦿꦶꦪꦺꦴꦱꦶ	ñŕiyosi
+ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ	digaṇḍuli
+ꦏꦊꦧꦼꦠꦤ꧀	kaḷbětan
+ꦠꦶꦤꦸꦭꦶꦱꦤ꧀	tinulisan
+ꦏꦫꦠꦤꦤ꧀	karatanan
+ꦠꦶꦤꦶꦧꦤꦤ꧀	tinibanan
+# Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
+ꦩꦏ꦳꧀ꦭꦸꦏ꧀	maḫluk
+ꦗ꦳ꦩꦤ꧀	zaman
+ꦥ꦳ꦶꦏꦶꦂ	fikiṙ
+ꦮ꦳ꦺꦴꦏꦭ꧀	vokal
+ꦑ꦳ꦼꦤꦺꦴꦤ꧀	xěnon
+ꦐꦸꦫꦤ꧀	quran
+ꦏ꦳ꦸꦱꦸꦱ꧀	ḫusus
+ꦒ꦳ꦲꦶꦧ꧀	ġahib
+ꦱ꦳ꦸꦤꦩꦶ	ṯunami
+ꦰ꦳ꦭꦠ꧀	s̤alat
+ꦲ꦳ꦗꦶ	h̤aji
+ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀	jumʿat
+ꦏꦔ꦳꧀ꦧꦃ	kaʿbaḥ
+ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ	ʿidulfitŕi
+ꦩꦝ꧀ꦲꦧ꧀	maḍ hab
+# Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise
+ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ṅajakˆabdul
+ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀	hagamaislam
+ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	hundaŋ undaŋ
+ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	hakumaṅansěga.
+# Third tier: allowed over la, wa, cakra, keret, pengkal or beside a pasangan ha sa pa (KAJ p. 126), else pangkon
+ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	hanakṅlumpuk
+ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	běnikklambi
+ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlěbu
+ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pělabuhan/gdanṣk
+# Wignyan, cecak, layar before a hyphen or the end; reduplication
+ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	homaḥ homaḥ
+ꦥꦶꦫꦁꦥꦶꦫꦁ	piraŋ piraŋ
+ꦝꦂꦩ꧀ꦩ	ḍaṙmma
+ꦱꦱ꧀ꦠꦿ	sastŕa
+ꦠꦏ꧀ꦰꦶꦃ	takṣiḥ
+# Scholarly spellings in the input
+ꦝꦸꦮꦶꦠ꧀	ḍuwit
+ꦚꦚꦶ	ñañi
+ꦔꦔ	ṅaṅa
+# Numbers and punctuation pass through
+ꦗꦩ꧀ ꧇꧓꧇	jam 3
+꧇꧑꧐꧐꧐꧐꧇	10000
+ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇	taṅgal 17 maṛt 2020
+ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉	ḍéwékékaṇḍa:horasida:.
+ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ	ra,ma, sulaṙtta
+# ch and jh: ca murda and ja mahaprana, as KAJ's table has them (p. iii)
+ꦖꦤ꧀ꦢꦿ	c̣andŕa
+ꦙꦤꦏ	j̣anaka
+# ˆ (U+02C6) marks swara anywhere, for a converter that knows the word; ^ is read as ˆ
+ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	allaḥ hakbaṙ
+ꦩꦄꦥ꦳꧀	maaf
+ꦥꦏ꧀ꦄꦭꦶ	pakˆali
+ꦄꦏꦸ	aku
+# s before the suffix -ku stays sa: KAJ's sa → ṣa rules are for roots and prefixed words (pp. 125-129)
+ꦠꦱ꧀ꦏꦸ꧉	tasku.
+# ê is pepet, as in the Dutch-era spelling
+ꦱꦼꦫꦠ꧀ꦫꦩ	sěratrama
+ꦥꦼꦥꦼꦠ꧀	pěpět

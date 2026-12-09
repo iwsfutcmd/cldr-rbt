@@ -52,7 +52,9 @@ The space is a word boundary in nearly every case (*jagat hana*), but the transf
 ## Limits
 
 - Word boundaries are not restored. A word-final consonant and the next word's pasangan look like
-  a cluster in a word.
+  a cluster in a word. For Traditional aksara,
+  [jv-Latn-t-jv-java-m0-jgst-trad](jv-Latn-t-jv-java-m0-jgst-trad.md) puts a space where the
+  spelling shows a word end.
 - i Kawi ꦅ has no JGST letter and is written *i*, like ꦆ.
 - A tolong ꦵ that is not after taling or dirga mure, keret with tarung, and other sequences
   jv-Java-t-jv-latn-m0-jgst does not make, are written letter by letter, and may not come back

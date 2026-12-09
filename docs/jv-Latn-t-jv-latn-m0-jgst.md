@@ -111,5 +111,7 @@ pp. v and 130) and kh gh, below.
 
 - JGST is written in lowercase, in NFC.
 - Spaces, hyphens, digits and punctuation pass through. jv-Java-t-jv-latn-m0-jgst handles them.
+- ḍ or ṭ before h gets a space, or JGST would read ḍh ṭh (ꦞ ꦜ): *madhhab* → *maḍ hab*.
+- ‘ before a word's first letter is ‘ain, as between letters: *‘idul* → *ʿidul* (KAJ p. 8).
 - Abbreviations with a full stop are spelled as syllables, as in jv-Java-t-jv-latn:
   *R.M.* → *ra,ma,*.

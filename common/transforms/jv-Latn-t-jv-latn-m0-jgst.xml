@@ -83,6 +83,7 @@ $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
 
 [:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah
+[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;     # before one: ‘idul (KAJ p. 8)
 
 $prevWord [:Zs:]+ { A i } $lc → ꜽ ;
 [:L:] $hyphen { A i } $lc → ꜽ ;
@@ -220,7 +221,9 @@ $sp = [[:Zs:] $hyphen] ;
 ######################################################################
 
 e → ě ;
+D } h → ḍ ' ' ;                 # ḍ h, not ḍh (ꦞ): madhhab → maḍ hab
 D → ḍ ;
+T } h → ṭ ' ' ;
 T → ṭ ;
 X → c \u0323 ;
 W → j \u0323 ;
