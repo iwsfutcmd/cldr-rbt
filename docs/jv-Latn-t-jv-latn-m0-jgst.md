@@ -38,7 +38,7 @@ the JGST that gives it.
 | ha starting a word, and between a, o and a vowel | ana, taun, hoaks | hana, tahun, hohakṣ | ꦲꦤ, ꦠꦲꦸꦤ꧀, ꦲꦺꦴꦲꦏ꧀ꦰ꧀ | pp. 124-127 |
 | ya after i e é, wa after u | biologi, buat | biyologi, buwat | ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ, ꦧꦸꦮꦠ꧀ | p. 128 |
 | A nasal prefix that does not fuse takes ha | ndadi, mbuwang | handadi, hambuwaŋ | ꦲꦤ꧀ꦢꦢꦶ, ꦲꦩ꧀ꦧꦸꦮꦁ | p. 101 |
-| e is pepet ě, as are ê ĕ ə (ê in the Dutch-era spelling); é è are taling é | Sêrat, pêpêt, sore | sěrat, pěpět, soré | ꦱꦼꦫꦠ꧀, ꦥꦼꦥꦼꦠ꧀, ꦱꦺꦴꦫꦺ | |
+| e is pepet ě, as are ê ĕ ə (ê in the Dutch-era spelling); é è are taling é | Sêrat, pêpêt, soré | sěrat, pěpět, soré | ꦱꦼꦫꦠ꧀, ꦥꦼꦥꦼꦠ꧀, ꦱꦺꦴꦫꦺ | |
 | eu is pepet with tarung | reungeu | ṛöṅö | ꦉꦴꦔꦼꦴ | p. 67 |
 | Cakra, keret, pengkal after a consonant | krasa, prelu, setya | kŕasa, pŕělu, sětỿa | ꦏꦿꦱ, ꦥꦽꦭꦸ, ꦱꦼꦠꦾ | p. 85 |
 | re, le: pa cerek, nga lelet; pasangan la + pepet after a consonant in a word | resik, lenga, klebu | ṛsik, ḷṅa, klěbu | ꦉꦱꦶꦏ꧀, ꦊꦔ, ꦏ꧀ꦭꦼꦧꦸ | pp. 67, 86, 97 |
