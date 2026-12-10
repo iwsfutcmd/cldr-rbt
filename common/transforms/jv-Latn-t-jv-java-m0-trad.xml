@@ -41,8 +41,8 @@ For terms of use, see http://www.unicode.org/copyright.html
 # written; swara after a word is a capitalized word, and elsewhere takes
 # ˆ (U+02C6); a word starts at pasangan ha, pa cerek, nga lelet, and
 # where PUJL would read a dead consonant and a pasangan together;
-# pangkon + ZWNJ is a comma, or nothing where it stands for a third
-# tier (KAJ p. 126). Taling is é throughout.
+# pangkon + ZWNJ is a comma, or a space where it stands for a third
+# tier (KAJ p. 126: in Traditional writing that is across words). Taling is é throughout.
 #
 
 :: [[:Javanese:][:Common:][:Inherited:]] ;
@@ -68,8 +68,26 @@ $plain = [ꦏ ꦐ ꦒ ꦕ ꦗ ꦛ ꦝ ꦠ ꦢ ꦤ ꦥ ꦧ ꦩ ꦭ ꦮ ꦱ] ;
 # 1. Rekan (KAJ p. 8)
 ######################################################################
 
+# A rekan after layar is doubled in Traditional writing like any letter
+# but ha, nga and nya (KAJ p. 84; KAJ gives no example with a rekan):
+# ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀ → parfum
+r { ꦏ꦳ ꧀ } ꦏ꦳ → ;
+r { ꦒ꦳ ꧀ } ꦒ꦳ → ;
+r { ꦢ꦳ ꧀ } ꦢ꦳ → ;
+r { ꦱ꦳ ꧀ } ꦱ꦳ → ;
+r { ꦯ꦳ ꧀ } ꦯ꦳ → ;
+r { ꦝ꦳ ꧀ } ꦝ꦳ → ;
+r { ꦣ꦳ ꧀ } ꦣ꦳ → ;
+r { ꦗ꦳ ꧀ } ꦗ꦳ → ;
+r { ꦔ꦳ ꧀ } ꦔ꦳ → ;
+r { ꦲ꦳ ꧀ } ꦲ꦳ → ;
+r { ꦰ꦳ ꧀ } ꦰ꦳ → ;
+r { ꦭ꦳ ꧀ } ꦭ꦳ → ;
+r { ꦡ꦳ ꧀ } ꦡ꦳ → ;
+r { ꦥ꦳ ꧀ } ꦥ꦳ → ;
+r { ꦮ꦳ ꧀ } ꦮ꦳ → ;
+r { ꦑ꦳ ꧀ } ꦑ꦳ → ;
 ꦔ꦳ } ꧀ [^ꦀ-ꦲ] → ʿ ;            # ‘ain not before a letter: ʿ
-ꦔ꦳ } ꧀ $ → ʿ ;
 ꦏ꦳ } $after → kh ;  ꦏ꦳ → kha ;
 ꦒ꦳ } $after → gh ;  ꦒ꦳ → gha ;
 ꦢ꦳ } $after → dz ;  ꦢ꦳ → dza ;
@@ -243,9 +261,6 @@ r { ꦪ } ꦾ → ;
 ꦂ } [ꦤ ꦱ] ꧀ → 'r ' ;               # ṇa and ṣa even closing a word
 ꦂ } ꦪ [^꧀ ꦾ ꦿ] → 'r ' ;
 ꦂ } [$vowelSwara ꦊ ꦋ] → 'r ' ;
-# Ha after wignyan starts a word: rawuh ana. (After layar it may not:
-# dirham.)
-ꦃ } ꦲ → 'h ' ;
 [ꦀ ꦁ] → ng ;
 ꦂ → r ;
 ꦃ → h ;
@@ -310,11 +325,13 @@ $wordStart { ꦎ → \u02C6 O ;
 $below = [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ;          # pasangan that hang below the line
 $third = $below ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] ;
 n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
-꧀ \u200C } $third → ;   # a visible pangkon instead of a third tier
+꧀ \u200C } $third → ' ' ;   # a visible pangkon instead of a third tier: in
+                                  # Traditional writing only across words (gad mgi)
 ꧀ \u200C → ', ' ;                       # bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ (KAJ p. 24)
 ꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
 # Pasangan ha: in a Javanese word a consonant does not close a syllable
 # before ha, so a word starts (mangan ati, not manganhati)
+‘ { ꧀ } ꦲ → ;                         # ‘ain before ha: ma‘had
 ꧀ } ꦲ → ' ' ;
 ꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
 # PUJL would read these as one letter or a cluster, so a word starts
@@ -323,7 +340,8 @@ n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
 n { ꧀ } [ꦒ ꦓ] → ' ' ;
 t { ꧀ } [ꦱ ꦯ ꦰ] → ' ' ;
 d { ꧀ } [ꦗ ꦝ ꦣ] ꦳ → ' ' ;
-ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # Traditional ng inside a word: pangrasa
+ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays in the word (KAJ writes
+                                        # pangrasa ꦥꦔꦿꦱ, with cakra)
 ꧀ } [ꦫ ꦬ ꦪ] → ' ' ;
 ꧀ ꧈ → '.' ;                            # pada lingsa after pangkon ends a sentence
 ꧀ → ;

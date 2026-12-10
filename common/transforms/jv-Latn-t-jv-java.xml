@@ -39,7 +39,7 @@ For terms of use, see http://www.unicode.org/copyright.html
 #     or a pasangan that PUJL would read with it as one letter or a
 #     cluster (lan gelas, serat rama, arek arek), and at nga before la,
 #     wa, cakra and pengkal;
-#   - pangkon + ZWNJ is a comma, or a space where it stands for a
+#   - pangkon + ZWNJ is a comma, or nothing where it stands for a
 #     third tier (KAJ p. 126).
 # Taling is é throughout: the aksara do not say é or è.
 #
@@ -59,8 +59,26 @@ $prevWord = [[:L:][:M:][:N:] , ;] ;
 # 1. Rekan (KAJ p. 8)
 ######################################################################
 
+# A rekan after layar is doubled in Traditional writing like any letter
+# but ha, nga and nya (KAJ p. 84; KAJ gives no example with a rekan):
+# ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀ → parfum
+r { ꦏ꦳ ꧀ } ꦏ꦳ → ;
+r { ꦒ꦳ ꧀ } ꦒ꦳ → ;
+r { ꦢ꦳ ꧀ } ꦢ꦳ → ;
+r { ꦱ꦳ ꧀ } ꦱ꦳ → ;
+r { ꦯ꦳ ꧀ } ꦯ꦳ → ;
+r { ꦝ꦳ ꧀ } ꦝ꦳ → ;
+r { ꦣ꦳ ꧀ } ꦣ꦳ → ;
+r { ꦗ꦳ ꧀ } ꦗ꦳ → ;
+r { ꦔ꦳ ꧀ } ꦔ꦳ → ;
+r { ꦲ꦳ ꧀ } ꦲ꦳ → ;
+r { ꦰ꦳ ꧀ } ꦰ꦳ → ;
+r { ꦭ꦳ ꧀ } ꦭ꦳ → ;
+r { ꦡ꦳ ꧀ } ꦡ꦳ → ;
+r { ꦥ꦳ ꧀ } ꦥ꦳ → ;
+r { ꦮ꦳ ꧀ } ꦮ꦳ → ;
+r { ꦑ꦳ ꧀ } ꦑ꦳ → ;
 ꦔ꦳ } ꧀ [^ꦀ-ꦲ] → ʿ ;            # ‘ain not before a letter: ʿ
-ꦔ꦳ } ꧀ $ → ʿ ;
 ꦏ꦳ } $after → kh ;  ꦏ꦳ → kha ;
 ꦒ꦳ } $after → gh ;  ꦒ꦳ → gha ;
 ꦢ꦳ } $after → dz ;  ꦢ꦳ → dza ;
@@ -282,6 +300,7 @@ n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
 ꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
 # Pasangan ha: in a Javanese word a consonant does not close a syllable
 # before ha, so a word starts (mangan ati, not manganhati)
+‘ { ꧀ } ꦲ → ;                         # ‘ain before ha: ma‘had
 ꧀ } ꦲ → ' ' ;
 ꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
 # PUJL would read these as one letter or a cluster, so a word starts
@@ -290,7 +309,8 @@ n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
 n { ꧀ } [ꦒ ꦓ] → ' ' ;
 t { ꧀ } [ꦱ ꦯ ꦰ] → ' ' ;
 d { ꧀ } [ꦗ ꦝ ꦣ] ꦳ → ' ' ;
-ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # Traditional ng inside a word: pangrasa
+ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays in the word (KAJ writes
+                                        # pangrasa ꦥꦔꦿꦱ, with cakra)
 ꧀ } [ꦫ ꦬ ꦪ] → ' ' ;
 ꧀ ꧈ → '.' ;                            # pada lingsa after pangkon ends a sentence
 ꧀ → ;

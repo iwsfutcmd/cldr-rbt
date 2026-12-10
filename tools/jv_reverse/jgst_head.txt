@@ -1,0 +1,28 @@
+#
+# Javanese: Javanese script → JGST Latin (jv-Java → jv-Latn/JGST)
+#
+# Output is the Javanese General System of Transliteration (JGST), the
+# letter-for-letter Latin of Tata Tulis Aksara Jawa: Simplified dan
+# Tradisional (Kongres Aksara Jawa I, Yogyakarta, 2021), pp. ii-ix, with
+# rekan by the Arabic letter they write. It is the inverse of
+# jv-Java-t-jv-latn-m0-jgst: that transform turns this output back into
+# the same aksara.
+#
+# Aksara are written without spaces, so the output has none between
+# words either. Where letters alone would read differently, the output
+# marks it:
+#   - swara after a dead consonant takes ˆ (U+02C6): ꦥꦏ꧀ꦄꦭꦶ → pakˆali,
+#     as does ě or ö after ṛ ḷ (ꦉꦄꦼ → ṛˆě);
+#   - a dead consonant and a pasangan that would read as one letter are
+#     split by a space: ꦗꦒꦠ꧀ꦲꦤ → jagat hana, not jagathana (th is ꦡ);
+#     likewise d h, ṭ h, ḍ h, j h, z h, d z, j ñ;
+#   - a visible pangkon (pangkon + ZWNJ, or before a space) is /.
+#
+
+:: [[:Javanese:][:Common:][:Inherited:]] ;
+
+$kill = [꦳-꧀] ;           # cecak telu, sandhangan, medials, pangkon
+$after = [ꦴ-꧀] ;          # the same, after cecak telu
+$vowelSwara = [ꦄ ꦅ ꦆ ꦇ ꦈ ꦌ ꦍ ꦎ] ;
+$letter = [ꦀ-ꦲ] ;
+

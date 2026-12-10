@@ -268,3 +268,6 @@
 # ê is pepet, as in the Dutch-era spelling
 ꦱꦼꦫꦠ꧀ꦫꦩ	sěratrama
 ꦥꦼꦥꦼꦠ꧀	pěpět
+
+# Review fixes: pangkon and pada lungsi
+ꦲꦏꦸꦩꦔꦤ꧀꧉	hakumaṅan/.

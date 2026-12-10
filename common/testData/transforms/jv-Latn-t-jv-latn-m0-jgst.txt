@@ -253,3 +253,6 @@ tasku.	tasku.
 # ê is pepet, as in the Dutch-era spelling
 Sêrat Rama	sěrat rama
 pêpêt	pěpět
+
+# Review fixes: apostrophe after é
+Mé'raj	méʿŕaj

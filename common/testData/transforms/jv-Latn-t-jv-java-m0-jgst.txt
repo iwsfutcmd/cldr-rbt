@@ -284,3 +284,6 @@
 ꦥꦼꦥꦼꦠ꧀	pěpět
 # Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
 ꦩꦝ꧀ꦲꦧ꧀	maḍ hab
+
+# Review fixes: pangkon and pada lungsi
+ꦲꦏꦸꦩꦔꦤ꧀꧉	hakumaṅan/.

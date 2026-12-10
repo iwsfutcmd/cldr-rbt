@@ -164,3 +164,9 @@ ma^af	ꦩꦄꦥ꦳꧀
 # ê is pepet, as in the Dutch-era spelling
 Sêrat Rama	ꦱꦼꦫꦠ꧀ꦫꦩ
 pêpêt	ꦥꦼꦥꦼꦠ꧀
+
+# Review fixes: ZWNJ before a rekan after a comma; capital pepet before a nasal cluster
+Matur nuwun, Fauzi.	ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀‌ꦥ꦳ꦲꦸꦗ꦳ꦶ꧉
+Pak Ahmad, Khotib	ꦥꦏ꧀ꦄꦃꦩꦢ꧀‌ꦏ꦳ꦺꦴꦠꦶꦧ꧀
+Bu Endang	ꦧꦸꦄꦼꦤ꧀ꦢꦁ
+Pak Embun	ꦥꦏ꧀ꦄꦼꦩ꧀ꦧꦸꦤ꧀

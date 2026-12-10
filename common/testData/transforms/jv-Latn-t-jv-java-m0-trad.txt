@@ -269,3 +269,10 @@
 # Murda and mahaprana, which PUJL writes as the plain letter (one way)
 ꦖꦤ꧀ꦢꦿ	candra
 ꦙꦤꦏ	janaka
+
+# Review fixes: rekan doubled after layar; ‘ain before ha; visible pangkon for a third tier
+ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀	parfum
+ꦩꦸꦂꦯ꦳꧀ꦯ꦳ꦶꦢ꧀	mursyid
+ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an
+ꦩꦔ꦳꧀ꦲꦢ꧀	ma‘had
+ꦒꦢ꧀‌ꦩ꧀ꦒꦶ	gad mgi

@@ -82,7 +82,7 @@ $lc = [:Ll:] ;
 $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
 
-[:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah
+[[:L:][:M:]] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah, Mé'raj
 [^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;     # before one: ‘idul (KAJ p. 8)
 
 $prevWord [:Zs:]+ { A i } $lc → ꜽ ;
@@ -91,8 +91,7 @@ $prevWord [:Zs:]+ { A u } $lc → ꜷ ;
 [:L:] $hyphen { A u } $lc → ꜷ ;
 $prevWord [:Zs:]+ { ([AEIOU]) } [:M:]* $lc → $1 ;
 [:L:] $hyphen { ([AEIOU]) } [:M:]* $lc → $1 ;
-'^' → \u02C6 ;                    # ^ for ˆ
-\u02C6 { ([aeiouAEIOU]) → $1 ;    # ˆ marks swara: kept, so no ha or glide
+'^' → \u02C6 ;                    # ^ for ˆ, a letter (Lm): no ha or glide after it
 [^[:L:][:M:]] { ([aeiouAEIOU]) → h $1 ;
 
 :: Lower ;
@@ -124,7 +123,6 @@ s \u0323 → S ;                   # ṣ = rekan sha
 [^[:L:]] { ([b-d f-h j-n p-t v-z]) '.' → $1 a ',' ;
 
 :: NFC ;
-:: Null ;
 
 c h → X ;                        # cha = ca murda ꦖ (p. iii)
 j h → W ;                        # jha = ja mahaprana ꦙ (p. iii)
@@ -197,7 +195,6 @@ n } [T D] → ṇ ;
 k { s → ṣ ;                      # kṣa in a word (KAJ p. 126)
 s } [c j] → ś ;
 s } k u [^[:L:][:M:]] → s ;      # not across the suffix -ku: berasku (KAJ's rules are for roots and prefixes)
-s } k u $ → s ;
 s } [T D k] → ṣ ;
 
 # pengkal after a consonant (KAJ p. 85)

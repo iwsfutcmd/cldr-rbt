@@ -1,0 +1,38 @@
+#
+# Javanese: Javanese script → Latin (jv-Java → jv-Latn)
+#
+# Output is everyday Latin Javanese (PUJL), as Tata Tulis Aksara Jawa:
+# Simplified dan Tradisional (Kongres Aksara Jawa I, Yogyakarta, 2021)
+# pairs it with aksara: e = pepet, é = taling, o = taling tarung. It
+# reads Simplified and Traditional aksara alike. jv-Java-t-jv-latn turns
+# its output back into the same Simplified aksara.
+#
+# PUJL does not write what only aksara distinguish, so this transform
+# is lossy: murda and mahaprana are the plain letter, dirga the plain
+# vowel; for those, use jv-Latn-t-jv-java-m0-jgst. Aksara are written
+# without spaces, so words run on, except where the aksara show where a
+# word starts:
+#   - ha starting a word is not written (ꦲꦏꦸ → aku); elsewhere it is h;
+#   - swara after a word is a capitalized word (KAJ pp. 6-7):
+#     ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀ → ngajak Abdul. In a word, aa and éu take swara
+#     (maaf, néutron); where neither a capital nor that can say it, the
+#     swara takes ˆ (U+02C6): ꦄꦭ꧀ꦭꦃ at the start of a sentence → ˆallah;
+#   - a word starts after a dead consonant before pa cerek, nga lelet,
+#     or a pasangan that PUJL would read with it as one letter or a
+#     cluster (lan gelas, serat rama, arek arek), and at nga before la,
+#     wa, cakra and pengkal;
+#   - pangkon + ZWNJ is a comma, or nothing where it stands for a
+#     third tier (KAJ p. 126).
+# Taling is é throughout: the aksara do not say é or è.
+#
+
+:: [[:Javanese:][:Common:][:Inherited:]] ;
+
+$kill = [꦳-꧀] ;           # cecak telu, sandhangan, medials, pangkon
+$after = [ꦴ-꧀] ;          # the same, after cecak telu
+$letter = [ꦀ-ꦲ] ;
+$cons = [ꦏ-ꦲ] ;
+$vowelSwara = [ꦄ ꦅ ꦆ ꦇ ꦈ ꦌ ꦍ ꦎ] ;
+$wordStart = [^[:L:][:M:] ‘] ;
+$prevWord = [[:L:][:M:][:N:] , ;] ;
+

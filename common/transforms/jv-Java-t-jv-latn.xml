@@ -148,9 +148,10 @@ $num = [0-9 ꧈ ꧇] ;
 ######################################################################
 
 $L = [:L:] ;
-[^$L] { (m) } [b p] → a $1 ;
-[^$L] { (n) } [d t c j] → a $1 ;
-[^$L] { (n g) } [g k] → a $1 ;
+$M = [:M:] ;                             # Bu Endang: ꦄꦼ ends in a mark
+[^$L $M] { (m) } [b p] → a $1 ;
+[^$L $M] { (n) } [d t c j] → a $1 ;
+[^$L $M] { (n g) } [g k] → a $1 ;
 
 # A single letter with a full stop is an abbreviation (KAJ p. 30): the
 # letter's syllable and pada lingsa. R.M. Sularta → ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
@@ -221,7 +222,6 @@ $below = [$C - [ꦲ ꦱ ꦥ H T S F]] ;
 # re and le are pa cerek and nga lelet. After a dead consonant, re is
 # pasangan pa cerek; le is pasangan la with pepet in the same word and
 # pasangan nga lelet across words (KAJ p. 7, note b).
-꧀ $sp* { ꦫ e → ꦉ ;
 $C { ꦫ e → ꦽ ;                          # keret: prelu, krelip (KAJ p. 41)
 ꦫ e → ꦉ ;
 ꧀ { ꦭ e → ꦭꦼ ;
@@ -249,9 +249,8 @@ $C { ꦪ } $V → ꦾ ;                       # pengkal: setya, kyai
 # anak nglumpuk → ꦲꦤꦏ꧀ ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ (nga at the start of a word keeps la under it)
 ($C) } $sp* $below $sp* [$below - [ꦫ ꦪ]] → $1 ꧀ \u200C ;
 
-($C) } $sp* [$C $S] → $1 ꧀ ;             # pasangan, in a word or across
 ($C) } $V → $1 ;
-($C) → $1 ꧀ ;                            # before punctuation, digits, the end
+($C) → $1 ꧀ ;                            # pasangan before a letter, in a word or across; else pangkon
 
 :: Null ;
 
@@ -278,7 +277,7 @@ o → ꦺꦴ ;
 # ending a sentence, it takes pada lingsa where other letters take pada
 # lungsi (KAJ p. 24): bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ, bapak. → ꦧꦥꦏ꧀꧈
 # Before a letter it gets ZWNJ, or fonts read a pasangan.
-꧀ { ',' [:Zs:]* } [ꦄ-ꦲ] → \u200C ;
+꧀ { ',' [:Zs:]* } [ꦄ-ꦲ K D G Q T S Y F V Z X H N] → \u200C ;
 ꧀ { ',' [:Zs:]* → ;
 ꧀ { [. ? !] → ꧈ ;
 [, ;] → ꧈ ;

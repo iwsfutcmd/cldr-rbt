@@ -13,6 +13,9 @@ input, for every input in its test data (except groups whose title says
 "one way") and every expected output in the other transform's test data.
 Where the inverse is a chain of transforms, only the inputs are checked.
 
+The four aksara → Latin transforms are built by tools/jv_reverse/build.py;
+a run first checks that their XML is what that script builds.
+
 Needs PyICU (pip install PyICU). Exits non-zero on any failure.
 """
 
@@ -117,11 +120,27 @@ def run(transform_id: str) -> int:
     return failures
 
 
+def generated_up_to_date() -> bool:
+    """The generated XML matches what tools/jv_reverse/build.py builds."""
+    sys.path.insert(0, str(ROOT / "tools" / "jv_reverse"))
+    import build
+
+    stale = [
+        name
+        for name, text in build.build().items()
+        if (TRANSFORMS / f"{name}.xml").read_text(encoding="utf-8") != text
+    ]
+    for name in stale:
+        print(f"{name}: XML differs from tools/jv_reverse/build.py (rebuild it)")
+    return not stale
+
+
 def main(argv: list[str]) -> int:
     ids = argv or sorted(
         p.stem for p in TEST_DATA.glob("*.txt") if (TRANSFORMS / f"{p.stem}.xml").exists()
     )
-    return 1 if sum(run(i) for i in ids) else 0
+    ok = generated_up_to_date()
+    return 1 if sum(run(i) for i in ids) or not ok else 0
 
 
 if __name__ == "__main__":

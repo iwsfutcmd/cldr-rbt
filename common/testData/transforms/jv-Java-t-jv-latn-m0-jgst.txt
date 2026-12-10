@@ -282,3 +282,11 @@ běrasku	ꦧꦼꦫꦱ꧀ꦏꦸ
 tasku.	ꦠꦱ꧀ꦏꦸ꧉
 sěrat rama	ꦱꦼꦫꦠ꧀ꦫꦩ
 pěpět	ꦥꦼꦥꦼꦠ꧀
+
+# Review fixes: cecak telu after a dotted letter; apostrophe after a mark; pangkon before an apostrophe; /.  /-
+ḳ꦳i	ꦑ꦳ꦶ
+ṭ꦳a	ꦛ꦳
+mé'raj	ꦩꦺꦔ꦳꧀ꦫꦗ꧀
+maṅan'	ꦩꦔꦤ꧀'
+maṅan/.	ꦩꦔꦤ꧀꧉
+d/-ṅp	ꦢ꧀‌ꦔ꧀ꦥ꧀

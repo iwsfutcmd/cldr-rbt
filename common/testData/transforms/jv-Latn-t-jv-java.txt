@@ -365,3 +365,9 @@
 ꦄꦏꦸ	ˆAku
 ꦧꦼꦫꦱ꧀ꦏꦸ	berasku
 ꦠꦱ꧀ꦏꦸ꧉	tasku.
+
+# Review fixes: ‘ain before ha
+ꦩꦔ꦳꧀ꦲꦢ꧀	ma‘had
+# Review fixes: Traditional rekan doubled after layar (one way)
+ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀	parfum
+ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an

@@ -113,7 +113,6 @@ $letter = [ꦀ-ꦲ] ;
 ######################################################################
 
 ꦿ } ꦼ ꦴ → ŕ ;
-ꦿ ꦼ → ŕě ;
 ꦿ } $after → ŕ ;  ꦿ → ŕa ;
 ꦾ } $after → ỿ ;  ꦾ → ỿa ;
 ꦽ → ŕě ;
@@ -172,6 +171,7 @@ $letter = [ꦀ-ꦲ] ;
 [t d ṭ ḍ j z] { ꧀ } ꦲ → ' ' ;
 d { ꧀ } ꦗ꦳ → ' ' ;
 j { ꧀ } ꦚ → ' ' ;
+꧀ } ꧉ → '/' ;                 # pangkon and pada lungsi (not KAJ's): mangan/.
 ꧀ ꧈ → '.' ;                    # pada lingsa after pangkon ends a sentence
 ꧀ → ;
 \u200C → ;

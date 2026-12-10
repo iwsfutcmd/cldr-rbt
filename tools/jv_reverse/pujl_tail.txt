@@ -1,0 +1,129 @@
+
+######################################################################
+# 3. Medials, sandhangan and the closing signs
+######################################################################
+
+ꦿ } $after → r ;  ꦿ → ra ;
+ꦾ } $after → y ;  ꦾ → ya ;
+ꦽ → re ;
+
+ꦺ ꦴ → o ;
+ꦺ ꦵ → o ;
+ꦻ ꦴ → au ;
+ꦻ ꦵ → a ;
+ꦼ ꦴ → eu ;
+ꦴ → a ;
+[ꦶ ꦷ] → i ;
+[ꦸ ꦹ] → u ;
+ꦺ → é ;
+ꦻ → ai ;
+ꦼ → e ;
+
+# Ha after wignyan starts a word: rawuh ana. (After cecak and layar it
+# may not: panghasilan, dirham.)
+ꦃ } ꦲ → 'h ' ;
+[ꦀ ꦁ] → ng ;
+ꦂ → r ;
+ꦃ → h ;
+
+######################################################################
+# 4. Aksara swara
+######################################################################
+
+# Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
+a { ꦄ } [^ꦼ ꦴ] → a ;
+[e é] { ꦈ } [^ꦴ] → u ;
+
+# After a word: a capitalized word, with a space if the aksara have none
+$prevWord [:Zs:]+ { ꦄ ꦼ ꦴ } $letter → Eu ;
+$prevWord [:Zs:]+ { ꦄ ꦼ } $letter → E ;
+$prevWord [:Zs:]+ { ꦄ ꦴ? } $letter → A ;
+$prevWord [:Zs:]+ { [ꦅ ꦆ ꦇ] } $letter → I ;
+$prevWord [:Zs:]+ { ꦈ ꦴ? } $letter → U ;
+$prevWord [:Zs:]+ { ꦌ } $letter → É ;
+$prevWord [:Zs:]+ { ꦍ } $letter → Ai ;
+$prevWord [:Zs:]+ { ꦎ ꦴ } $letter → Au ;
+$prevWord [:Zs:]+ { ꦎ } $letter → O ;
+[[:L:][:M:]] { ꦄ ꦼ ꦴ } $letter → ' ' Eu ;
+[[:L:][:M:]] { ꦄ ꦼ } $letter → ' ' E ;
+[[:L:][:M:]] { ꦄ ꦴ? } $letter → ' ' A ;
+[[:L:][:M:]] { [ꦅ ꦆ ꦇ] } $letter → ' ' I ;
+[[:L:][:M:]] { ꦈ ꦴ? } $letter → ' ' U ;
+[[:L:][:M:]] { ꦌ } $letter → ' ' É ;
+[[:L:][:M:]] { ꦍ } $letter → ' ' Ai ;
+[[:L:][:M:]] { ꦎ ꦴ } $letter → ' ' Au ;
+[[:L:][:M:]] { ꦎ } $letter → ' ' O ;
+
+# Anywhere else: ˆ, with a capital where a word starts
+$wordStart { ꦄ ꦼ ꦴ → \u02C6 Eu ;
+$wordStart { ꦄ ꦼ → \u02C6 E ;
+$wordStart { ꦄ ꦴ? → \u02C6 A ;
+$wordStart { [ꦅ ꦆ ꦇ] → \u02C6 I ;
+$wordStart { ꦈ ꦴ? → \u02C6 U ;
+$wordStart { ꦌ → \u02C6 É ;
+$wordStart { ꦍ → \u02C6 Ai ;
+$wordStart { ꦎ ꦴ → \u02C6 Au ;
+$wordStart { ꦎ → \u02C6 O ;
+ꦄ ꦼ ꦴ → \u02C6 eu ;
+ꦄ ꦼ → \u02C6 e ;
+ꦄ ꦴ? → \u02C6 a ;
+[ꦅ ꦆ ꦇ] → \u02C6 i ;
+ꦈ ꦴ? → \u02C6 u ;
+ꦌ → \u02C6 é ;
+ꦍ → \u02C6 ai ;
+ꦎ ꦴ → \u02C6 au ;
+ꦎ → \u02C6 o ;
+
+ꦉ ꦴ? → re ;                    # pa cerek
+[ꦊ ꦋ] → le ;                   # nga lelet
+
+######################################################################
+# 5. Pangkon. Before a pasangan it is not written. Before pa cerek, nga
+#    lelet and swara a word starts (KAJ p. 7).
+######################################################################
+
+$below = [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ;          # pasangan that hang below the line
+$third = $below ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] ;
+n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
+꧀ \u200C } $third → ;   # a visible pangkon instead of a third tier
+꧀ \u200C → ', ' ;                       # bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ (KAJ p. 24)
+꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
+# Pasangan ha: in a Javanese word a consonant does not close a syllable
+# before ha, so a word starts (mangan ati, not manganhati)
+‘ { ꧀ } ꦲ → ;                         # ‘ain before ha: ma‘had
+꧀ } ꦲ → ' ' ;
+꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
+# PUJL would read these as one letter or a cluster, so a word starts
+# here too: lan gelas, not langelas (ng); serat rama, not seratrama
+# (tr is cakra)
+n { ꧀ } [ꦒ ꦓ] → ' ' ;
+t { ꧀ } [ꦱ ꦯ ꦰ] → ' ' ;
+d { ꧀ } [ꦗ ꦝ ꦣ] ꦳ → ' ' ;
+ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays in the word (KAJ writes
+                                        # pangrasa ꦥꦔꦿꦱ, with cakra)
+꧀ } [ꦫ ꦬ ꦪ] → ' ' ;
+꧀ ꧈ → '.' ;                            # pada lingsa after pangkon ends a sentence
+꧀ → ;
+\u200C → ;
+
+######################################################################
+# 6. Numbers and punctuation
+######################################################################
+
+꧇ } [꧐-꧙] → ;
+[0-9] { ꧇ → ;
+꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
+꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ → 2 ;                                 # pangrangkep
+# Pada pangkat (KAJ p. 31) between letters opens a quotation, which a
+# comma before it joins; before a full stop or at the end it closes one;
+# elsewhere it is a colon
+[[:L:][:M:]] { ꧇ } $letter → ', “' ;
+꧇ } $letter → '“' ;
+[[:L:][:M:]] { ꧇ } [꧈ ꧉] → '”' ;
+[[:L:][:M:]] { ꧇ } $ → '”' ;
+꧈ → ',' ;
+꧉ → '.' ;
+꧇ → ':' ;
+
+:: NFC ;
