@@ -65,7 +65,7 @@ swara (below).
     that is to carry the murda.
 
   Not ng, nor the letters of th dh and the rekan kh gh sh sy zh ts; ra only starting a syllable,
-  not as cakra, layar or pa cerek (*ʺPrabowo* ꦦꦿꦨꦺꦴꦮꦺꦴ). Both marks are letters (Lm), so the word
+  not as cakra, layar or pa cerek (*ʺPrabawa* ꦦꦿꦨꦮ). Both marks are letters (Lm), so the word
   stays one word, and neither occurs in Latin Javanese. The reverse transforms read murda as the
   plain letter, so these do not round-trip.
 - **Two vowels in a word** (pp. 58-62):
