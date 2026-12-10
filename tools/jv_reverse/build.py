@@ -209,7 +209,7 @@ PUJL_TRAD_HEAD = '''#
 # Otherwise as jv-Latn-t-jv-java: lossy (murda and mahaprana are the
 # plain letter, dirga the plain vowel); ha starting a word is not
 # written; swara after a word is a capitalized word, and elsewhere takes
-# ˆ (U+02C6); a word starts at pasangan ha, pa cerek, nga lelet, and
+# ˆ (U+02C6); a word starts at pa cerek, nga lelet, and
 # where PUJL would read a dead consonant and a pasangan together;
 # pangkon + ZWNJ is a comma, or a space where it stands for a third
 # tier (KAJ p. 126: in Traditional writing that is across words). Taling is é throughout.
@@ -282,12 +282,6 @@ def pujl_trad(p):
 ''', '''# nga before la, wa, cakra, pengkal: Traditional writes it so inside a
 # word too (panglima ꦥꦔ꧀ꦭꦶꦩ), so it is no word start here: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
 # → ikinglumpuk, not iki nglumpuk
-''')
-    p = insert(p, '# ha starting a word is not written', '''# Traditional: ng and h closing a syllable in a word take a pasangan,
-# ha too: panghasilan ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀ (KAJ p. 84)
-ꦔ ꧀ } ꦲ → ng ;
-ꦲ ꧀ } ꦲ → h ;
-
 ''')
     p = sub(p, '[a A] { ꦄ } [^ꦼ ꦴ] → a ;\n[e é E É] { ꦈ } [^ꦴ] → u ;\n', '')
     p = sub(p, "# Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀\n",

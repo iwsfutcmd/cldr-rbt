@@ -229,7 +229,8 @@
 ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀	jum‘at
 ꦏꦔ꦳꧀ꦧꦃ	ka‘bah
 ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ	‘idulfitri
-ꦩꦝ꧀ꦲꦧ꧀	madh ab
+ꦩꦝ꧀ꦲꦧ꧀	madhhab
+ꦱꦸꦧ꧀ꦲꦤ꧀	subhan
 # Swara for a capitalized word after another word (KAJ pp. 79-81); ha otherwise
 ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
 ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀	agama Islam

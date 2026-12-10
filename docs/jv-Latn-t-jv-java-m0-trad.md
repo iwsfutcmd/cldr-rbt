@@ -49,21 +49,21 @@ A space goes in only where KAJ's spelling rules show a word end. So none goes in
   nglumpuk*): Traditional writes ng so inside a word too (*ꦥꦔ꧀ꦭꦶꦩ* panglima, *ꦲꦢꦶꦤꦶꦔꦿꦠ꧀*
   Hadiningrat), so *ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀* comes out *ikinglumpuk*.
 
-The space that pasangan ha gives, as in jv-Latn-t-jv-java (*ꦩꦔꦤ꧀ꦲꦠꦶ* → *mangan ati*), is the one
-that can fall in a word: no Javanese word has a consonant before ha, but Arabic loans do
-(*ꦱꦸꦧ꧀ꦲꦤ꧀* → *sub an*). It finds about a quarter of the spaces this transform restores.
+Nor at pasangan ha, though no Javanese word has a consonant before ha, because Arabic loans do
+(*ꦱꦸꦧ꧀ꦲꦤ꧀* subhan): as in jv-Latn-t-jv-java, *ꦩꦔꦤ꧀ꦲꦠꦶ* comes out *manganhati*, and only after k,
+t, d and g does a space keep PUJL from reading kh, th, dh or gh (*arek arek*). Telling the two
+apart needs a dictionary.
 
 Measured against the source's own spaces, on 156 sentences written for a review of these
-transforms, this transform restores 130 of 262 word boundaries and puts none in a word. On
-20,000 random Javanese-shaped phrases put through the Traditional chain, it puts 33 in a word,
-all at clusters no Javanese word has (*tyl*, *kyw*).
+transforms, this transform restores 100 of 210 word boundaries and puts none in a word (sentences
+whose letters come out different, *manganhati* for *mangan ati*, cannot be compared). On 20,000
+random Javanese-shaped phrases put through the Traditional chain, it puts 32 in a word, all at
+clusters no Javanese word has (*tyl*, *kyw*).
 
 ## Otherwise as jv-Latn-t-jv-java
 
 Everything in [jv-Latn-t-jv-java](jv-Latn-t-jv-java.md) holds, with these differences:
 
-- **Ng and h with a pasangan ha** stay in the word: *ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀* → *panghasilan*. Elsewhere
-  pasangan ha still starts a word (*ꦩꦔꦤ꧀ꦲꦠꦶ* → *mangan ati*).
 - **Two vowels in a word.** Traditional writes ha or a glide between them (pp. 127-128: *lungaa*
   ꦭꦸꦔꦲ, *biologi* ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ), so a swara after a vowel starts a word or takes ˆ, where
   jv-Latn-t-jv-java reads Simplified's *maaf* and *néutron*.

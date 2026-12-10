@@ -3,9 +3,9 @@
 # The aksara are those of the test data of jv-Java-t-jv-latn (groups keep their titles) and the Traditional
 # examples of jv-Latn-t-jv-latn-m0-jgst. jv-Java-t-jv-latn turns every expected Latin in the Simplified groups
 # back into its aksara.
-# Where a word starts: ha is not written; ha after wignyan or a dead consonant, swara (capitalized), pa cerek and nga lelet start a word; a space splits letters PUJL would read together
+# Where a word starts: ha is not written; ha after wignyan, swara (capitalized), pa cerek and nga lelet start a word; a space splits letters PUJL would read together (k t d g before ha: kh th dh gh)
 ꦲꦏꦸ	aku
-ꦩꦔꦤ꧀ꦲꦠꦶ	mangan ati
+ꦩꦔꦤ꧀ꦲꦠꦶ	manganhati
 ꦫꦮꦸꦃꦲꦤ	rawuh ana
 ꦮꦺꦴꦁꦲꦥꦶꦏ꧀	wonghapik
 ꦧꦪꦂꦲꦸꦠꦁ	bayarhutang
@@ -41,8 +41,12 @@
 ꦧꦮꦁ	bawang
 ꦫꦶꦁꦏꦼꦱ꧀	ringkes
 ꦥꦶꦁꦒꦶꦂ	pinggir
-ꦲꦧꦼꦤ꧀ꦲꦗꦼꦁ	aben ajeng
+ꦲꦧꦼꦤ꧀ꦲꦗꦼꦁ	abenhajeng
 ꦲꦉꦏ꧀ꦲꦉꦏ꧀	arek arek
+ꦱꦸꦧ꧀ꦲꦤ꧀	subhan
+ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀ꦲꦶꦏꦸ	jum‘at iku
+ꦩꦔꦤ꧀ꦲꦶꦮꦏ꧀	manganhiwak
+ꦤꦶꦁꦒꦭ꧀ꦲꦶꦏꦸ	ninggalhiku
 ꦱꦩꦏ꧀ꦧꦸꦏꦸ	samakbuku
 ꦩꦱ꧀ꦱ	massa
 ꦧꦚꦸ	banyu
@@ -57,7 +61,7 @@
 ꦲꦼꦤꦼꦩ꧀	enem
 ꦱꦼꦒꦼꦂ	seger
 ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀	remed remedenbén remuk
-ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ	karem empinglan lemper
+ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ	karemhempinglan lemper
 ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀	legeg legeg lenggah ijén
 ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦊꦒꦶ	salaksepetlanpelem legi
 ꦊꦔ	lenga
@@ -95,7 +99,7 @@
 ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ	adolklasa
 ꦲꦤꦏ꧀‌ꦏ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anakklumpuk
 # Rekan (KAJ p. 8)
-ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ	khatib arepkhutbah
+ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ	khatibharepkhutbah
 ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ	wongdzalimkeséddzikir
 ꦥ꦳ꦸꦁꦱꦶꦤꦺꦮ꦳ꦶꦠꦩꦶꦤ꧀	fungsinévitamin
 ꦗ꦳ꦏꦠ꧀	zakat
@@ -108,11 +112,11 @@
 ꦲꦁꦒꦮ	anggawa
 ꦲꦁꦒꦶꦃ	anggih
 ꦲꦤ꧀ꦗꦭꦸꦏ꧀	anjaluk
-ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀	bedhil angin
+ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀	bedhilhangin
 ꦲꦧꦁꦲꦧꦁ	abanghabang
 ꦭꦫ	lara
 # Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
-ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈	bapakmacul, bakyumangsak, akuhangonsapi, adhikudolanan ijén.
+ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈	bapakmacul, bakyumangsak, akuhangonsapi, adhikudolananhijén.
 ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉	tamusingrawuh ana 42.
 ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇	senén, 8 juli 1996 pukul 8,45
 ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇	jakétkuwirega 325000
@@ -339,7 +343,7 @@
 ꦱ꦳ꦸꦤꦩꦶ	tsunami
 ꦰ꦳ꦭꦠ꧀	shalat
 ꦲ꦳ꦗꦶ	ḥaji
-ꦩꦝ꧀ꦲꦧ꧀	madh ab
+ꦩꦝ꧀ꦲꦧ꧀	madhhab
 ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	undang Undang
 ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	akumangansega.
 ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anak nglumpuk

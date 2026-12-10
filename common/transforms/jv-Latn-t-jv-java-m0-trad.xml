@@ -39,7 +39,7 @@ For terms of use, see http://www.unicode.org/copyright.html
 # Otherwise as jv-Latn-t-jv-java: lossy (murda and mahaprana are the
 # plain letter, dirga the plain vowel); ha starting a word is not
 # written; swara after a word is a capitalized word, and elsewhere takes
-# ˆ (U+02C6); a word starts at pasangan ha, pa cerek, nga lelet, and
+# ˆ (U+02C6); a word starts at pa cerek, nga lelet, and
 # where PUJL would read a dead consonant and a pasangan together;
 # pangkon + ZWNJ is a comma, or a space where it stands for a third
 # tier (KAJ p. 126: in Traditional writing that is across words). Taling is é throughout.
@@ -139,11 +139,6 @@ $wordStart { ꦆ ꧈ } $letter → I '.' ;  [A-Z] '.' { ꦆ [꧈ ꧉] → I '.' 
 $wordStart { ꦈ ꧈ } $letter → U '.' ;  [A-Z] '.' { ꦈ [꧈ ꧉] → U '.' ;
 $wordStart { ꦌ ꧈ } $letter → E '.' ;  [A-Z] '.' { ꦌ [꧈ ꧉] → E '.' ;
 $wordStart { ꦎ ꧈ } $letter → O '.' ;  [A-Z] '.' { ꦎ [꧈ ꧉] → O '.' ;
-
-# Traditional: ng and h closing a syllable in a word take a pasangan,
-# ha too: panghasilan ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀ (KAJ p. 84)
-ꦔ ꧀ } ꦲ → ng ;
-ꦲ ꧀ } ꦲ → h ;
 
 # ha starting a word is not written: ꦲꦏꦸ → aku. Inside a word it is h.
 $wordStart { ꦲ } [ꦴ-ꦼ] → ;
@@ -335,10 +330,13 @@ n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
                                   # Traditional writing only across words (gad mgi)
 ꧀ \u200C → ', ' ;                       # bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ (KAJ p. 24)
 ꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
-# Pasangan ha: in a Javanese word a consonant does not close a syllable
-# before ha, so a word starts (mangan ati, not manganhati)
+# Pasangan ha is no word start here: no Javanese word has a consonant
+# before ha (mangan ati), but Arabic loans do (subhan), so telling them
+# apart is left to a dictionary: ꦩꦔꦤ꧀ꦲꦠꦶ → manganhati. After k, t, d
+# and g, PUJL would read kh, th, dh and gh, so a space keeps them apart:
+# arek arek, not arekharek (kh).
 ‘ { ꧀ } ꦲ → ;                         # ‘ain before ha: ma‘had
-꧀ } ꦲ → ' ' ;
+[^n] [k t d g] { ꧀ } ꦲ → ' ' ;        # not ng: ꦔ꧀ꦲ is ngh
 ꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
 # PUJL would read these as one letter or a cluster, so a word starts
 # here too: lan gelas, not langelas (ng); serat rama, not seratrama

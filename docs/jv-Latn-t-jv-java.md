@@ -32,10 +32,13 @@ punctuation) but adds none of its own, except where the aksara show that a word 
 - **Ha starting a word is not written** (*ꦲꦏꦸ* → *aku*): at the start of the text, after a space
   or punctuation. Inside a run it stays *h*, since the aksara do not say whether a word starts
   there (*ꦮꦺꦴꦁꦲꦥꦶꦏ꧀* → *wonghapik*).
-- **Pasangan ha** after a dead consonant, and **ha after wignyan**, start a word: in a Javanese word
-  no consonant closes a syllable before ha (*ꦩꦔꦤ꧀ꦲꦠꦶ* → *mangan ati*, *ꦫꦮꦸꦃꦲꦤ* → *rawuh
-  ana*). After cecak and layar they may not (*panghasilan*, *dirham*), so they are left alone. A
-  loanword like *ilham* comes out *il am*. ‘ain before ha does not start one: *ꦩꦔ꦳꧀ꦲꦢ꧀* → *ma‘had*.
+- **Ha after wignyan** starts a word (*ꦫꦮꦸꦃꦲꦤ* → *rawuh ana*). After cecak and layar it may not
+  (*panghasilan*, *dirham*), so it is left alone.
+- **Pasangan ha** is not read as a word start, though no Javanese word has a consonant before
+  ha, because Arabic loans do (*subhan*, *ilham*, *madhhab*): *ꦩꦔꦤ꧀ꦲꦠꦶ* → *manganhati*.
+  Telling the two apart needs a dictionary. After k, t, d and g a space goes in all the same,
+  since PUJL would read kh, th, dh or gh: *ꦲꦉꦏ꧀ꦲꦉꦏ꧀* → *arek arek*, *ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀ꦲꦶꦏꦸ* →
+  *jum‘at iku*. ‘ain before ha takes none: *ꦩꦔ꦳꧀ꦲꦢ꧀* → *ma‘had*.
 - **Swara after a word** is a capitalized word (pp. 6-7): *ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀* → *ngajak Abdul*,
   *ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃ* → *gusti Allah*. Inside a word, aa and éu take swara (pp. 58-62), and come out as
   they are (*maaf*, *néutron*, and after a capitalized swara *ꦧꦸꦄꦄꦤ꧀* → *bu Aan*). Where neither says it, at the start of a sentence or in a word,
