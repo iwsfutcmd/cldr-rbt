@@ -68,7 +68,12 @@ the letters.
   for suffixes, which begin with a vowel, except *-ku* after s: *berasku* keeps sa (ꦧꦼꦫꦱ꧀ꦏꦸ).
   A root that happens to end in *-sku* would come out wrong; a dictionary would settle it.
 - **Etymology.** Murda, dirgha (ā ī ū) and mahaprana letters that come from Sanskrit (*dharma*
-  with ꦣ) are not marked in PUJL. Neither are ض and ط, which PUJL writes dh and th (p. 68).
+  with ꦣ) are not marked in PUJL. For murda (KAJ pp. 4-5), a converter that knows the word can
+  ask for it as in [jv-Java-t-jv-latn](jv-Java-t-jv-latn.md): `ʺ` (U+02BA) before a revered
+  name writes every letter that has a murda with it (*ʺPaku ʺAlam* → *p̣aḳu alam*, *ʺGusti ʺHayu*
+  → *g̣uśthi hayu*, as KAJ p. 5 has them), `ʹ` (U+02B9) before an ordinary person's name only the
+  first in the word (*ʹBudi Harja* → *ḅudi haṙjja*). Murda ta is JGST *th* (ꦡ), murda nya *jñ*
+  (ꦘ), ra *ṟ* (ꦬ, only starting a syllable). Neither are ض and ط, which PUJL writes dh and th (p. 68).
 
 ## Where KAJ disagrees with itself
 

@@ -265,3 +265,19 @@ Al-Qur'an	hal-quṙʿan
 parfum	paṙffum
 marḥum	maṙh̤um
 R.A. Kartini	ra,a, kaṙttini
+
+# Murda where a converter asks for it (KAJ pp. 4-5): ʺ (U+02BA) before a revered name, every letter with a murda; ʹ (U+02B9) before an ordinary person's name, the first in the word
+ʺPaku ʺAlam	p̣aḳu alam
+ʺNabi ʺNuh	ṇaḅi ṇuḥ
+ʺGusti ʺHayu	g̣uśthi hayu
+ʺRadèn ʺRahmat	ṟadéṇ ṟahmath
+ʺSurakarta	śuṟaḳaṙththa
+ʺCandrakirana	c̣aṇdŕaḳiṟaṇa
+ʺKangjeng ʺSunan ʺKudus	ḳaṅj̣ěŋ śuṇaṇ ḳuduś
+ʺNyai	jñahi
+ʺPanji	p̣ajñj̣i
+aku ʺPakubuwana	haku p̣aḳuḅuwaṇa
+ʹBudi Harja	ḅudi haṙjja
+ʹSuratman	śuratman
+ʹWahyu	wahỿu
+ʹIndra lunga	hiṇdŕa luṅa

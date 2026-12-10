@@ -52,6 +52,22 @@ swara (below).
   CIRCUMFLEX ACCENT: it does not occur in Latin Javanese, and as a letter (Lm) it keeps the word
   one word for word segmentation, which `^` would split. `^` is read the same, for typing by hand.
   The apostrophe, U+02BC included, already means ‘ain (*Jumʼat*).
+- **Murda where a converter asks for it** (pp. 4-5). KAJ's murda are na ka ta sa pa nya ga ba ca
+  ja ra (ꦟ ꦑ ꦡ ꦯ ꦦ ꦘ ꦓ ꦨ ꦖ ꦙ ꦬ), used, if at all, for the name of God and for people, places and
+  things held in honour (p. 4, c), and for an ordinary person's name only on its first letter
+  that has one (p. 4, d). Never required (p. 5, f). Which name is which the Latin cannot say, so
+  two marks ask for it, as ˆ does for swara:
+  - **`ʺ` (U+02BA MODIFIER LETTER DOUBLE PRIME) before a revered name**: every letter of the word
+    that has a murda, closing a syllable too (p. 5, e): *ʺPaku ʺAlam* ꦦꦑꦸꦄꦭꦩ꧀, *ʺGusti ʺHayu*
+    ꦓꦸꦯ꧀ꦡꦶꦲꦪꦸ, *ʺRadèn* ꦬꦢꦺꦟ꧀.
+  - **`ʹ` (U+02B9 MODIFIER LETTER PRIME) before an ordinary person's name**: the first such letter
+    in the word, or none: *ʹBudi Harja* ꦨꦸꦢꦶꦲꦂꦗ, *ʹWahyu* ꦮꦃꦪꦸ. Put it on the word of the name
+    that is to carry the murda.
+
+  Not ng, nor the letters of th dh and the rekan kh gh sh sy zh ts; ra only starting a syllable,
+  not as cakra, layar or pa cerek (*ʺPrabowo* ꦦꦿꦨꦺꦴꦮꦺꦴ). Both marks are letters (Lm), so the word
+  stays one word, and neither occurs in Latin Javanese. The reverse transforms read murda as the
+  plain letter, so these do not round-trip.
 - **Two vowels in a word** (pp. 58-62):
   - aa takes swara: *maaf* ꦩꦄꦥ꦳꧀, *taat*.
   - u after e or é takes swara: *néutron* ꦤꦺꦈꦠꦿꦺꦴꦤ꧀.
@@ -117,7 +133,7 @@ These depend on what a word is or where it comes from, which the Latin does not 
 | Swara for vowel-initial names and loans, wherever they stand (pp. 6-7). | Only for capitalized words that are not first in a sentence; otherwise ha. | sentence-initial *Allah*: ꦲꦭ꧀ꦭꦃ, not ꦄꦭ꧀ꦭꦃ; *idul qurban*: ꦲꦶꦢꦸꦭ꧀…, not ꦆꦢꦸꦭ꧀… |
 | Dirga for long vowels and diphthongs in loans: ꦍ, ꦎꦴ, muré ꦻ, raswadi ꦴ … (pp. 7, 58-62). | Not used; the Latin does not mark them. | *santai*: ꦱꦤ꧀ꦠꦲꦶ, not ꦱꦤ꧀ꦠꦻ; *aurat*: ꦲꦲꦸꦫꦠ꧀ |
 | Swara for some vowel pairs in loans, glides in others (*soal* vs *sempoa*, *piala* with ha). | One choice per pair, as above. | *soal*: ꦱꦺꦴꦮꦭ꧀ |
-| Murda for honorifics (optional). | Not used. | |
+| Murda for names held in honour (optional, pp. 4-5). | Only where `ʺ` or `ʹ` asks for it. | *Paku Alam*: ꦥꦏꦸꦄꦭꦩ꧀; *ʺPaku ʺAlam*: ꦦꦑꦸꦄꦭꦩ꧀ |
 | A consonant before a vowel-initial suffix is doubled (pp. 44-47): *tinulisan* ꦠꦶꦤꦸꦭꦶꦱ꧀ꦱꦤ꧀. Not inside a root (p. 51). | Not doubled. | *golèkana*: no ꦏ꧀ꦏ |
 | Foreign abbreviations by pronunciation (*SMP* ꦌꦱ꧀꧈ꦌꦩ꧀꧈ꦥꦺ꧉, p. 30). | Not recognized. | |
 | Rekan dla ꦭ꦳ and tha ꦡ꦳ (for ض ط). | dl and th are native Javanese here: *ndlosor*, *thithik*. | |
@@ -134,6 +150,13 @@ Two more limits come from Latin spelling itself:
   begins the next syllable (*pangrungu*) comes out with cecak too.
 
 ## Where KAJ disagrees with itself
+
+- **Which letters of a revered name take murda.** P. 4 (c) does not say. Most of the examples on
+  p. 5 put murda on every letter that has one (JGST *ṇaḅi ṇuḥ*, *p̣aḳu alam*, *g̣uśthi hayu*,
+  *ṟadèṇ*), but some leave one out: *ḳaŋjěŋ* with plain ja, *śunan* with plain na (where
+  *ḳuduś* has sa murda closing its syllable), *śaṟaḅayan* with a plain final na,
+  *c̣aṇḍŕakiṟaṇa* with plain ka, *ṟaḥmat* with plain ta. **Followed:** every letter (`ʺ`), the
+  pattern of most examples; a converter that knows a name's own spelling can give it in JGST.
 
 - **Quotation marks.** KAJ gives three: pada adeg ꧊ is "tanda petik", used in pairs for speech,
   quotations, phrases or words (p. 29); pada pangkat ꧇ encloses direct speech, with the example

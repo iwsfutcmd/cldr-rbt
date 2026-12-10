@@ -65,7 +65,12 @@ For terms of use, see http://www.unicode.org/copyright.html
 #   - Which words are roots, prefixed or compounds: the rules above
 #     apply wherever the letters meet in a word.
 #   - Murda, dirgha (ā ī ū) and mahaprana letters chosen by etymology
-#     (dharma, bhakti): the Latin does not mark them.
+#     (dharma, bhakti): the Latin does not mark them. A converter that
+#     knows the word can ask for murda (KAJ pp. 4-5): ʺ (U+02BA) before a
+#     revered name writes every letter that has a murda with it (ʺPaku
+#     ʺAlam → p̣aḳu alam), ʹ (U+02B9) before an ordinary person's name
+#     only the first in the word (ʹBudi Harja → ḅudi haṙja). Both are
+#     letters (Lm).
 #   - JGST is written lowercase.
 #
 
@@ -81,6 +86,7 @@ For terms of use, see http://www.unicode.org/copyright.html
 $lc = [:Ll:] ;
 $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
+$mm = [\u02B9 \u02BA] ;                 # murda marks (section 3b): seen through here
 
 '^' → \u02C6 ;                    # ^ for ˆ, a letter (Lm): no ha or glide after it
 [[:L:][:M:]] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah, Mé'raj
@@ -98,16 +104,16 @@ $hyphen = [\- ‐ ‑] ;
 
 # A capital vowel with a full stop is an abbreviation, written with
 # swara (KAJ p. 63): R.A. Kartini → ra, a, kaṙttini
-[^[:L:][:M:]] { ([A I U O]) '.' → $1 ',' ;
-[^[:L:][:M:]] { E '.' → E \u0301 ',' ;
+[^[:L:][:M:]] $mm? { ([A I U O]) '.' → $1 ',' ;
+[^[:L:][:M:]] $mm? { E '.' → E \u0301 ',' ;
 
-$prevWord [:Zs:]+ { A i } $lc → ꜽ ;
-[:L:] $hyphen { A i } $lc → ꜽ ;
-$prevWord [:Zs:]+ { A u } $lc → ꜷ ;
-[:L:] $hyphen { A u } $lc → ꜷ ;
-$prevWord [:Zs:]+ { ([AEIOU]) } [:M:]* $lc → $1 ;
-[:L:] $hyphen { ([AEIOU]) } [:M:]* $lc → $1 ;
-[^[:L:][:M:]] { ([aeiouAEIOU]) → h $1 ;
+$prevWord [:Zs:]+ $mm? { A i } $lc → ꜽ ;
+[:L:] $hyphen $mm? { A i } $lc → ꜽ ;
+$prevWord [:Zs:]+ $mm? { A u } $lc → ꜷ ;
+[:L:] $hyphen $mm? { A u } $lc → ꜷ ;
+$prevWord [:Zs:]+ $mm? { ([AEIOU]) } [:M:]* $lc → $1 ;
+[:L:] $hyphen $mm? { ([AEIOU]) } [:M:]* $lc → $1 ;
+[^[:L:][:M:]] $mm? { ([aeiouAEIOU]) → h $1 ;
 
 :: Lower ;
 
@@ -129,9 +135,9 @@ s \u0323 → S ;                   # ṣ = rekan sha
 
 # A nasal prefix that does not fuse with the root is written with ha
 # (KAJ p. 101): ndadi → handadi, mbuwang → hambuwaŋ, nggawa → haṅgawa
-[^[:L:][:M:]] { (m) } [b p] → ha $1 ;
-[^[:L:][:M:]] { (n) } [d t c j] → ha $1 ;
-[^[:L:][:M:]] { (n g) } [g k] → ha $1 ;
+[^[:L:][:M:]] $mm? { (m) } [b p] → ha $1 ;
+[^[:L:][:M:]] $mm? { (n) } [d t c j] → ha $1 ;
+[^[:L:][:M:]] $mm? { (n g) } [g k] → ha $1 ;
 
 # A single letter with a full stop is an abbreviation (KAJ p. 92):
 # R.M. Sularta → ra, ma, sularta
@@ -220,11 +226,50 @@ s } [T D k] → ṣ ;
 :: Null ;
 
 ######################################################################
+# 3b. Murda (KAJ pp. 4-5), where a converter asks for it: ḳ g̣ c̣ j̣ ṇ
+#     th p̣ ḅ ś jñ ṟ (ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ ꦦ ꦨ ꦯ ꦘ ꦬ). ʺ: every such letter of
+#     the word, closing a syllable too (KAJ p. 5, e: ṟadèṇ). ʹ: the
+#     first in the word, or none (KAJ p. 4, d). Ra only starting a
+#     syllable (r here), not cakra, layar or pa cerek (ŕ ṙ ṛ).
+#     Placeholders until section 5: Ǥ g̣, Ƥ p̣, Ŧ th, Ñ jñ.
+######################################################################
+
+$m1 = [\u02B9] ;
+$m2 = [\u02BA] ;
+$m2 k → ḳ | \u02BA ;
+$m2 g → Ǥ | \u02BA ;
+$m2 c → X | \u02BA ;
+$m2 j → W | \u02BA ;
+$m2 n → ṇ | \u02BA ;
+$m2 ñ → Ñ | \u02BA ;
+$m2 t → Ŧ | \u02BA ;
+$m2 s → ś | \u02BA ;
+$m2 p → Ƥ | \u02BA ;
+$m2 b → ḅ | \u02BA ;
+$m2 r → ṟ | \u02BA ;
+$m1 ([ṇ ś X W]) → $1 ;                   # murda already: the first
+$m1 k → ḳ ;
+$m1 g → Ǥ ;
+$m1 c → X ;
+$m1 j → W ;
+$m1 n → ṇ ;
+$m1 ñ → Ñ ;
+$m1 t → Ŧ ;
+$m1 s → ś ;
+$m1 p → Ƥ ;
+$m1 b → ḅ ;
+$m1 r → ṟ ;
+($mm) ([[:L:][:M:]]) → $2 | $1 ;          # any other letter: on through the word
+$mm → ;
+
+:: Null ;
+
+######################################################################
 # 4. Pangkon instead of a third tier (KAJ p. 126)
 ######################################################################
 
-$T = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T Y H W X ñ ṅ ṇ ś ṣ] ;
-$beside = [h p s f C H] ;
+$T = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T Y H W X ñ ṅ ṇ ś ṣ ḳ ḅ ṟ Ǥ Ƥ Ŧ Ñ] ;
+$beside = [h p s f C H Ƥ] ;
 $sp = [[:Zs:] $hyphen] ;
 ($T) } $sp+ [$T - $beside] [$T - [l w r y]] → $1 '/' ;
 
@@ -249,6 +294,10 @@ C → t \u0331 ;                   # ṯ
 S → s \u0324 ;                   # s̤
 Z → s \u030C ;                   # š
 H → h \u0324 ;                   # h̤
+Ǥ → g \u0323 ;                   # murda (3b)
+Ƥ → p \u0323 ;
+Ŧ → t h ;
+Ñ → j ñ ;
 
 # ˆ stays only where JGST needs it: after a letter, inside a word
 [^[:L:][:M:]] { \u02C6 → ;

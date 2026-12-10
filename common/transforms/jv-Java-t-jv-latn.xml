@@ -43,8 +43,14 @@ For terms of use, see http://www.unicode.org/copyright.html
 #     u o a wa glide (sosial, kualitas); after a, ha (baé, saiki, mau).
 #   - A consonant doubled across a morpheme boundary needs morphology:
 #     not doubled.
-#   - Murda (optional, for honorifics) and dirga (ai au ā ī ū) are not
-#     used: the Latin does not mark them.
+#   - Murda (KAJ pp. 4-5) is optional, for names held in honour, and
+#     the Latin does not mark it. A converter that knows the word asks
+#     for it: ʺ (U+02BA) before a revered name (of God, or of a person,
+#     place or thing held in honour) writes every letter that has a
+#     murda with it (ʺPaku ʺAlam → ꦦꦑꦸꦄꦭꦩ꧀); ʹ (U+02B9) before an
+#     ordinary person's name writes only the first such letter in the
+#     word (ʹBudi Harja → ꦨꦸꦢꦶꦲꦂꦗ). Both are letters (Lm).
+#   - Dirga (ai au ā ī ū) is not used: the Latin does not mark it.
 #   - nc nj are written with na (KAJ p. 38).
 #   - dl and th stay Javanese (ndlosor, thithik), not rekan dla, tha.
 #   - Carakan dha is U+A99D, as Unicode and every font have it; KAJ's
@@ -64,6 +70,7 @@ For terms of use, see http://www.unicode.org/copyright.html
 $lc = [:Ll:] ;
 $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
+$mm = [\u02B9 \u02BA] ;                 # murda marks (section 4b): seen through here
 
 [\u02C6 \^] [eE] [\u0300 \u0301] → ꦌ ;   # ˆ (or ^) before a vowel: swara, anywhere
 [\u02C6 \^] [eE] → ꦄꦼ ;
@@ -75,24 +82,24 @@ $hyphen = [\- ‐ ‑] ;
 
 # A capital vowel with a full stop is an abbreviation, written with
 # swara (KAJ p. 63: UGM ꦈ꧈ꦒꦺ꧈ꦌꦩ꧀꧈): R.A. Kartini → ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ
-[^[:L:][:M:]] { A '.' → ꦄ ',' ;
-[^[:L:][:M:]] { I '.' → ꦆ ',' ;
-[^[:L:][:M:]] { U '.' → ꦈ ',' ;
-[^[:L:][:M:]] { E '.' → ꦌ ',' ;
-[^[:L:][:M:]] { O '.' → ꦎ ',' ;
+[^[:L:][:M:]] $mm? { A '.' → ꦄ ',' ;
+[^[:L:][:M:]] $mm? { I '.' → ꦆ ',' ;
+[^[:L:][:M:]] $mm? { U '.' → ꦈ ',' ;
+[^[:L:][:M:]] $mm? { E '.' → ꦌ ',' ;
+[^[:L:][:M:]] $mm? { O '.' → ꦎ ',' ;
 
-$prevWord [:Zs:]+ { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
-[:L:] $hyphen { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
-$prevWord [:Zs:]+ { E } [:M:]* $lc → ꦄꦼ ;            # pepet: ꦄꦼ (KAJ p. 7)
-[:L:] $hyphen { E } [:M:]* $lc → ꦄꦼ ;
-$prevWord [:Zs:]+ { A } [:M:]* $lc → ꦄ ;
-[:L:] $hyphen { A } [:M:]* $lc → ꦄ ;
-$prevWord [:Zs:]+ { I } [:M:]* $lc → ꦆ ;
-[:L:] $hyphen { I } [:M:]* $lc → ꦆ ;
-$prevWord [:Zs:]+ { U } [:M:]* $lc → ꦈ ;
-[:L:] $hyphen { U } [:M:]* $lc → ꦈ ;
-$prevWord [:Zs:]+ { O } [:M:]* $lc → ꦎ ;
-[:L:] $hyphen { O } [:M:]* $lc → ꦎ ;
+$prevWord [:Zs:]+ $mm? { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
+[:L:] $hyphen $mm? { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
+$prevWord [:Zs:]+ $mm? { E } [:M:]* $lc → ꦄꦼ ;            # pepet: ꦄꦼ (KAJ p. 7)
+[:L:] $hyphen $mm? { E } [:M:]* $lc → ꦄꦼ ;
+$prevWord [:Zs:]+ $mm? { A } [:M:]* $lc → ꦄ ;
+[:L:] $hyphen $mm? { A } [:M:]* $lc → ꦄ ;
+$prevWord [:Zs:]+ $mm? { I } [:M:]* $lc → ꦆ ;
+[:L:] $hyphen $mm? { I } [:M:]* $lc → ꦆ ;
+$prevWord [:Zs:]+ $mm? { U } [:M:]* $lc → ꦈ ;
+[:L:] $hyphen $mm? { U } [:M:]* $lc → ꦈ ;
+$prevWord [:Zs:]+ $mm? { O } [:M:]* $lc → ꦎ ;
+[:L:] $hyphen $mm? { O } [:M:]* $lc → ꦎ ;
 
 :: Lower ;
 
@@ -165,9 +172,9 @@ $num = [0-9 ꧈ ꧇] ;
 
 $L = [:L:] ;
 $M = [:M:] ;                             # Bu Endang: ꦄꦼ ends in a mark
-[^$L $M] { (m) } [b p] → a $1 ;
-[^$L $M] { (n) } [d t c j] → a $1 ;
-[^$L $M] { (n g) } [g k] → a $1 ;
+[^$L $M] $mm? { (m) } [b p] → a $1 ;
+[^$L $M] $mm? { (n) } [d t c j] → a $1 ;
+[^$L $M] $mm? { (n g) } [g k] → a $1 ;
 
 # A single letter with a full stop is an abbreviation (KAJ p. 30): the
 # letter's syllable and pada lingsa. R.M. Sularta → ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
@@ -191,6 +198,51 @@ $latinVowel = [a e é i o u] ;
 [i e é ꦆ ꦌ ꦼ] { ($latinVowel) → y $1 ;
 [o u ꦈ ꦎ] { ($latinVowel) → w $1 ;
 [^$latinCons] { ($latinVowel) → h $1 ;
+
+:: Null ;
+
+######################################################################
+# 4b. Murda (KAJ pp. 4-5), where a converter asks for it. KAJ's murda
+#     are na ka ta sa pa nya ga ba ca ja ra: ꦟ ꦑ ꦡ ꦯ ꦦ ꦘ ꦓ ꦨ ꦖ ꦙ ꦬ.
+#     ʺ: every such letter of the word, closing a syllable too (KAJ p. 5,
+#     e: Radèn ꦬꦢꦺꦟ꧀). ʹ: the first in the word, or none (KAJ p. 4, d).
+#     Not ng, nor the letters of th dh kh gh sh sy zh ts; ra only
+#     starting a syllable, not as cakra, layar or pa cerek.
+######################################################################
+
+$mc = [b c d f g h j k l m n p q r s t v w x y z H S N ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ ꦦ ꦨ ꦯ ꦘ] ;
+$mv = [a é i o u ꦄ ꦆ ꦈ ꦌ ꦎ] ;           # not pepet e: re is pa cerek
+$m1 = [\u02B9] ;
+$m2 = [\u02BA] ;
+($mm) n g → n g | $1 ;
+($mm) ([t d k g s z]) h → $2 h | $1 ;
+($mm) t s → t s | $1 ;
+($mm) s y → s y | $1 ;
+$m2 n y → ꦘ | \u02BA ;
+$m2 k → ꦑ | \u02BA ;
+$m2 g → ꦓ | \u02BA ;
+$m2 c → ꦖ | \u02BA ;
+$m2 j → ꦙ | \u02BA ;
+$m2 n → ꦟ | \u02BA ;
+$m2 t → ꦡ | \u02BA ;
+$m2 p → ꦦ | \u02BA ;
+$m2 b → ꦨ | \u02BA ;
+$m2 s → ꦯ | \u02BA ;
+$m1 n y → ꦘ ;
+$m1 k → ꦑ ;
+$m1 g → ꦓ ;
+$m1 c → ꦖ ;
+$m1 j → ꦙ ;
+$m1 n → ꦟ ;
+$m1 t → ꦡ ;
+$m1 p → ꦦ ;
+$m1 b → ꦨ ;
+$m1 s → ꦯ ;
+$mc { ($mm) r → r | $1 ;                 # cakra
+$m2 r } $mv → ꦬ | \u02BA ;
+$m1 r } $mv → ꦬ ;
+($mm) ([[:L:][:M:]]) → $2 | $1 ;          # any other letter: on through the word
+$mm → ;
 
 :: Null ;
 
@@ -226,7 +278,7 @@ p → ꦥ ; j → ꦗ ; y → ꦪ ; m → ꦩ ; g → ꦒ ; b → ꦧ ;
 #    context can tell a consonant in a cluster from one after a vowel.
 ######################################################################
 
-$C = [ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ ꦐ K D G Q T S Y F V Z X H N] ;
+$C = [ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ ꦐ ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ ꦦ ꦨ ꦯ ꦘ ꦬ K D G Q T S Y F V Z X H N] ;
 $S = [ꦄ ꦆ ꦈ ꦌ ꦎ] ;
 $V = [a e é i o u] ;
 $sp = [:Zs:] ;

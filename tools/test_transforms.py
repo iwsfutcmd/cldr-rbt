@@ -10,7 +10,8 @@ CLDR's own TestTransforms reads: source TAB expected, '#' starts a comment.
 A transform that is the inverse of another (ROUND_TRIPS) is also checked
 the other way: the other transform must turn its output back into its
 input, for every input in its test data (except groups whose title says
-"one way") and every expected output in the other transform's test data.
+"one way") and every expected output in the other transform's test data (the
+same).
 Where the inverse is a chain of transforms, only the inputs are checked.
 
 The four aksara → Latin transforms are built by tools/jv_reverse/build.py;
@@ -81,7 +82,7 @@ def round_trip(transform_id: str) -> int:
     links = [load(TRANSFORMS / f"{i}.xml") for i in chain]
     inputs = [s for _, s, _, g in cases_of(transform_id) if "one way" not in g]
     if len(chain) == 1:
-        inputs += [e for _, _, e, _ in cases_of(chain[0])]
+        inputs += [e for _, _, e, g in cases_of(chain[0]) if "one way" not in g]
     inputs = list(dict.fromkeys(inputs))
     failures = 0
     for source in inputs:

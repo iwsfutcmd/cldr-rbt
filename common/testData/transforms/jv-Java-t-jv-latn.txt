@@ -185,3 +185,21 @@ R.A. Kartini	ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ
 Bu Aan	ꦧꦸꦄꦄꦤ꧀
 Bu Ian	ꦧꦸꦆꦪꦤ꧀
 Bu Eunike	ꦧꦸꦄꦼꦈꦤꦶꦏꦼ
+
+# Murda where a converter asks for it, one way (KAJ pp. 4-5; the reverse reads murda as the plain letter): ʺ (U+02BA) before a revered name, every letter with a murda; ʹ (U+02B9) before an ordinary person's name, the first in the word
+ʺPaku ʺAlam	ꦦꦑꦸꦄꦭꦩ꧀
+ʺNabi ʺNuh	ꦟꦨꦶꦟꦸꦃ
+ʺGusti ʺHayu	ꦓꦸꦯ꧀ꦡꦶꦲꦪꦸ
+ʺRadèn ʺRahmat	ꦬꦢꦺꦟ꧀ꦬꦃꦩꦡ꧀
+ʺSurakarta	ꦯꦸꦬꦑꦂꦡ
+ʺCandrakirana	ꦖꦟ꧀ꦢꦿꦑꦶꦬꦟ
+ʺKangjeng ʺSunan ʺKudus	ꦑꦁꦙꦼꦁꦯꦸꦟꦟ꧀ꦑꦸꦢꦸꦯ꧀
+ʺNyai	ꦘꦲꦶ
+ʺPrabowo	ꦦꦿꦨꦺꦴꦮꦺꦴ
+ʺPrelu	ꦦꦽꦭꦸ
+aku ʺPakubuwana	ꦲꦏꦸꦦꦑꦸꦨꦸꦮꦟ
+ʹBudi Harja	ꦨꦸꦢꦶꦲꦂꦗ
+ʹSuratman	ꦯꦸꦫꦠ꧀ꦩꦤ꧀
+ngajak ʹAbdul	ꦔꦗꦏ꧀ꦄꦨ꧀ꦢꦸꦭ꧀
+ʹWahyu	ꦮꦃꦪꦸ
+ʹIndra lunga	ꦲꦶꦟ꧀ꦢꦿꦭꦸꦔ
