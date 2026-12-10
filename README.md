@@ -41,16 +41,15 @@ In a CLDR checkout, after copying the files in, CLDR's own `TestTransforms` runs
 
 ## Upstreaming
 
-`m0-jgst` names the Javanese General System of Transliteration, which CLDR does not have yet. It
-goes into `common/bcp47/transform.xml` with the transforms:
+`m0-jgst` names the Javanese General System of Transliteration, and `m0-trad` the readings of
+Traditional aksara. Neither is in CLDR yet. Their entries for `common/bcp47/transform.xml` are on
+the branch `ccr-25018a53-ikgl6e` of iwsfutcmd/cldr (not yet submitted to CLDR):
 
 ```xml
-<type name="jgst" description="Javanese General System of Transliteration (Kongres Aksara Jawa I, 2021)" since="49"/>
+<type name="jgst" description="Javanese General System of Transliteration (Kongres Aksara Jawa I, 2021)" since="50"/>
+<type name="trad" description="transform variant for a traditional orthography" since="50"/>
 ```
 
-(`since` is the CLDR release that takes it.)
-
-`m0-trad` and `m0-jgst-trad` name the readings of Traditional aksara, following CLDR's
-`und-Latn-t-und-ethi-m0-alaloc-geminate`, where a second m0 subtag names a variant of the first.
-`trad` would need a `<type>` in `transform.xml` too; the names are open to review before they go
-upstream.
+(`since` is the CLDR release that takes them.) `m0-jgst-trad` follows CLDR's
+`und-Latn-t-und-ethi-m0-alaloc-geminate`, where a second m0 subtag names a variant of the first;
+CLDR does not register those second subtags. The names are open to review before they go upstream.
