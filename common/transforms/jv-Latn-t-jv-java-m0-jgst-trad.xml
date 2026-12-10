@@ -52,7 +52,9 @@ $letter = [ꦀ-ꦲ] ;
 # with pengkal (pp. 84, 97-98). So a letter after wignyan or cecak, and
 # swara or a plain consonant with a vowel after layar, start a word.
 # Layar before ha, nga, nya or ra, or before a consonant that closes the
-# word (smart), may not.
+# word (smart), may not. Nor is a word end read where KAJ shows none:
+# before a rekan (KAJ has no example of one after layar), or before
+# na or sa that closes a word.
 $plain = [ꦏ ꦐ ꦒ ꦕ ꦗ ꦛ ꦝ ꦠ ꦢ ꦤ ꦥ ꦧ ꦩ ꦭ ꦮ ꦱ] ;
 
 
@@ -153,10 +155,9 @@ $plain = [ꦏ ꦐ ꦒ ꦕ ꦗ ꦛ ꦝ ꦠ ꦢ ꦤ ꦥ ꦧ ꦩ ꦭ ꦮ ꦱ] ;
 
 ꦁ } [ꦄ-ꦲ] → 'ŋ ' ;              # word ends (Traditional)
 ꦃ } [ꦄ-ꦲ] → 'ḥ ' ;
-ꦂ } $plain ꦳? [^꧀ ꦳] → 'ṙ ' ;
-ꦂ } [[ꦏ-ꦱ] - [ꦔ ꦚ]] ꦳ [^꧀] → 'ṙ ' ;       # rekan
-ꦂ } [$plain - [ꦭ ꦮ]] ꦳? ꧀ [ꦭ ꦮ] → 'ṙ ' ;     # a cluster after layar is doubled too: pasar Klewer
-ꦂ } [ꦤ ꦱ] ꧀ → 'ṙ ' ;               # ṇa and ṣa even closing a word
+ꦂ } $plain [^꧀ ꦳] → 'ṙ ' ;
+ꦂ } [$plain - [ꦭ ꦮ]] ꧀ [ꦭ ꦮ] → 'ṙ ' ;     # a cluster after layar is doubled too: pasar Klewer
+ꦂ } [ꦤ ꦱ] ꧀ [ꦏ-ꦱ] → 'ṙ ' ;          # in a word a cluster after layar starts with ṇa or ṣa
 ꦂ } ꦪ [^꧀ ꦾ ꦿ] → 'ṙ ' ;
 ꦂ } [$vowelSwara ꦊ ꦋ] → 'ṙ ' ;
 ꦀ → ṃ ;
@@ -212,7 +213,13 @@ j { ꧀ } ꦚ → ' ' ;
 [0-9] { ꧇ → ;
 ꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
 ꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ } $letter → '2 ' ;
 ꧏ → 2 ;                        # pangrangkep
+# Pada piseleh are single quotation marks (KAJ p. 33)
+[[:L:][:M:]] { ꧌ → ' ‘' ;
+꧌ → ‘ ;
+꧍ } $letter → '’ ' ;
+꧍ → ’ ;
 ꧈ → ',' ;
 ꧉ → '.' ;
 ꧇ → ':' ;

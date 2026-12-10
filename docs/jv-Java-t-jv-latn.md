@@ -58,6 +58,7 @@ swara (below).
   - After i, e or é a glide ya comes in: *sosial* ꦱꦺꦴꦱꦶꦪꦭ꧀, *pasièn*, *géografi*.
   - After u or o a glide wa comes in: *kualitas* ꦏꦸꦮꦭꦶꦠꦱ꧀, *kuitansi*.
   - After a, ha: *baé* ꦧꦲꦺ, *saiki*, *mau*.
+  - The same after the swara of a capitalized word: *Bu Aan* ꦧꦸꦄꦄꦤ꧀, *Bu Ian* ꦧꦸꦆꦪꦤ꧀.
 - **Closing h, r, ng** take wignyan ꦃ, layar ꦂ and cecak ꦁ (p. 2). Every other closing
   consonant takes pasangan before a consonant or swara, within a word or across one, and pangkon ꧀
   otherwise. A word-final consonant before a vowel-initial word takes pasangan ha: *mangan ati*
@@ -91,15 +92,21 @@ swara (below).
 - **Other punctuation** (pp. 29-31):
   - `,` and `;` → pada lingsa ꧈.
   - `.`, `?` and `!` → pada lungsi ꧉.
-  - `:` and quotation marks → pada pangkat ꧇: *Dhèwèké kandha, “Ora sida”.* ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉.
-
-  A comma or full stop next to a quotation mark merges into the pangkat.
+  - `:` and double quotation marks → pada pangkat ꧇: *Dhèwèké kandha, “Ora sida”.* ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉.
+    A comma or full stop next to a quotation mark merges into the pangkat.
+  - Single quotation marks ‘ ’ and `'` → pada piseleh ꧌ ꧍ (p. 33), with no space next to them:
+    *Tembung ‘sega’ iku* ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ, *'Aku mangan' jaré* ꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ. ‘ and `'` where a word
+    starts open a quotation when a closing ’ or `'` (one not before a letter) follows on the line.
+    Otherwise ‘ before a letter is ‘ain (*‘idul* ꦔ꦳ꦶꦢꦸꦭ꧀, p. 8), as are ‘ ’ `'` between letters,
+    inside a quotation too (*‘Jum'at iku’* ꧌ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀ꦲꦶꦏꦸ꧍).
+- **Pangrangkep** (p. 34): 2 or ² after a letter is ꧏ: *pirang2* ꦥꦶꦫꦁꧏ.
 - **Numbers** (pp. 27-28) are Javanese digits between pada pangkat: *42* ꧇꧔꧒꧇.
   - A `.` or `,` followed by three digits is a thousands separator and is dropped: *10.000*
     ꧇꧑꧐꧐꧐꧐꧇.
   - Between other digits it becomes pada lingsa: *0,5* ꧇꧐꧈꧕꧇, *8.45* ꧇꧘꧈꧔꧕꧇.
-- **Single-letter abbreviations** (p. 30) are written as the letter's syllable and pada lingsa:
-  *R.M. Sularta* ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ.
+- **Single-letter abbreviations** (pp. 30, 63) are written as the letter's syllable and pada
+  lingsa: *R.M. Sularta* ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ. A capital vowel is its swara, as in KAJ's *UGM*
+  ꦈ꧈ꦒꦺ꧈ꦌꦩ꧀꧈ (p. 63): *R.A. Kartini* ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ. E is ꦌ, the letter's name.
 
 ## What it cannot know
 
@@ -118,10 +125,26 @@ These depend on what a word is or where it comes from, which the Latin does not 
 
 Two more limits come from Latin spelling itself:
 
+- ‘ is both ‘ain and an opening quotation mark. A ‘ain word (*‘idul*) with a closing quotation
+  mark later on the same line is read as a quotation.
+
 - Much Latin Javanese writes plain *e* for both pepet and taling. Only é and è are read as taling,
   so text without them comes out with pepet throughout.
 - Medial *ng* before r, l, w or y closes its syllable (cecak), as in most words. A word where it
   begins the next syllable (*pangrungu*) comes out with cecak too.
+
+## Where KAJ disagrees with itself
+
+- **Quotation marks.** KAJ gives three: pada adeg ꧊ is "tanda petik", used in pairs for speech,
+  quotations, phrases or words (p. 29); pada pangkat ꧇ encloses direct speech, with the example
+  *Dhèwèké kandha, “Ora sida”* ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉ (p. 31); pada piseleh ꧌ ꧍ enclose a word, "like
+  quotation marks around a word, phrase or sentence" (p. 33). **Followed:** pangkat for double
+  quotation marks and piseleh for single ones, the two with examples; the reverse transforms read
+  ꧊ as a quotation mark too. **Check:** whether dialogue should be ꧊ instead.
+- **The end of an abbreviation.** KAJ's tables end *SMP* and *P.K.S.* with pada lungsi
+  (ꦌꦱ꧀꧈ꦌꦩ꧀꧈ꦥꦺ꧉, ꦥ꧈ꦏ꧈ꦱ꧉) and *UGM* with pada lingsa (ꦈ꧈ꦒꦺ꧈ꦌꦩ꧀꧈, p. 63); p. 30 puts lingsa
+  "at the end of abbreviations". **Followed:** pada lingsa after every letter (p. 30); the reverse
+  transforms read either. **Check:** whether the lungsi in the tables is only the end of a sentence.
 
 ## Encoding: dha
 

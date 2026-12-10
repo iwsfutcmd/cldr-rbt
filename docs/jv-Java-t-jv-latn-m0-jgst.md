@@ -33,7 +33,9 @@ were checked on page images, not the PDF's text layer.
 | / | pangkon ꧀ | |
 | ˆ (U+02C6) or ^ before a vowel | swara there, as after a space | *maˆaf* ꦩꦄꦥ꦳꧀, *pakˆali* ꦥꦏ꧀ꦄꦭꦶ |
 | , . : " | ꧈ ꧉ ꧇ ꧇ | |
-| 2 after a letter | pangrangkep ꧏ | *piraŋ2* ꦥꦶꦫꦁꧏ |
+| ‘ ’ (or `'`) around words | pada piseleh ꧌ ꧍ (p. 33) | *těmbuŋ ‘sěga’ hiku* ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ |
+| /. | pangkon and pada lungsi | *maṅan/.* ꦩꦔꦤ꧀꧉ |
+| 2 or ² after a letter | pangrangkep ꧏ | *piraŋ2* ꦥꦶꦫꦁꧏ |
 | digits | ꧐-꧙ between pada pangkat | *10.000* ꧇꧑꧐꧐꧐꧐꧇ |
 
 Also accepted: è for é; e, ĕ, ə for ě; precomposed or decomposed letters; capitals (aksara has
@@ -72,10 +74,11 @@ rekan takes two dots below (U+0324) instead. This is not in KAJ.
 | KAJ's JGST (p. 8) | ḳa | g̣a | dza | tsa | śa | zha | za | ‘a | ha | ṣa | dla | tha | qa | fa | va | xa |
 
 - d̤ is ꦝ꦳, the Traditional ض (p. 68). Simplified writes ض as ꦭ꦳ (p. 8); write that l⃛.
-- ‘ain is also read as ‘ ’ ' between letters, or ‘ before one. KAJ's own *dz* and *zh* are read
+- ‘ain is also read as ‘ ’ ' between letters, or ‘ before one where no closing quotation mark
+  follows on the line (otherwise ‘ opens a quotation). KAJ's own *dz* and *zh* are read
   as ḏ and ẓ; its *tsa* and *dla* are clusters in Javanese (*ndlosor*) and are not.
 - Any letter with a cecak telu can still be written with U+20DB COMBINING THREE DOTS ABOVE, or
-  with ꦳ itself, after it: k⃛ ꦏ꦳, l⃛ ꦭ꦳, ḳ⃛ ꦑ꦳.
+  with ꦳ itself, after it, a dotted letter included: k⃛ ꦏ꦳, l⃛ ꦭ꦳, ḳ⃛ or ḳ꦳ ꦑ꦳.
 - PUJL writes ض and ط as dh and th, like ꦝ and ꦛ (*afdhal*, *Thalib*, p. 68), so
   jv-Latn-t-jv-latn-m0-jgst cannot tell them apart and writes ḍ, ṭ.
 
@@ -129,7 +132,9 @@ Made here and agreed:
 
 - **ZWNJ after a visible pangkon.** Unicode needs it to keep pangkon + consonant from forming a
   pasangan. KAJ's printed pages cannot show it either way.
-- **Pangrangkep.** KAJ's table gives "2" for both pangrangkep and the digit 2. Here 2 is
-  pangrangkep straight after a letter, and a digit elsewhere.
+- **Pangrangkep.** KAJ's table gives "2" for both pangrangkep and the digit 2. Here 2 (or ², as
+  p. 34 prints it) is pangrangkep straight after a letter, and a digit elsewhere.
+- **Pangkon and pada lungsi.** KAJ never writes a pangkon before pada lungsi, since the lungsi
+  itself closes the word, but text from elsewhere does. JGST writes it /. so that it comes back.
 - **Three tiers** in JGST are written as given; jv-Latn-t-jv-latn-m0-jgst applies KAJ's limit
   (p. 126) when it makes the JGST.

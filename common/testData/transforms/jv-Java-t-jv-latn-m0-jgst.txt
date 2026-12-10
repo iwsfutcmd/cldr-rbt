@@ -283,10 +283,16 @@ tasku.	ꦠꦱ꧀ꦏꦸ꧉
 sěrat rama	ꦱꦼꦫꦠ꧀ꦫꦩ
 pěpět	ꦥꦼꦥꦼꦠ꧀
 
-# Review fixes: cecak telu after a dotted letter; apostrophe after a mark; pangkon before an apostrophe; /.  /-
+# Cecak telu after a dotted letter (as ꦳ before NFD); ‘ain after a mark; pangkon before an apostrophe; pangkon and pada lungsi; a hyphen after /
 ḳ꦳i	ꦑ꦳ꦶ
 ṭ꦳a	ꦛ꦳
 mé'raj	ꦩꦺꦔ꦳꧀ꦫꦗ꧀
 maṅan'	ꦩꦔꦤ꧀'
 maṅan/.	ꦩꦔꦤ꧀꧉
 d/-ṅp	ꦢ꧀‌ꦔ꧀ꦥ꧀
+# Single quotation marks are pada piseleh (KAJ p. 33); 2 or ² after a letter is pangrangkep (p. 34)
+těmbuŋ ‘sěga’ hiku	ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ
+‘haku maṅan’ jaré	꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ
+ʿidul	ꦔ꦳ꦶꦢꦸꦭ꧀
+piraŋ²	ꦥꦶꦫꦁꧏ
+quṙʿan	ꦐꦸꦂꦔ꦳ꦤ꧀

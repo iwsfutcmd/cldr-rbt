@@ -269,5 +269,11 @@
 ꦱꦼꦫꦠ꧀ꦫꦩ	sěratrama
 ꦥꦼꦥꦼꦠ꧀	pěpět
 
-# Review fixes: pangkon and pada lungsi
+# Pangkon and pada lungsi (not KAJ's) as /.
 ꦲꦏꦸꦩꦔꦤ꧀꧉	hakumaṅan/.
+# Pada piseleh are single quotation marks (KAJ p. 33); pangrangkep ends a word (p. 34); no word end is read before a rekan after layar, or at nga before la
+ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ	těmbuŋ ‘sěga’ hiku
+ꦥꦶꦫꦁꧏꦲꦶꦏꦶ	piraŋ2 hiki
+ꦥꦂꦥ꦳ꦸꦩ꧀	paṙfum
+ꦥꦔ꧀ꦭꦶꦩ	paṅlima
+ꦥꦼꦂꦱ꧀	pěṙs

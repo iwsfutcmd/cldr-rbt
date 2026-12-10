@@ -31,8 +31,8 @@
 ######################################################################
 
 # Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
-a { ꦄ } [^ꦼ ꦴ] → a ;
-[e é] { ꦈ } [^ꦴ] → u ;
+[a A] { ꦄ } [^ꦼ ꦴ] → a ;
+[e é E É] { ꦈ } [^ꦴ] → u ;
 
 # After a word: a capitalized word, with a space if the aksara have none
 $prevWord [:Zs:]+ { ꦄ ꦼ ꦴ } $letter → Eu ;
@@ -114,6 +114,7 @@ ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays
 [0-9] { ꧇ → ;
 ꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
 ꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ } $letter → '2 ' ;
 ꧏ → 2 ;                                 # pangrangkep
 # Pada pangkat (KAJ p. 31) between letters opens a quotation, which a
 # comma before it joins; before a full stop or at the end it closes one;
@@ -122,6 +123,20 @@ ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays
 ꧇ } $letter → '“' ;
 [[:L:][:M:]] { ꧇ } [꧈ ꧉] → '”' ;
 [[:L:][:M:]] { ꧇ } $ → '”' ;
+# Pada piseleh are single quotation marks (KAJ p. 33); pada adeg is a
+# quotation mark too (p. 29), read as one where it stands by a letter
+[[:L:][:M:]] { ꧌ ꦲ } [ꦴ-ꦼ] → ' ‘' ;     # ha starting a quoted word is not written
+꧌ ꦲ } [ꦴ-ꦼ] → ‘ ;
+[[:L:][:M:]] { ꧌ ꦲ } [^꦳ ꧀ ꦿ ꦾ] → ' ‘a' ;
+꧌ ꦲ } [^꦳ ꧀ ꦿ ꦾ] → ‘a ;
+[[:L:][:M:]] { ꧌ → ' ‘' ;
+꧌ → ‘ ;
+꧍ } $letter → '’ ' ;
+꧍ → ’ ;
+“ [^“”\n]* { ꧊ } $letter → '” ' ;   # closes one that is open
+“ [^“”\n]* { ꧊ → '”' ;
+[[:L:][:M:]] { ꧊ → ' “' ;
+꧊ → '“' ;
 ꧈ → ',' ;
 ꧉ → '.' ;
 ꧇ → ':' ;

@@ -82,8 +82,24 @@ $lc = [:Ll:] ;
 $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
 
+'^' → \u02C6 ;                    # ^ for ˆ, a letter (Lm): no ha or glide after it
 [[:L:][:M:]] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah, Mé'raj
-[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;     # before one: ‘idul (KAJ p. 8)
+
+:: Null ;
+
+# Single quotation marks (written ‘ ’ here): ‘ or ' where a word starts opens a
+# quotation if a closing ’ or ' (one not before a letter) follows on the
+# line; otherwise ‘ before a letter is ‘ain (KAJ p. 8: ‘idul).
+[^[:L:][:M:]] { [\u2018 \u0027] } [^\u2018\u2019\u0027\n]* [\u2019 \u0027] [^[:L:][:M:]] → ‘ ;
+[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;
+‘ [^‘’\n]* { [\u2019 \u0027] } [^[:L:][:M:]] → ’ ;
+
+:: Null ;
+
+# A capital vowel with a full stop is an abbreviation, written with
+# swara (KAJ p. 63): R.A. Kartini → ra, a, kaṙttini
+[^[:L:][:M:]] { ([A I U O]) '.' → $1 ',' ;
+[^[:L:][:M:]] { E '.' → E \u0301 ',' ;
 
 $prevWord [:Zs:]+ { A i } $lc → ꜽ ;
 [:L:] $hyphen { A i } $lc → ꜽ ;
@@ -91,7 +107,6 @@ $prevWord [:Zs:]+ { A u } $lc → ꜷ ;
 [:L:] $hyphen { A u } $lc → ꜷ ;
 $prevWord [:Zs:]+ { ([AEIOU]) } [:M:]* $lc → $1 ;
 [:L:] $hyphen { ([AEIOU]) } [:M:]* $lc → $1 ;
-'^' → \u02C6 ;                    # ^ for ˆ, a letter (Lm): no ha or glide after it
 [^[:L:][:M:]] { ([aeiouAEIOU]) → h $1 ;
 
 :: Lower ;
@@ -179,7 +194,9 @@ r } $V → r ;
 r s → ṙṣ ;
 r n → ṙṇ ;
 r y } $V → ṙyỿ ;
-r ([b c d f g j k l m p q t v w x z ʿ K G J Q C S Z D T H]) } [$V r l w y] → ṙ $1 $1 ;
+# Not ha, nga or nya (p. 84), so not ‘ain or ḥ, the rekan written on
+# nga and ha either (KAJ gives no example): Qur'an → quṙʿan
+r ([b c d f g j k l m p q t v w x z K G J Q C S Z D T]) } [$V r l w y] → ṙ $1 $1 ;
 r → ṙ ;
 
 # ha and nga: wignyan and cecak only at the end of a word (KAJ p. 84)

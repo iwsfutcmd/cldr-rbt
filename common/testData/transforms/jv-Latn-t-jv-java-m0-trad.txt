@@ -236,7 +236,7 @@
 ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ	undang Undang
 ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉	akumangansega.
 # Third tier: allowed over la, wa, cakra, keret, pengkal or beside a pasangan ha sa pa (KAJ p. 126), else pangkon
-ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anak nglumpuk
+ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀	anaknglumpuk
 ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benikklambi
 ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlebu
 ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pelabuhan gdansk
@@ -270,9 +270,21 @@
 ꦖꦤ꧀ꦢꦿ	candra
 ꦙꦤꦏ	janaka
 
-# Review fixes: rekan doubled after layar; ‘ain before ha; visible pangkon for a third tier
+# A rekan after layar is doubled (p. 84), but not ‘ain or ḥ, the rekan of nga and ha; ‘ain before ha; a visible pangkon for a third tier is across words (p. 126)
 ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀	parfum
 ꦩꦸꦂꦯ꦳꧀ꦯ꦳ꦶꦢ꧀	mursyid
-ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an
+ꦐꦸꦂꦔ꦳ꦤ꧀	qur‘an
+ꦩꦂꦲ꦳ꦸꦩ꧀	marḥum
 ꦩꦔ꦳꧀ꦲꦢ꧀	ma‘had
 ꦒꦢ꧀‌ꦩ꧀ꦒꦶ	gad mgi
+# Pada piseleh are single quotation marks (KAJ p. 33); pangrangkep ends a word (p. 34); nga before la, wa, cakra or pengkal is no word start, nor is layar before a rekan or before na or sa closing a word
+ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ	tembung ‘sega’ iku
+ꦥꦶꦫꦁꧏꦲꦶꦏꦶ	pirang2 iki
+ꦥꦔ꧀ꦭꦶꦩ	panglima
+ꦲꦢꦶꦤꦶꦔꦿꦠ꧀	adiningrat
+ꦠꦔ꧀ꦭꦼꦢ꧀	tangled
+ꦥꦼꦂꦰ꧀	pers
+# From other writers: a rekan after layar not doubled, ‘ain doubled, sa closing a word after layar (one way)
+ꦥꦂꦥ꦳ꦸꦩ꧀	parfum
+ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an
+ꦥꦼꦂꦱ꧀	pers

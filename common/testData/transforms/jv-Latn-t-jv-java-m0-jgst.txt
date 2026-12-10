@@ -285,5 +285,9 @@
 # Rekan (KAJ p. 82): PUJL digraphs, cecak telu in the JGST
 ꦩꦝ꧀ꦲꦧ꧀	maḍ hab
 
-# Review fixes: pangkon and pada lungsi
+# Pangkon and pada lungsi (not KAJ's) as /.
 ꦲꦏꦸꦩꦔꦤ꧀꧉	hakumaṅan/.
+# Pada piseleh are single quotation marks (KAJ p. 33); pangrangkep ends a word (p. 34)
+ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ	těmbuŋ ‘sěga’ hiku
+꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ	‘hakumaṅan’ jaré
+ꦥꦶꦫꦁꧏꦲꦶꦏꦶ	piraŋ2 hiki

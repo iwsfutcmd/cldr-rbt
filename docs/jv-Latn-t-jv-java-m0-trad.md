@@ -32,6 +32,8 @@ other word start:
 | ꦏꦕꦁꦲꦶꦗꦺꦴ, ꦒꦗꦃꦩꦠꦶ | kacang ijo, gajah mati | wignyan and cecak only close a word (pp. 84-85); inside one, h and ng take a pasangan (ꦩꦲ꧀ꦏꦺꦴꦠ *mahkota*, ꦧꦔ꧀ꦏꦶꦠ꧀ *bangkit*) |
 | ꦥꦱꦂꦏꦺꦴꦠ, ꦥꦱꦂꦆꦗꦺꦴ | pasar kota, pasar Ijo | inside a word the consonant after layar is doubled (ꦏꦂꦩ꧀ꦩ *karma*), or is ṣa, ṇa, or ya with pengkal (ꦏꦂꦰ *karsa*, ꦮꦂꦟ *warna*, ꦱꦏꦂꦪꦾ *sakarya*) (pp. 84, 97-98); a swara or a plain consonant with a vowel after layar starts a word |
 | ꦥꦱꦂꦏ꧀ꦭꦼꦮꦼꦂ, ꦥꦱꦂꦱ꧀ꦭꦩꦼꦠ꧀ | pasar klewer, pasar slamet | the first consonant of a cluster after layar is doubled too, and sa is ṣa even before a pasangan |
+| ꦒꦢ꧀‌ꦩ꧀ꦒꦶ | gad mgi | a visible pangkon (with ZWNJ) instead of a third tier: inside a word KAJ puts pasangan side by side (p. 126) |
+| ꦥꦶꦫꦁꧏꦲꦶꦏꦶ | pirang2 iki | pangrangkep repeats the word before it (p. 34) |
 | ꦥꦏ꧀ꦱꦭꦶꦩ꧀ | pak salim | ka with pasangan sa is kṣa in a word (p. 126) |
 | ꦠꦸꦭꦶꦱ꧀ꦕꦫ, ꦭꦤ꧀ꦝꦸꦮꦶꦠ꧀ | tulis cara, lan dhuwit | na and sa before ca ja ṭa ḍa are ña ṇa śa ṣa in a word (pp. 125, 128-129) |
 
@@ -40,9 +42,21 @@ Layar before ha, nga, nya or ra is not doubled in a word either (*ꦢꦶꦂꦲ�
 smart), so those are left as they are. So is sa before pasangan ka followed by u: the suffix *-ku*
 keeps sa (*ꦧꦼꦫꦱ꧀ꦏꦸ* berasku, p. 117). Rekan (ts, z, kh) are not assimilated.
 
-On the test data's sentences, these rules find a third of the word boundaries
-(jv-Latn-t-jv-java finds a fifth, at punctuation and the like), and put none in a word. On 20,000
-random Javanese-shaped phrases put through the Traditional chain, they put none in a word.
+A space goes in only where KAJ's spelling rules show a word end. So none goes in:
+- before a rekan after layar, which KAJ gives no example of (*ꦥꦂꦥ꦳ꦸꦩ꧀* stays *parfum*);
+- before na or sa that closes a word after layar (*ꦥꦼꦂꦱ꧀* *pers*);
+- at nga before la, wa, cakra or pengkal, which jv-Latn-t-jv-java reads as a word start (*iki
+  nglumpuk*): Traditional writes ng so inside a word too (*ꦥꦔ꧀ꦭꦶꦩ* panglima, *ꦲꦢꦶꦤꦶꦔꦿꦠ꧀*
+  Hadiningrat), so *ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀* comes out *ikinglumpuk*.
+
+The space that pasangan ha gives, as in jv-Latn-t-jv-java (*ꦩꦔꦤ꧀ꦲꦠꦶ* → *mangan ati*), is the one
+that can fall in a word: no Javanese word has a consonant before ha, but Arabic loans do
+(*ꦱꦸꦧ꧀ꦲꦤ꧀* → *sub an*). It finds about a quarter of the spaces this transform restores.
+
+Measured against the source's own spaces, on 156 sentences written for a review of these
+transforms, this transform restores 130 of 262 word boundaries and puts none in a word. On
+20,000 random Javanese-shaped phrases put through the Traditional chain, it puts 33 in a word,
+all at clusters no Javanese word has (*tyl*, *kyw*).
 
 ## Otherwise as jv-Latn-t-jv-java
 
@@ -54,6 +68,11 @@ Everything in [jv-Latn-t-jv-java](jv-Latn-t-jv-java.md) holds, with these differ
   ꦭꦸꦔꦲ, *biologi* ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ), so a swara after a vowel starts a word or takes ˆ, where
   jv-Latn-t-jv-java reads Simplified's *maaf* and *néutron*.
 - **Pa cerek and nga lelet with tarung** are *reu* and *leu*: *ꦉꦴꦔꦼꦴ* → *reungeu* (p. 67).
+  jv-Latn-t-jv-java reads ꦉꦴ as *re*, because Simplified writes *re* with it: in Traditional the
+  tarung is the vowel eu.
+- **Nga before la, wa, cakra, pengkal** stays in the word (above).
+- **A visible pangkon for a third tier** is a space (above); jv-Latn-t-jv-java reads it as
+  nothing, since Simplified also writes one inside a word (*gamblang*).
 
 ## Where KAJ disagrees with itself
 
@@ -77,7 +96,10 @@ See [jv-Latn-t-jv-latn-m0-jgst](jv-Latn-t-jv-latn-m0-jgst.md#where-kaj-disagrees
 
 ## Testing
 
-`tools/test_transforms.py` checks the test data, then that the Traditional chain turns each output
+The rules are generated from those of jv-Latn-t-jv-java: edit `tools/jv_reverse/` and run
+`python tools/jv_reverse/build.py`. The test data is kept by hand.
+
+`tools/test_transforms.py` checks that the XML is what `build.py` makes, then the test data, then that the Traditional chain turns each output
 back into its aksara, for every case but the last group (marked "one way": KAJ's *Chandra* and
 *Jhanaka*, with ca murda and ja mahaprana). The aksara are the Traditional aksara of
 jv-Latn-t-jv-latn-m0-jgst's test data and KAJ's Traditional examples in jv-Java-t-jv-latn-m0-jgst's,

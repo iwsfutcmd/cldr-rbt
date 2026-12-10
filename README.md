@@ -23,8 +23,11 @@ For Traditional aksara from everyday Latin, chain the second and third:
 - `common/testData/transforms/<id>.txt`: its test cases, in the format CLDR's `TestTransforms`
   reads (source, tab, expected; `#` starts a comment; no blank lines).
 - `docs/<id>.md`: sources, decisions and known limits for each transform.
-- `tools/test_transforms.py`: runs the test data with PyICU, and checks that each reverse transform
-  round-trips through the one it inverts.
+- `tools/jv_reverse/build.py`: generates the four reverse transforms (aksara → Latin) from the
+  parts beside it; `--check` says whether the XML is up to date. Edit the parts, not the XML.
+  Their test data is kept by hand.
+- `tools/test_transforms.py`: checks that the generated XML is up to date, runs the test data with
+  PyICU, and checks that each reverse transform round-trips through the one it inverts.
 
 ## Testing
 

@@ -35,10 +35,10 @@ punctuation) but adds none of its own, except where the aksara show that a word 
 - **Pasangan ha** after a dead consonant, and **ha after wignyan**, start a word: in a Javanese word
   no consonant closes a syllable before ha (*ꦩꦔꦤ꧀ꦲꦠꦶ* → *mangan ati*, *ꦫꦮꦸꦃꦲꦤ* → *rawuh
   ana*). After cecak and layar they may not (*panghasilan*, *dirham*), so they are left alone. A
-  loanword like *ilham* comes out *il am*.
+  loanword like *ilham* comes out *il am*. ‘ain before ha does not start one: *ꦩꦔ꦳꧀ꦲꦢ꧀* → *ma‘had*.
 - **Swara after a word** is a capitalized word (pp. 6-7): *ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀* → *ngajak Abdul*,
   *ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃ* → *gusti Allah*. Inside a word, aa and éu take swara (pp. 58-62), and come out as
-  they are (*maaf*, *néutron*). Where neither says it, at the start of a sentence or in a word,
+  they are (*maaf*, *néutron*, and after a capitalized swara *ꦧꦸꦄꦄꦤ꧀* → *bu Aan*). Where neither says it, at the start of a sentence or in a word,
   swara takes ˆ (U+02C6), which jv-Java-t-jv-latn reads: *ꦄꦭ꧀ꦭꦃ* → *ˆAllah*.
 - **Pa cerek and nga lelet after a dead consonant** start a word (p. 7): *ꦧꦥꦏ꧀ꦉꦩꦸꦏ꧀* → *bapak
   remuk*, *ꦥꦼꦊꦩ꧀ꦊꦒꦶ* → *pelem legi*.
@@ -58,15 +58,22 @@ punctuation) but adds none of its own, except where the aksara show that a word 
   jv-Java-t-jv-latn takes into it (p. 31): *ꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥ* → *ngendika, “sapa*; before lingsa, lungsi
   or the end it closes one; elsewhere it is a colon. Pangkon before a number is the comma it took:
   *ꦱꦼꦤꦺꦤ꧀꧇꧘꧇* → *senén, 8*.
-- **A letter and pada lingsa** run on is an abbreviation (p. 30): *ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ* → *R.M.
-  sularta*.
+- **Pada piseleh** are single quotation marks (p. 33), with a word's ha dropped after the opening
+  one: *ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ* → *tembung ‘sega’ iku*. **Pada adeg** ꧊ is a quotation mark too (p.
+  29): “ where it opens one, ” where it closes the one open.
+- **A letter and pada lingsa** run on is an abbreviation (pp. 30, 63), the last letter with lingsa
+  or lungsi, a vowel written with swara: *ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ* → *R.M. sularta*, *ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ* → *R.A.
+  kartini*, *ꦥ꧈ꦏ꧈ꦱ꧉* → *P.K.S.* Only where a word starts: in *ꦥꦏ꧀ꦄ꧈* the letter is not read as one.
 - Numbers lose their thousands separators (*10000*); a decimal or time separator is a comma.
-  Pangrangkep ꧏ is 2.
+  Pangrangkep ꧏ is 2, and ends a word: *ꦥꦶꦫꦁꧏꦲꦶꦏꦶ* → *pirang2 iki*.
+- Pada with no Latin counterpart pass through: adeg-adeg ꧋, pada luhur, madya and andap, windu,
+  rerenggan.
 
 ## Traditional aksara
 
 Traditional spelling is read back to PUJL where it differs: nc and nj written with nya (p. 38),
-*ꦏꦚ꧀ꦕ* → *kanca*; the consonant doubled after layar (rangkep sigeg, p. 127), *ꦏꦂꦩ꧀ꦩ* → *karma*;
+*ꦏꦚ꧀ꦕ* → *kanca*; the consonant doubled after layar (rangkep sigeg, p. 127), *ꦏꦂꦩ꧀ꦩ* → *karma*,
+a rekan too, *ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀* → *parfum*;
 ya with pengkal after layar, *ꦱꦏꦂꦪꦾ* → *sakarya*; ng and h closing a syllable in a word, which
 need nothing (*ꦧꦔ꧀ꦏꦶꦠ꧀* → *bangkit*, *ꦩꦲ꧀ꦏꦺꦴꦠ* → *mahkota*). The output of Traditional aksara is
 not checked against jv-Java-t-jv-latn, which writes Simplified.
@@ -84,7 +91,10 @@ puts in the word spaces that Traditional spelling shows (*ꦥꦱꦂꦏꦺꦴꦠ*
 
 ## Testing
 
-`tools/test_transforms.py` checks the test data, then that jv-Java-t-jv-latn turns each output
+The rules are generated: edit `tools/jv_reverse/` (the rule parts and `build.py`) and run
+`python tools/jv_reverse/build.py`, not the XML. The test data is kept by hand.
+
+`tools/test_transforms.py` checks that the XML is what `build.py` makes, then the test data, then that jv-Java-t-jv-latn turns each output
 back into its aksara, for every case but the Traditional group (marked "one way"). The aksara are
 those of jv-Java-t-jv-latn's test data and KAJ's Traditional examples (from jv-Latn-t-jv-latn-m0-jgst's
 test data), plus the cases above. On about 6,000 strings of jv-Java-t-jv-latn's output, random ones

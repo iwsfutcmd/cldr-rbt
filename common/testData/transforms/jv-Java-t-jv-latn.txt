@@ -165,8 +165,23 @@ ma^af	ꦩꦄꦥ꦳꧀
 Sêrat Rama	ꦱꦼꦫꦠ꧀ꦫꦩ
 pêpêt	ꦥꦼꦥꦼꦠ꧀
 
-# Review fixes: ZWNJ before a rekan after a comma; capital pepet before a nasal cluster
+# Pangkon for a comma before a rekan word (ZWNJ, p. 24); a capitalized pepet before a nasal cluster takes no ha
 Matur nuwun, Fauzi.	ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀‌ꦥ꦳ꦲꦸꦗ꦳ꦶ꧉
 Pak Ahmad, Khotib	ꦥꦏ꧀ꦄꦃꦩꦢ꧀‌ꦏ꦳ꦺꦴꦠꦶꦧ꧀
 Bu Endang	ꦧꦸꦄꦼꦤ꧀ꦢꦁ
 Pak Embun	ꦥꦏ꧀ꦄꦼꦩ꧀ꦧꦸꦤ꧀
+# Single quotation marks are pada piseleh (KAJ p. 33); ‘ opens one where a closing ’ or ' follows, and is ‘ain otherwise (p. 8)
+Tembung ‘sega’ iku	ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ
+'Aku mangan' jaré	꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ
+‘Jum'at iku’ jaré	꧌ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀ꦲꦶꦏꦸ꧍ꦗꦫꦺ
+‘idul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+Hari-‘Id	ꦲꦫꦶꦔ꦳ꦶꦢ꧀
+# 2 or ² after a letter is pangrangkep (KAJ p. 34)
+pirang2	ꦥꦶꦫꦁꧏ
+pirang² iki	ꦥꦶꦫꦁꧏꦲꦶꦏꦶ
+jam 2	ꦗꦩ꧀ ꧇꧒꧇
+# A vowel letter in an abbreviation is swara (KAJ p. 63); two vowels after the swara of a name (pp. 58-62)
+R.A. Kartini	ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ
+Bu Aan	ꦧꦸꦄꦄꦤ꧀
+Bu Ian	ꦧꦸꦆꦪꦤ꧀
+Bu Eunike	ꦧꦸꦄꦼꦈꦤꦶꦏꦼ

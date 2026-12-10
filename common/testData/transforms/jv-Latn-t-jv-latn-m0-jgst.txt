@@ -254,5 +254,14 @@ tasku.	tasku.
 Sêrat Rama	sěrat rama
 pêpêt	pěpět
 
-# Review fixes: apostrophe after é
+# ‘ain after an accented letter
 Mé'raj	méʿŕaj
+# Single quotation marks are ‘ ’ (pada piseleh in aksara) (KAJ p. 33); ‘ opens one where a closing ’ or ' follows, and is ‘ain otherwise (p. 8)
+Tembung ‘sega’ iku	těmbuŋ ‘sěga’ hiku
+'Aku mangan' jaré	‘haku maṅan’ jaré
+‘Jum'at iku’ jaré	‘jumʿat hiku’ jaré
+# Layar doubles a rekan (p. 84), but not ‘ain or ḥ, the rekan written on nga and ha; a vowel in an abbreviation (p. 63)
+Al-Qur'an	hal-quṙʿan
+parfum	paṙffum
+marḥum	maṙh̤um
+R.A. Kartini	ra,a, kaṙttini

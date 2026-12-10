@@ -94,7 +94,8 @@ PUJL_REKAN = [('ꦏ', 'kh'), ('ꦒ', 'gh'), ('ꦢ', 'dz'), ('ꦱ', 'ts'), ('ꦯ'
               ('ꦮ', 'v'), ('ꦑ', 'x')]
 ABBREVIATIONS = [('ꦧ', 'B'), ('ꦕ', 'C'), ('ꦢ', 'D'), ('ꦒ', 'G'), ('ꦲ', 'H'), ('ꦗ', 'J'), ('ꦏ', 'K'),
                  ('ꦭ', 'L'), ('ꦩ', 'M'), ('ꦤ', 'N'), ('ꦥ', 'P'), ('ꦐ', 'Q'), ('ꦫ', 'R'), ('ꦱ', 'S'),
-                 ('ꦠ', 'T'), ('ꦮ', 'W'), ('ꦪ', 'Y')]
+                 ('ꦠ', 'T'), ('ꦮ', 'W'), ('ꦪ', 'Y'), ('ꦄ', 'A'), ('ꦆ', 'I'), ('ꦈ', 'U'), ('ꦌ', 'E'),
+                 ('ꦎ', 'O')]
 
 
 def pujl():
@@ -118,11 +119,12 @@ def pujl():
 #    mahaprana are written as the plain letter.
 ######################################################################
 
-# A letter and pada lingsa run on is an abbreviation (KAJ p. 30):
-# ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ → R.M. sularta
+# A letter and pada lingsa run on is an abbreviation (KAJ pp. 30, 63),
+# a vowel written with swara; the last may take pada lungsi:
+# ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ → R.M. sularta, ꦥ꧈ꦏ꧈ꦱ꧉ → P.K.S.
 ''')
     for a, l in ABBREVIATIONS:
-        L.append(f"$wordStart {{ {a} ꧈ }} $letter → {l} '.' ;  [A-Z] '.' {{ {a} ꧈ → {l} '.' ;")
+        L.append(f"$wordStart {{ {a} ꧈ }} $letter → {l} '.' ;  [A-Z] '.' {{ {a} [꧈ ꧉] → {l} '.' ;")
     L.append('''
 # ha starting a word is not written: ꦲꦏꦸ → aku. Inside a word it is h.
 $wordStart { ꦲ } [ꦴ-ꦼ] → ;
@@ -160,7 +162,9 @@ VARS = f'''
 # with pengkal (pp. 84, 97-98). So a letter after wignyan or cecak, and
 # swara or a plain consonant with a vowel after layar, start a word.
 # Layar before ha, nga, nya or ra, or before a consonant that closes the
-# word (smart), may not.
+# word (smart), may not. Nor is a word end read where KAJ shows none:
+# before a rekan (KAJ has no example of one after layar), or before
+# na or sa that closes a word.
 $plain = [{PLAIN}] ;
 '''
 
@@ -225,10 +229,9 @@ CLASS = """# Traditional: in a word, ks is kṣa, n before ca ja ṭa ḍa is ñ
 
 ENDS = '''ꦁ } [ꦄ-ꦲ] → 'NG ' ;C1
 ꦃ } [ꦄ-ꦲ] → 'H ' ;
-ꦂ } $plain ꦳? [^꧀ ꦳] → 'R ' ;
-ꦂ } [[ꦏ-ꦱ] - [ꦔ ꦚ]] ꦳ [^꧀] → 'R ' ;       # rekan
-ꦂ } [$plain - [ꦭ ꦮ]] ꦳? ꧀ [ꦭ ꦮ] → 'R ' ;     # a cluster after layar is doubled too: pasar Klewer
-ꦂ } [ꦤ ꦱ] ꧀ → 'R ' ;               # ṇa and ṣa even closing a word
+ꦂ } $plain [^꧀ ꦳] → 'R ' ;
+ꦂ } [$plain - [ꦭ ꦮ]] ꧀ [ꦭ ꦮ] → 'R ' ;     # a cluster after layar is doubled too: pasar Klewer
+ꦂ } [ꦤ ꦱ] ꧀ [ꦏ-ꦱ] → 'R ' ;          # in a word a cluster after layar starts with ṇa or ṣa
 ꦂ } ꦪ [^꧀ ꦾ ꦿ] → 'R ' ;
 ꦂ } [$vowelSwara ꦊ ꦋ] → 'R ' ;
 '''
@@ -272,13 +275,21 @@ def pujl_trad(p):
             '# Word ends (Traditional): kacang ijo, gajah mati, pasar kota\n'
             + ends('ng', 'h', 'r'))
     p = insert(p, 'ꦏ } $kill → k ;  ꦏ → ka ;', CLASS)
+    p = sub(p, '''# nga starting a word before la, wa, cakra, pengkal (KAJ p. 41) starts a
+# word even where the aksara run on: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ → iki nglumpuk
+[[:L:][:M:]] { ꦔ } [ꦿ ꦾ] → ' ' ng ;
+[[:L:][:M:]] { ꦔ } ꧀ [ꦭ ꦮ] → ' ' ng ;
+''', '''# nga before la, wa, cakra, pengkal: Traditional writes it so inside a
+# word too (panglima ꦥꦔ꧀ꦭꦶꦩ), so it is no word start here: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+# → ikinglumpuk, not iki nglumpuk
+''')
     p = insert(p, '# ha starting a word is not written', '''# Traditional: ng and h closing a syllable in a word take a pasangan,
 # ha too: panghasilan ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀ (KAJ p. 84)
 ꦔ ꧀ } ꦲ → ng ;
 ꦲ ꧀ } ꦲ → h ;
 
 ''')
-    p = sub(p, 'a { ꦄ } [^ꦼ ꦴ] → a ;\n[e é] { ꦈ } [^ꦴ] → u ;\n', '')
+    p = sub(p, '[a A] { ꦄ } [^ꦼ ꦴ] → a ;\n[e é E É] { ꦈ } [^ꦴ] → u ;\n', '')
     p = sub(p, "# Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀\n",
             "# Two vowels in a word: Traditional writes ha or a glide (KAJ pp. 127-128),\n# so swara there is a word start or takes ˆ.\n")
     p = sub(p, 'ꦉ ꦴ? → re ;                    # pa cerek\n[ꦊ ꦋ] → le ;                   # nga lelet\n',

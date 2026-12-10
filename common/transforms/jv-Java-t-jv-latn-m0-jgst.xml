@@ -74,10 +74,9 @@ e \u0300 → e \u0301 ;            # è = é
 e \u0306 → e \u030C ;            # ĕ = ě
 ə → e \u030C ;
 [[:L:][:M:]] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # [:M:]: after NFD, mé'raj
-[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;     # KAJ's ‘idul (p. 8)
 
 $hyphen = [\- ‐ ‑] ;
-[[:L:] \/] [:M:]* { $hyphen } [:L:] → ' ' ;   # also after a visible pangkon: d/-ṅp
+[[:L:] \/] [:M:]* { $hyphen } [[:L:] \u2018] → ' ' ;   # also after a visible pangkon: d/-ṅp
 [\u02C6 \^] } [:L:] → ' ' ;         # ˆ (or ^) before a vowel: swara, as after a space
 [\u02C6 \^] → ;
 
@@ -85,16 +84,23 @@ $hyphen = [\- ‐ ‑] ;
 
 :: Null ;
 
+# Single quotation marks are pada piseleh ꧌ ꧍ (KAJ p. 33): ‘ or ' where a word starts opens a
+# quotation if a closing ’ or ' (one not before a letter) follows on the
+# line; otherwise ‘ before a letter is ‘ain (KAJ p. 8: ‘idul).
+[^[:L:][:M:]] { [\u2018 \u0027] } [^\u2018\u2019\u0027\n]* [\u2019 \u0027] [^[:L:][:M:]] → ꧌ ;
+[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;
+꧌ [^꧌꧍\n]* { [\u2019 \u0027] } [^[:L:][:M:]] → ꧍ ;
+
 ',' [:Zs:]* '"' → '"' ;
 '"' [:Zs:]* ',' → '"' ;
 ([. ? !]) '"' → '"' $1 ;
 
 ######################################################################
-# 2. Numbers (KAJ pp. 27-28, 87-89). 2 after a letter is pangrangkep
-#    (KAJ p. 95): pirang2 → ꦥꦶꦫꦁꧏ
+# 2. Numbers (KAJ pp. 27-28, 87-89). 2 or ² after a letter is
+#    pangrangkep (KAJ pp. 34, 95): pirang2 → ꦥꦶꦫꦁꧏ
 ######################################################################
 
-[[:L:][:M:]] { 2 } [^0-9] → ꧏ ;
+[[:L:][:M:]] { [2 ²] } [^0-9] → ꧏ ;
 [0-9] { [. ,] } [0-9] [0-9] [0-9] [^0-9] → ;    # thousands: 10.000
 [0-9] { [. , \:] } [0-9] → ꧈ ;          # decimals, times: 0,5
 
@@ -258,6 +264,12 @@ o → ꦺꦴ ;
 [, ;] → ꧈ ;
 [. ? !] → ꧉ ;
 [\: \"] → ꧇ ;
+
+:: Null ;
+
+# Aksara are written without spaces next to pada piseleh (KAJ p. 33)
+[:Zs:]+ } [꧌ ꧍] → ;
+[꧌ ꧍] { [:Zs:]+ → ;
 
 :: NFC ;
 			]]></tRule>

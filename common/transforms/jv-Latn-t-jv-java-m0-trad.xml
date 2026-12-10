@@ -60,7 +60,9 @@ $prevWord = [[:L:][:M:][:N:] , ;] ;
 # with pengkal (pp. 84, 97-98). So a letter after wignyan or cecak, and
 # swara or a plain consonant with a vowel after layar, start a word.
 # Layar before ha, nga, nya or ra, or before a consonant that closes the
-# word (smart), may not.
+# word (smart), may not. Nor is a word end read where KAJ shows none:
+# before a rekan (KAJ has no example of one after layar), or before
+# na or sa that closes a word.
 $plain = [ꦏ ꦐ ꦒ ꦕ ꦗ ꦛ ꦝ ꦠ ꦢ ꦤ ꦥ ꦧ ꦩ ꦭ ꦮ ꦱ] ;
 
 
@@ -111,26 +113,32 @@ r { ꦑ꦳ ꧀ } ꦑ꦳ → ;
 #    mahaprana are written as the plain letter.
 ######################################################################
 
-# A letter and pada lingsa run on is an abbreviation (KAJ p. 30):
-# ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ → R.M. sularta
+# A letter and pada lingsa run on is an abbreviation (KAJ pp. 30, 63),
+# a vowel written with swara; the last may take pada lungsi:
+# ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ → R.M. sularta, ꦥ꧈ꦏ꧈ꦱ꧉ → P.K.S.
 
-$wordStart { ꦧ ꧈ } $letter → B '.' ;  [A-Z] '.' { ꦧ ꧈ → B '.' ;
-$wordStart { ꦕ ꧈ } $letter → C '.' ;  [A-Z] '.' { ꦕ ꧈ → C '.' ;
-$wordStart { ꦢ ꧈ } $letter → D '.' ;  [A-Z] '.' { ꦢ ꧈ → D '.' ;
-$wordStart { ꦒ ꧈ } $letter → G '.' ;  [A-Z] '.' { ꦒ ꧈ → G '.' ;
-$wordStart { ꦲ ꧈ } $letter → H '.' ;  [A-Z] '.' { ꦲ ꧈ → H '.' ;
-$wordStart { ꦗ ꧈ } $letter → J '.' ;  [A-Z] '.' { ꦗ ꧈ → J '.' ;
-$wordStart { ꦏ ꧈ } $letter → K '.' ;  [A-Z] '.' { ꦏ ꧈ → K '.' ;
-$wordStart { ꦭ ꧈ } $letter → L '.' ;  [A-Z] '.' { ꦭ ꧈ → L '.' ;
-$wordStart { ꦩ ꧈ } $letter → M '.' ;  [A-Z] '.' { ꦩ ꧈ → M '.' ;
-$wordStart { ꦤ ꧈ } $letter → N '.' ;  [A-Z] '.' { ꦤ ꧈ → N '.' ;
-$wordStart { ꦥ ꧈ } $letter → P '.' ;  [A-Z] '.' { ꦥ ꧈ → P '.' ;
-$wordStart { ꦐ ꧈ } $letter → Q '.' ;  [A-Z] '.' { ꦐ ꧈ → Q '.' ;
-$wordStart { ꦫ ꧈ } $letter → R '.' ;  [A-Z] '.' { ꦫ ꧈ → R '.' ;
-$wordStart { ꦱ ꧈ } $letter → S '.' ;  [A-Z] '.' { ꦱ ꧈ → S '.' ;
-$wordStart { ꦠ ꧈ } $letter → T '.' ;  [A-Z] '.' { ꦠ ꧈ → T '.' ;
-$wordStart { ꦮ ꧈ } $letter → W '.' ;  [A-Z] '.' { ꦮ ꧈ → W '.' ;
-$wordStart { ꦪ ꧈ } $letter → Y '.' ;  [A-Z] '.' { ꦪ ꧈ → Y '.' ;
+$wordStart { ꦧ ꧈ } $letter → B '.' ;  [A-Z] '.' { ꦧ [꧈ ꧉] → B '.' ;
+$wordStart { ꦕ ꧈ } $letter → C '.' ;  [A-Z] '.' { ꦕ [꧈ ꧉] → C '.' ;
+$wordStart { ꦢ ꧈ } $letter → D '.' ;  [A-Z] '.' { ꦢ [꧈ ꧉] → D '.' ;
+$wordStart { ꦒ ꧈ } $letter → G '.' ;  [A-Z] '.' { ꦒ [꧈ ꧉] → G '.' ;
+$wordStart { ꦲ ꧈ } $letter → H '.' ;  [A-Z] '.' { ꦲ [꧈ ꧉] → H '.' ;
+$wordStart { ꦗ ꧈ } $letter → J '.' ;  [A-Z] '.' { ꦗ [꧈ ꧉] → J '.' ;
+$wordStart { ꦏ ꧈ } $letter → K '.' ;  [A-Z] '.' { ꦏ [꧈ ꧉] → K '.' ;
+$wordStart { ꦭ ꧈ } $letter → L '.' ;  [A-Z] '.' { ꦭ [꧈ ꧉] → L '.' ;
+$wordStart { ꦩ ꧈ } $letter → M '.' ;  [A-Z] '.' { ꦩ [꧈ ꧉] → M '.' ;
+$wordStart { ꦤ ꧈ } $letter → N '.' ;  [A-Z] '.' { ꦤ [꧈ ꧉] → N '.' ;
+$wordStart { ꦥ ꧈ } $letter → P '.' ;  [A-Z] '.' { ꦥ [꧈ ꧉] → P '.' ;
+$wordStart { ꦐ ꧈ } $letter → Q '.' ;  [A-Z] '.' { ꦐ [꧈ ꧉] → Q '.' ;
+$wordStart { ꦫ ꧈ } $letter → R '.' ;  [A-Z] '.' { ꦫ [꧈ ꧉] → R '.' ;
+$wordStart { ꦱ ꧈ } $letter → S '.' ;  [A-Z] '.' { ꦱ [꧈ ꧉] → S '.' ;
+$wordStart { ꦠ ꧈ } $letter → T '.' ;  [A-Z] '.' { ꦠ [꧈ ꧉] → T '.' ;
+$wordStart { ꦮ ꧈ } $letter → W '.' ;  [A-Z] '.' { ꦮ [꧈ ꧉] → W '.' ;
+$wordStart { ꦪ ꧈ } $letter → Y '.' ;  [A-Z] '.' { ꦪ [꧈ ꧉] → Y '.' ;
+$wordStart { ꦄ ꧈ } $letter → A '.' ;  [A-Z] '.' { ꦄ [꧈ ꧉] → A '.' ;
+$wordStart { ꦆ ꧈ } $letter → I '.' ;  [A-Z] '.' { ꦆ [꧈ ꧉] → I '.' ;
+$wordStart { ꦈ ꧈ } $letter → U '.' ;  [A-Z] '.' { ꦈ [꧈ ꧉] → U '.' ;
+$wordStart { ꦌ ꧈ } $letter → E '.' ;  [A-Z] '.' { ꦌ [꧈ ꧉] → E '.' ;
+$wordStart { ꦎ ꧈ } $letter → O '.' ;  [A-Z] '.' { ꦎ [꧈ ꧉] → O '.' ;
 
 # Traditional: ng and h closing a syllable in a word take a pasangan,
 # ha too: panghasilan ꦥꦔ꧀ꦲꦱꦶꦭꦤ꧀ (KAJ p. 84)
@@ -142,10 +150,9 @@ $wordStart { ꦲ } [ꦴ-ꦼ] → ;
 $wordStart { ꦲ → a ;
 ꦲ } $kill → h ;  ꦲ → ha ;
 
-# nga starting a word before la, wa, cakra, pengkal (KAJ p. 41) starts a
-# word even where the aksara run on: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ → iki nglumpuk
-[[:L:][:M:]] { ꦔ } [ꦿ ꦾ] → ' ' ng ;
-[[:L:][:M:]] { ꦔ } ꧀ [ꦭ ꦮ] → ' ' ng ;
+# nga before la, wa, cakra, pengkal: Traditional writes it so inside a
+# word too (panglima ꦥꦔ꧀ꦭꦶꦩ), so it is no word start here: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+# → ikinglumpuk, not iki nglumpuk
 ꦔ } $kill → ng ;  ꦔ → nga ;
 
 
@@ -255,10 +262,9 @@ r { ꦪ } ꦾ → ;
 # Word ends (Traditional): kacang ijo, gajah mati, pasar kota
 ꦁ } [ꦄ-ꦲ] → 'ng ' ;
 ꦃ } [ꦄ-ꦲ] → 'h ' ;
-ꦂ } $plain ꦳? [^꧀ ꦳] → 'r ' ;
-ꦂ } [[ꦏ-ꦱ] - [ꦔ ꦚ]] ꦳ [^꧀] → 'r ' ;       # rekan
-ꦂ } [$plain - [ꦭ ꦮ]] ꦳? ꧀ [ꦭ ꦮ] → 'r ' ;     # a cluster after layar is doubled too: pasar Klewer
-ꦂ } [ꦤ ꦱ] ꧀ → 'r ' ;               # ṇa and ṣa even closing a word
+ꦂ } $plain [^꧀ ꦳] → 'r ' ;
+ꦂ } [$plain - [ꦭ ꦮ]] ꧀ [ꦭ ꦮ] → 'r ' ;     # a cluster after layar is doubled too: pasar Klewer
+ꦂ } [ꦤ ꦱ] ꧀ [ꦏ-ꦱ] → 'r ' ;          # in a word a cluster after layar starts with ṇa or ṣa
 ꦂ } ꦪ [^꧀ ꦾ ꦿ] → 'r ' ;
 ꦂ } [$vowelSwara ꦊ ꦋ] → 'r ' ;
 [ꦀ ꦁ] → ng ;
@@ -355,6 +361,7 @@ ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays
 [0-9] { ꧇ → ;
 ꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
 ꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ } $letter → '2 ' ;
 ꧏ → 2 ;                                 # pangrangkep
 # Pada pangkat (KAJ p. 31) between letters opens a quotation, which a
 # comma before it joins; before a full stop or at the end it closes one;
@@ -363,6 +370,20 @@ ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays
 ꧇ } $letter → '“' ;
 [[:L:][:M:]] { ꧇ } [꧈ ꧉] → '”' ;
 [[:L:][:M:]] { ꧇ } $ → '”' ;
+# Pada piseleh are single quotation marks (KAJ p. 33); pada adeg is a
+# quotation mark too (p. 29), read as one where it stands by a letter
+[[:L:][:M:]] { ꧌ ꦲ } [ꦴ-ꦼ] → ' ‘' ;     # ha starting a quoted word is not written
+꧌ ꦲ } [ꦴ-ꦼ] → ‘ ;
+[[:L:][:M:]] { ꧌ ꦲ } [^꦳ ꧀ ꦿ ꦾ] → ' ‘a' ;
+꧌ ꦲ } [^꦳ ꧀ ꦿ ꦾ] → ‘a ;
+[[:L:][:M:]] { ꧌ → ' ‘' ;
+꧌ → ‘ ;
+꧍ } $letter → '’ ' ;
+꧍ → ’ ;
+“ [^“”\n]* { ꧊ } $letter → '” ' ;   # closes one that is open
+“ [^“”\n]* { ꧊ → '”' ;
+[[:L:][:M:]] { ꧊ → ' “' ;
+꧊ → '“' ;
 ꧈ → ',' ;
 ꧉ → '.' ;
 ꧇ → ':' ;

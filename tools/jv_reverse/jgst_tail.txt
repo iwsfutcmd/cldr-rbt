@@ -75,7 +75,13 @@ j { ꧀ } ꦚ → ' ' ;
 [0-9] { ꧇ → ;
 ꧐ → 0 ; ꧑ → 1 ; ꧒ → 2 ; ꧓ → 3 ; ꧔ → 4 ;
 ꧕ → 5 ; ꧖ → 6 ; ꧗ → 7 ; ꧘ → 8 ; ꧙ → 9 ;
+ꧏ } $letter → '2 ' ;
 ꧏ → 2 ;                        # pangrangkep
+# Pada piseleh are single quotation marks (KAJ p. 33)
+[[:L:][:M:]] { ꧌ → ' ‘' ;
+꧌ → ‘ ;
+꧍ } $letter → '’ ' ;
+꧍ → ’ ;
 ꧈ → ',' ;
 ꧉ → '.' ;
 ꧇ → ':' ;

@@ -31,6 +31,7 @@ the JGST that gives it.
 | Layar inside a word: the next letter doubled… | karma, parkir, perlu | kaṙmma, paṙkkiṙ, pěṙllu | ꦏꦂꦩ꧀ꦩ, ꦥꦂꦏ꧀ꦏꦶꦂ, ꦥꦼꦂꦭ꧀ꦭꦸ | pp. 84, 98 |
 | …or mahaprana: sa → ṣa, na → ṇa, ya → ya with pengkal | karsa, warna, sakarya | kaṙṣa, waṙṇa, sakaṙyỿa | ꦏꦂꦰ, ꦮꦂꦟ, ꦱꦏꦂꦪꦾ | pp. 70, 84, 97 |
 | …but not before ha, nga, nya, or closing a word | dirham, kernya, smart | diṙham, kěṙña, smaṙt | ꦢꦶꦂꦲꦩ꧀, ꦏꦼꦂꦚ, ꦱ꧀ꦩꦂꦠ꧀ | pp. 84, 127 |
+| A rekan is doubled like its letter, so not ‘ain or ḥ (written on nga and ha); KAJ has no example | parfum, Al-Qur'an, marḥum | paṙffum, hal-quṙʿan, maṙh̤um | ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀, ꦲꦭ꧀ꦐꦸꦂꦔ꦳ꦤ꧀, ꦩꦂꦲ꦳ꦸꦩ꧀ | p. 84 |
 | n before c j → ña; before ṭ ḍ (PUJL th dh) → ṇa | kanca, kendhil | kañca, kěṇḍil | ꦏꦚ꧀ꦕ, ꦏꦼꦟ꧀ꦝꦶꦭ꧀ | pp. 98, 128 |
 | s before c j → śa; before ṭ ḍ k → ṣa | pascima, pesthi, miskin | paścima, pěṣṭi, miṣkin | ꦥꦯ꧀ꦕꦶꦩ, ꦥꦼꦰ꧀ꦛꦶ, ꦩꦶꦰ꧀ꦏꦶꦤ꧀ | pp. 125, 128-129 |
 | k + s in a word → kṣa; across words, plain | paksa, Pak Salim | pakṣa, pak salim | ꦥꦏ꧀ꦰ, ꦥꦏ꧀ꦱꦭꦶꦩ꧀ | pp. 126, 129 |
@@ -112,6 +113,10 @@ pp. v and 130) and kh gh, below.
 - JGST is written in lowercase, in NFC.
 - Spaces, hyphens, digits and punctuation pass through. jv-Java-t-jv-latn-m0-jgst handles them.
 - ḍ or ṭ before h gets a space, or JGST would read ḍh ṭh (ꦞ ꦜ): *madhhab* → *maḍ hab*.
-- ‘ before a word's first letter is ‘ain, as between letters: *‘idul* → *ʿidul* (KAJ p. 8).
-- Abbreviations with a full stop are spelled as syllables, as in jv-Java-t-jv-latn:
-  *R.M.* → *ra,ma,*.
+- ‘ ’ ʼ and `'` between letters are ‘ain: *Jum'at* → *jumʿat*.
+- Single quotation marks are written ‘ ’, which jv-Java-t-jv-latn-m0-jgst makes pada piseleh
+  (KAJ p. 33): *'Aku mangan' jaré* → *‘haku maṅan’ jaré*. ‘ or `'` where a word starts opens a
+  quotation when a closing ’ or `'` (one not before a letter) follows on the line; otherwise ‘
+  before a letter is ‘ain: *‘idul* → *ʿidul* (KAJ p. 8).
+- Abbreviations with a full stop are spelled as syllables, as in jv-Java-t-jv-latn, and a
+  capital vowel as a bare vowel, which is swara (p. 63): *R.M.* → *ra,ma,*, *R.A.* → *ra,a,*.

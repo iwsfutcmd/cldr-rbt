@@ -31,7 +31,9 @@ is lowercase and NFC.
 - **Pangkon before a pasangan** is not written: the consonant has no vowel, and the next letter
   follows it. **Pangkon at the end**, or before punctuation, is not written either.
 - **Pangkon + ZWNJ**, or pangkon before a space, is a visible pangkon: `/`.
-- **Pangkon + pada lingsa** ends a sentence (KAJ p. 24): ꦏ꧀꧈ is *k.*.
+- **Pangkon + pada lingsa** ends a sentence (KAJ p. 24): ꦏ꧀꧈ is *k.*. Pangkon + pada lungsi,
+  which KAJ does not write, is */.*.
+- **Pada piseleh** are ‘ ’ (KAJ p. 33): ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ *těmbuŋ ‘sěga’ hiku*.
 - **Numbers** in pada pangkat are digits; ꧈ in a number is a comma. **Pangrangkep** ꧏ is 2.
   Other pada pangkat are colons.
 
@@ -59,12 +61,18 @@ The space is a word boundary in nearly every case (*jagat hana*), but the transf
 - A tolong ꦵ that is not after taling or dirga mure, keret with tarung, and other sequences
   jv-Java-t-jv-latn-m0-jgst does not make, are written letter by letter, and may not come back
   the same.
-- Pada other than lingsa, lungsi, pangkat and pangrangkep (adeg-adeg, piseleh, the honorific
-  pada) are left as they are.
+- Pada other than lingsa, lungsi, pangkat, piseleh and pangrangkep (adeg, adeg-adeg, the
+  honorific pada, windu, rerenggan) are left as they are.
+- What does not come back the same: the aksara's own spaces (jv-Java-t-jv-latn-m0-jgst writes
+  none between letters), ZWNJ where it does nothing, other characters inside the aksara, and a
+  piseleh with no partner, whose ‘ is read back as ‘ain.
 
 ## Testing
 
-`tools/test_transforms.py` checks the test data, then that jv-Java-t-jv-latn-m0-jgst turns each
+The rules are generated: edit `tools/jv_reverse/` and run `python tools/jv_reverse/build.py`.
+The test data is kept by hand.
+
+`tools/test_transforms.py` checks that the XML is what `build.py` makes, then the test data, then that jv-Java-t-jv-latn-m0-jgst turns each
 output back into its aksara. The aksara are those of the test data of jv-Java-t-jv-latn-m0-jgst
 and jv-Latn-t-jv-latn-m0-jgst (KAJ's Traditional examples), plus the cases above. On 4,000 random
 JGST strings put through jv-Java-t-jv-latn-m0-jgst, every one comes back but a dozen with a medial

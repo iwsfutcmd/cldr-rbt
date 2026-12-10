@@ -73,6 +73,14 @@ $hyphen = [\- ‐ ‑] ;
 [\u02C6 \^] [oO] → ꦎ ;
 [\u02C6 \^] → ;
 
+# A capital vowel with a full stop is an abbreviation, written with
+# swara (KAJ p. 63: UGM ꦈ꧈ꦒꦺ꧈ꦌꦩ꧀꧈): R.A. Kartini → ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ
+[^[:L:][:M:]] { A '.' → ꦄ ',' ;
+[^[:L:][:M:]] { I '.' → ꦆ ',' ;
+[^[:L:][:M:]] { U '.' → ꦈ ',' ;
+[^[:L:][:M:]] { E '.' → ꦌ ',' ;
+[^[:L:][:M:]] { O '.' → ꦎ ',' ;
+
 $prevWord [:Zs:]+ { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
 [:L:] $hyphen { E [\u0300 \u0301] } [:M:]* $lc → ꦌ ;
 $prevWord [:Zs:]+ { E } [:M:]* $lc → ꦄꦼ ;            # pepet: ꦄꦼ (KAJ p. 7)
@@ -103,13 +111,12 @@ s \u0323 → S ;                   # ṣ = rekan sha
 ə → e ;
 ʿ → N ;                          # ‘ain
 [:L:] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → N ;   # between letters: Jum'at, Ka‘bah
-[^[:L:][:M:]] { \u2018 } [:L:] → N ;     # before one: ‘idul (KAJ p. 8)
 [[:Latin:] ꦄ ꦆ ꦈ ꦌ ꦎ ꦼ] { [\u0300-\u036F]+ → ;   # any other diacritic: ê ě ô å …
 
 :: NFC ;
 
 # A hyphen between letters (arek-arek) joins like a space.
-[:L:] { $hyphen } [:L:] → ' ' ;
+[:L:] { $hyphen } [[:L:] \u2018] → ' ' ;   # ‘ too: it may be ‘ain (Hari-‘Id)
 
 # Quotation marks become pada pangkat (KAJ p. 31), which also absorbs a
 # comma next to it; a full stop, ? or ! inside the closing mark moves
@@ -117,6 +124,13 @@ s \u0323 → S ;                   # ṣ = rekan sha
 [“ ” „ \" « »] → '"' ;
 
 :: Null ;
+
+# Single quotation marks are pada piseleh ꧌ ꧍ (KAJ p. 33): ‘ or ' where a word starts opens a
+# quotation if a closing ’ or ' (one not before a letter) follows on the
+# line; otherwise ‘ before a letter is ‘ain (KAJ p. 8: ‘idul).
+[^[:L:][:M:]] { [\u2018 \u0027] } [^\u2018\u2019\u0027\n]* [\u2019 \u0027] [^[:L:][:M:]] → ꧌ ;
+[^[:L:][:M:]] { \u2018 } [:L:] → N ;
+꧌ [^꧌꧍\n]* { [\u2019 \u0027] } [^[:L:][:M:]] → ꧍ ;
 
 ',' [:Zs:]* '"' → '"' ;
 '"' [:Zs:]* ',' → '"' ;
@@ -127,6 +141,8 @@ s \u0323 → S ;                   # ṣ = rekan sha
 #    10.000 → ꧇꧑꧐꧐꧐꧐꧇, 0,5 → ꧇꧐꧈꧕꧇
 ######################################################################
 
+# 2 or ² after a letter is pangrangkep (KAJ pp. 34, 95): pirang2 → ꦥꦶꦫꦁꧏ
+[[:L:][:M:]] { [2 ²] } [^0-9] → ꧏ ;
 [0-9] { [. ,] } [0-9] [0-9] [0-9] [^0-9] → ;    # thousands: 325.000
 [0-9] { [. , \:] } [0-9] → ꧈ ;          # decimals, times: 8.45
 
@@ -169,10 +185,11 @@ $M = [:M:] ;                             # Bu Endang: ꦄꦼ ends in a mark
 
 $latinCons = [b c d f g h j k l m n p q r s t v w x y z H S N] ;
 $latinVowel = [a e é i o u] ;
-a { a → ꦄ ;
-[e é] { u → ꦈ ;
-[i e é] { ($latinVowel) → y $1 ;
-[o u] { ($latinVowel) → w $1 ;
+# (after the swara of a capitalized word too: Bu Aan, Bu Ian)
+[a ꦄ] { a → ꦄ ;
+[e é ꦌ ꦼ] { u → ꦈ ;
+[i e é ꦆ ꦌ ꦼ] { ($latinVowel) → y $1 ;
+[o u ꦈ ꦎ] { ($latinVowel) → w $1 ;
 [^$latinCons] { ($latinVowel) → h $1 ;
 
 :: Null ;
@@ -297,6 +314,12 @@ Z → ꦗ꦳ ;
 X → ꦑ꦳ ;
 H → ꦲ꦳ ;
 N → ꦔ꦳ ;
+
+:: Null ;
+
+# Aksara are written without spaces next to pada piseleh (KAJ p. 33)
+[:Zs:]+ } [꧌ ꧍] → ;
+[꧌ ꧍] { [:Zs:]+ → ;
 
 :: NFC ;
 			]]></tRule>

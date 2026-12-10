@@ -366,8 +366,18 @@
 ꦧꦼꦫꦱ꧀ꦏꦸ	berasku
 ꦠꦱ꧀ꦏꦸ꧉	tasku.
 
-# Review fixes: ‘ain before ha
+# ‘ain before ha is not a word start
 ꦩꦔ꦳꧀ꦲꦢ꧀	ma‘had
-# Review fixes: Traditional rekan doubled after layar (one way)
+# A rekan doubled after layar in Traditional aksara (p. 84), and ‘ain doubled by other writers (one way)
 ꦥꦂꦥ꦳꧀ꦥ꦳ꦸꦩ꧀	parfum
 ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an
+# Pada piseleh are single quotation marks (KAJ p. 33); pangrangkep ends a word (p. 34); pada adeg is a quotation mark (p. 29); abbreviations (pp. 30, 63); vowels after a capitalized swara
+ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ	tembung ‘sega’ iku
+꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ	‘akumangan’ jaré
+ꦥꦶꦫꦁꧏꦲꦶꦏꦶ	pirang2 iki
+ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ	R.A. kartini
+ꦧꦸꦄꦄꦤ꧀	bu Aan
+ꦧꦸꦄꦼꦈꦤꦶꦏꦼ	bu Eunike
+# Pada adeg; an abbreviation closed by pada lungsi (p. 63) (one way)
+꧋ꦲꦏꦸ꧊ꦲꦥ꧊ꦲꦶꦏꦸ꧉	꧋aku “apa” iku.
+ꦥ꧈ꦏ꧈ꦱ꧉	P.K.S.
