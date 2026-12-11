@@ -73,6 +73,9 @@ Everything in [jv-Latn-t-jv-java](jv-Latn-t-jv-java.md) holds, with these differ
 - **Nga before la, wa, cakra, pengkal** stays in the word (above).
 - **A visible pangkon for a third tier** is a space (above); jv-Latn-t-jv-java reads it as
   nothing, since Simplified also writes one inside a word (*gamblang*).
+- **Taling** before a word end that Traditional spelling shows (above), or a third tier, is è:
+  *ꦏꦧꦺꦃꦲꦏꦸ* → *kabèh aku* (jv-Latn-t-jv-java's [taling](jv-Latn-t-jv-java.md#taling) holds
+  too). Traditional does not double a consonant before a suffix (p. 124), so *ꦝꦺꦮꦺꦏꦺ* is *dhéwéké*.
 
 ## Where KAJ disagrees with itself
 

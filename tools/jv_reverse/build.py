@@ -98,6 +98,35 @@ ABBREVIATIONS = [('ꦧ', 'B'), ('ꦕ', 'C'), ('ꦢ', 'D'), ('ꦒ', 'G'), ('ꦲ',
                  ('ꦎ', 'O')]
 
 
+# Taling is è in a syllable closed at the end of a root or a word (kabèh, senèn, dhèwèk):
+# Robson & Wibisono write è in 99% of closed final syllables and é in 99% of open ones. The
+# aksara run words together, so only where they show such an end is it è; elsewhere é.
+TALING_HEAD = '''
+######################################################################
+# Taling closing a root or a word is è, where the aksara show the end:
+# a doubled consonant (Simplified doubles the last consonant of a root
+# before a suffix that starts with a vowel, KAJ pp. 44-47, and older
+# books before a word that does), punctuation, a comma pangkon, the end
+# of the text, or a word start (pa cerek, nga lelet, swara). Robson &
+# Wibisono write è in 99% of closed final syllables. Elsewhere taling
+# is é (the aksara do not say).
+######################################################################
+
+ꦺ } ꦁ ꦔ → è ;                          # nunggangnga (KAJ p. 44)
+ꦺ } ꦂ ꦫ → è ;                          # sabarra
+ꦺ } ꦃ ꦲ → è ;'''
+
+TALING_TAIL = '''# A visible pangkon for a third tier is also written inside a word (énclok,
+# gèmblok): é
+ꦺ } $cons ꦳? ꧀ \\u200C [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ꦳? ꧀ \\u200C? [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ ꦫ ꦪ]] → é ;
+ꦺ } [ꦀ ꦁ ꦂ ꦃ] [^ꦀ-꧀] → è ;              # kabèh.
+ꦺ } [ꦀ ꦁ ꦂ ꦃ] $ → è ;
+ꦺ } $cons ꦳? ꧀ [^ꦀ-꧀] → è ;             # bèbèk, (and a comma pangkon)
+ꦺ } $cons ꦳? ꧀ $ → è ;
+ꦺ } $cons ꦳? ꧀ [ꦉ ꦊ ꦋ $vowelSwara] → è ;
+'''
+
+
 def pujl():
     L = [part('pujl_head.txt')]
     L.append('''######################################################################
@@ -147,6 +176,10 @@ $wordStart { ꦲ → a ;
     L.append('')
     for a, l in PUJL_CONS:
         L.append(f'{a} }} $kill → {l} ;  {a} → {l}a ;')
+    L.append(TALING_HEAD)
+    for a, l in PUJL_CONS:
+        L.append(f'ꦺ }} {a} ꧀ {a} → è ;')
+    L.append(TALING_TAIL)
     L.append(part('pujl_tail.txt'))
     return '\n'.join(L)
 
@@ -212,7 +245,8 @@ PUJL_TRAD_HEAD = '''#
 # ˆ (U+02C6); a word starts at pa cerek, nga lelet, and
 # where PUJL would read a dead consonant and a pasangan together;
 # pangkon + ZWNJ is a comma, or a space where it stands for a third
-# tier (KAJ p. 126: in Traditional writing that is across words). Taling is é throughout.
+# tier (KAJ p. 126: in Traditional writing that is across words). Taling
+# is è before a word end that Traditional spelling shows, as below.
 #
 '''
 
@@ -239,6 +273,18 @@ ENDS = '''ꦁ } [ꦄ-ꦲ] → 'NG ' ;C1
 
 def ends(ng, h, r, c1=''):
     return ENDS.replace('NG', ng).replace("'H '", f"'{h} '").replace("'R '", f"'{r} '").replace('C1', c1)
+
+
+def taling_trad():
+    """Taling before a word end that Traditional spelling shows (ENDS) is è: ꦏꦧꦺꦃꦲꦏꦸ →
+    kabèh aku."""
+    out = ['# Traditional: taling before wignyan or cecak, or before layar where a word',
+           '# ends (above), closes a word: è']
+    for line in ENDS.replace('C1', '').splitlines():
+        sign, rest = line.split(' } ', 1)
+        context = rest.split(' → ')[0]
+        out.append(f'ꦺ }} {sign} {context} → è ;')
+    return '\n'.join(out) + '\n'
 
 
 def replace_head(text, new):
@@ -275,6 +321,10 @@ def pujl_trad(p):
             '# Word ends (Traditional): kacang ijo, gajah mati, pasar kota\n'
             + ends('ng', 'h', 'r'))
     p = insert(p, 'ꦏ } $kill → k ;  ꦏ → ka ;', CLASS)
+    p = insert(p, '# A visible pangkon for a third tier is also written inside a word', taling_trad())
+    p = sub(p, '# A visible pangkon for a third tier is also written inside a word (énclok,\n# gèmblok): é\n',
+            '# A visible pangkon for a third tier is a word end in Traditional writing\n# (KAJ p. 126): è\n')
+    p = sub(p, 'ꦰ ꦫ ꦪ]] → é ;', 'ꦰ ꦫ ꦪ]] → è ;')
     p = sub(p, '''# nga starting a word before la, wa, cakra, pengkal (KAJ p. 41) starts a
 # word even where the aksara run on: ꦲꦶꦏꦶꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀ → iki nglumpuk
 [[:L:][:M:]] { ꦔ } [ꦿ ꦾ] → ' ' ng ;

@@ -107,7 +107,7 @@
 ꦩꦼꦯ꧀ꦗꦶꦢ꧀	mesjid
 ꦲꦸꦚ꧀ꦗꦸꦏ꧀	unjuk
 ꦏꦟ꧀ꦛꦺꦴꦁ	kanthong
-ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	pandhérék
+ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀	pandhérèk
 ꦏꦟ꧀ꦛꦶꦭ꧀	kanthil
 ꦉꦟ꧀ꦝꦁ	rendhang
 ꦩꦸꦟ꧀ꦝꦏ꧀	mundhak
@@ -126,7 +126,7 @@
 ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀	pak sigit
 ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ	tumbassusu
 ꦲꦤꦏ꧀ꦏꦾꦲꦶ	anakkyahi
-ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménékklapa
+ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ	ménèkklapa
 ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀	liwatkreteg
 ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ	mangankwéni
 ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀	nulisstatus
@@ -289,3 +289,11 @@
 ꦥꦂꦥ꦳ꦸꦩ꧀	parfum
 ꦐꦸꦂꦔ꦳꧀ꦔ꦳ꦤ꧀	qur‘an
 ꦥꦼꦂꦱ꧀	pers
+
+# Taling is è before a word end that Traditional spelling shows, and where the aksara show one as Simplified does
+ꦏꦧꦺꦃꦲꦏꦸ	kabèh aku
+ꦱꦼꦤꦺꦤ꧀	senèn
+ꦝꦺꦮꦺꦏ꧀ꦏꦺ	dhéwèkké
+ꦧꦼꦤꦺꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benèkklambi
+# A visible pangkon for a third tier (one way)
+ꦧꦼꦤꦺꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ	benèk klambi

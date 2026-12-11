@@ -42,7 +42,8 @@ For terms of use, see http://www.unicode.org/copyright.html
 # ˆ (U+02C6); a word starts at pa cerek, nga lelet, and
 # where PUJL would read a dead consonant and a pasangan together;
 # pangkon + ZWNJ is a comma, or a space where it stands for a third
-# tier (KAJ p. 126: in Traditional writing that is across words). Taling is é throughout.
+# tier (KAJ p. 126: in Traditional writing that is across words). Taling
+# is è before a word end that Traditional spelling shows, as below.
 #
 
 :: [[:Javanese:][:Common:][:Inherited:]] ;
@@ -233,6 +234,72 @@ r { ꦪ } ꦾ → ;
 ꦯ } $kill → s ;  ꦯ → sa ;
 ꦰ } $kill → s ;  ꦰ → sa ;
 ꦱ } $kill → s ;  ꦱ → sa ;
+
+######################################################################
+# Taling closing a root or a word is è, where the aksara show the end:
+# a doubled consonant (Simplified doubles the last consonant of a root
+# before a suffix that starts with a vowel, KAJ pp. 44-47, and older
+# books before a word that does), punctuation, a comma pangkon, the end
+# of the text, or a word start (pa cerek, nga lelet, swara). Robson &
+# Wibisono write è in 99% of closed final syllables. Elsewhere taling
+# is é (the aksara do not say).
+######################################################################
+
+ꦺ } ꦁ ꦔ → è ;                          # nunggangnga (KAJ p. 44)
+ꦺ } ꦂ ꦫ → è ;                          # sabarra
+ꦺ } ꦃ ꦲ → è ;
+ꦺ } ꦏ ꧀ ꦏ → è ;
+ꦺ } ꦑ ꧀ ꦑ → è ;
+ꦺ } ꦐ ꧀ ꦐ → è ;
+ꦺ } ꦒ ꧀ ꦒ → è ;
+ꦺ } ꦓ ꧀ ꦓ → è ;
+ꦺ } ꦕ ꧀ ꦕ → è ;
+ꦺ } ꦖ ꧀ ꦖ → è ;
+ꦺ } ꦗ ꧀ ꦗ → è ;
+ꦺ } ꦙ ꧀ ꦙ → è ;
+ꦺ } ꦘ ꧀ ꦘ → è ;
+ꦺ } ꦚ ꧀ ꦚ → è ;
+ꦺ } ꦛ ꧀ ꦛ → è ;
+ꦺ } ꦜ ꧀ ꦜ → è ;
+ꦺ } ꦝ ꧀ ꦝ → è ;
+ꦺ } ꦞ ꧀ ꦞ → è ;
+ꦺ } ꦟ ꧀ ꦟ → è ;
+ꦺ } ꦠ ꧀ ꦠ → è ;
+ꦺ } ꦡ ꧀ ꦡ → è ;
+ꦺ } ꦢ ꧀ ꦢ → è ;
+ꦺ } ꦣ ꧀ ꦣ → è ;
+ꦺ } ꦤ ꧀ ꦤ → è ;
+ꦺ } ꦥ ꧀ ꦥ → è ;
+ꦺ } ꦦ ꧀ ꦦ → è ;
+ꦺ } ꦧ ꧀ ꦧ → è ;
+ꦺ } ꦨ ꧀ ꦨ → è ;
+ꦺ } ꦩ ꧀ ꦩ → è ;
+ꦺ } ꦪ ꧀ ꦪ → è ;
+ꦺ } ꦫ ꧀ ꦫ → è ;
+ꦺ } ꦬ ꧀ ꦬ → è ;
+ꦺ } ꦭ ꧀ ꦭ → è ;
+ꦺ } ꦮ ꧀ ꦮ → è ;
+ꦺ } ꦯ ꧀ ꦯ → è ;
+ꦺ } ꦰ ꧀ ꦰ → è ;
+ꦺ } ꦱ ꧀ ꦱ → è ;
+# Traditional: taling before wignyan or cecak, or before layar where a word
+# ends (above), closes a word: è
+ꦺ } ꦁ [ꦄ-ꦲ] → è ;
+ꦺ } ꦃ [ꦄ-ꦲ] → è ;
+ꦺ } ꦂ $plain [^꧀ ꦳] → è ;
+ꦺ } ꦂ [$plain - [ꦭ ꦮ]] ꧀ [ꦭ ꦮ] → è ;
+ꦺ } ꦂ [ꦤ ꦱ] ꧀ [ꦏ-ꦱ] → è ;
+ꦺ } ꦂ ꦪ [^꧀ ꦾ ꦿ] → è ;
+ꦺ } ꦂ [$vowelSwara ꦊ ꦋ] → è ;
+# A visible pangkon for a third tier is a word end in Traditional writing
+# (KAJ p. 126): è
+ꦺ } $cons ꦳? ꧀ \u200C [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ꦳? ꧀ \u200C? [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ ꦫ ꦪ]] → è ;
+ꦺ } [ꦀ ꦁ ꦂ ꦃ] [^ꦀ-꧀] → è ;              # kabèh.
+ꦺ } [ꦀ ꦁ ꦂ ꦃ] $ → è ;
+ꦺ } $cons ꦳? ꧀ [^ꦀ-꧀] → è ;             # bèbèk, (and a comma pangkon)
+ꦺ } $cons ꦳? ꧀ $ → è ;
+ꦺ } $cons ꦳? ꧀ [ꦉ ꦊ ꦋ $vowelSwara] → è ;
+
 
 ######################################################################
 # 3. Medials, sandhangan and the closing signs

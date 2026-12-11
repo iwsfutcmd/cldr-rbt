@@ -23,7 +23,8 @@
 #     wa, cakra and pengkal;
 #   - pangkon + ZWNJ is a comma, or nothing where it stands for a
 #     third tier (KAJ p. 126).
-# Taling is é throughout: the aksara do not say é or è.
+# Taling is è where the aksara show that its syllable closes a root or
+# a word (below), and é elsewhere.
 #
 
 :: [[:Javanese:][:Common:][:Inherited:]] ;

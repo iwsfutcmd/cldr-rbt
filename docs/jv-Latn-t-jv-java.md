@@ -20,9 +20,27 @@ PDF page = printed page + 15.
 |---|---|---|
 | murda ꦟ ꦑ ꦡ ꦯ ꦦ ꦓ ꦨ ꦖ ꦘ, mahaprana ꦜ ꦞ ꦙ ꦰ, ꦬ | as the plain letter: n k t s p g b c ny, th dh j s, r | ꦣ is *dh*, KAJ's own code point for dha |
 | dirga ꦴ ꦷ ꦹ, ꦻ, ꦻꦴ, ꦼꦴ | a i u, ai, au, eu | |
-| taling ꦺ | é | the aksara do not say é or è |
+| taling ꦺ | é, or è where its syllable closes a root or a word | see [Taling](#taling) |
 | rekan | kh gh dz ts sy zh z ‘ ḥ sh f v x q (p. 8); ꦭ꦳ dl, ꦡ꦳ th | ꦝ꦳ and ꦣ꦳ are both *zh* |
 | pa cerek ꦉ ꦉꦴ, nga lelet ꦊ ꦋ | re, le | |
+
+## Taling
+
+The aksara do not say é or è, but Javanese syllables do: Robson & Wibisono write è in 99% of
+syllables that close a root or a word (*kabèh*, *senèn*, *dhèwèk*) and é in 99% of open final
+ones (*kéri*). Since the aksara run words together, taling is è only where they show such an end,
+and é elsewhere:
+
+- a doubled consonant, which Simplified writes for a root's last consonant before a suffix that
+  starts with a vowel (pp. 44-47), and older books before a word that does: *ꦝꦺꦮꦺꦏ꧀ꦏꦺ* →
+  *dhéwèkké*, *ꦲꦶꦗꦺꦤ꧀ꦤꦺ* → *ijènné*;
+- wignyan, cecak, layar or pangkon before punctuation, a space, a comma pangkon or the end:
+  *ꦏꦧꦺꦃ* → *kabèh*, *ꦲꦺꦭꦺꦏ꧀‌ꦲꦶꦧꦸ* → *élèk, ibu*;
+- a dead consonant before a word start (pa cerek, nga lelet, swara).
+
+Inside a run of words the first syllables keep é (*ꦒꦺꦝꦺꦒ꧀* → *gédhèg*, for *gèdhèg*), and so does
+taling before a visible pangkon for a third tier, which Simplified also writes inside a word
+(*énclok*, *gèmblok*). Choosing é or è there takes the words apart, which is a dictionary's work.
 
 ## Where words start
 
@@ -60,7 +78,7 @@ punctuation) but adds none of its own, except where the aksara show that a word 
 - **Pada pangkat** around digits is dropped; between letters it opens a quotation, with the comma
   jv-Java-t-jv-latn takes into it (p. 31): *ꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥ* → *ngendika, “sapa*; before lingsa, lungsi
   or the end it closes one; elsewhere it is a colon. Pangkon before a number is the comma it took:
-  *ꦱꦼꦤꦺꦤ꧀꧇꧘꧇* → *senén, 8*.
+  *ꦱꦼꦤꦺꦤ꧀꧇꧘꧇* → *senèn, 8*.
 - **Pada piseleh** are single quotation marks (p. 33), with a word's ha dropped after the opening
   one: *ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ* → *tembung ‘sega’ iku*. **Pada adeg** ꧊ is a quotation mark too (p.
   29): “ where it opens one, ” where it closes the one open.
