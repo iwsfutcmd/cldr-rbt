@@ -317,7 +317,7 @@ def jgst_trad(j):
 def pujl_trad(p):
     p = replace_head(p, PUJL_TRAD_HEAD)
     p = after_vars(p)
-    p = sub(p, "# Ha after wignyan starts a word: rawuh ana. (After cecak and layar it\n# may not: panghasilan, dirham.)\nꦃ } ꦲ → 'h ' ;\n",
+    p = sub(p, "# Ha after wignyan may start a word (rawuh ana), or be the root's h\n# written twice before a suffix, as Simplified writes it (KAJ pp. 44-50:\n# omahé ꦲꦺꦴꦩꦃꦲꦺ, lenggahan ꦊꦁꦒꦃꦲꦤ꧀): it is left alone, as after cecak\n# and layar (panghasilan, dirham).\n",
             '# Word ends (Traditional): kacang ijo, gajah mati, pasar kota\n'
             + ends('ng', 'h', 'r'))
     p = insert(p, 'ꦏ } $kill → k ;  ꦏ → ka ;', CLASS)

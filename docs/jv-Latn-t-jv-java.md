@@ -50,8 +50,10 @@ punctuation) but adds none of its own, except where the aksara show that a word 
 - **Ha starting a word is not written** (*ꦲꦏꦸ* → *aku*): at the start of the text, after a space
   or punctuation. Inside a run it stays *h*, since the aksara do not say whether a word starts
   there (*ꦮꦺꦴꦁꦲꦥꦶꦏ꧀* → *wonghapik*).
-- **Ha after wignyan** starts a word (*ꦫꦮꦸꦃꦲꦤ* → *rawuh ana*). After cecak and layar it may not
-  (*panghasilan*, *dirham*), so it is left alone.
+- **Ha after wignyan, cecak or layar** may start a word or not, so it is left alone: Simplified
+  writes a root's last consonant twice before a suffix (KAJ pp. 44-50: *ꦲꦺꦴꦩꦃꦲꦺ* → *omahhé*,
+  *omahé*), and Arabic loans have ha after a consonant (*panghasilan*, *dirham*); but *ꦫꦮꦸꦃꦲꦤ* →
+  *rawuhhana* (*rawuh ana*). A dictionary can tell them apart.
 - **Pasangan ha** is not read as a word start, though no Javanese word has a consonant before
   ha, because Arabic loans do (*subhan*, *ilham*, *madhhab*): *ꦩꦔꦤ꧀ꦲꦠꦶ* → *manganhati*.
   Telling the two apart needs a dictionary. After k, t, d and g a space goes in all the same,

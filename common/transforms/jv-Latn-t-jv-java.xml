@@ -293,9 +293,10 @@ r { ꦪ } ꦾ → ;
 ꦻ → ai ;
 ꦼ → e ;
 
-# Ha after wignyan starts a word: rawuh ana. (After cecak and layar it
-# may not: panghasilan, dirham.)
-ꦃ } ꦲ → 'h ' ;
+# Ha after wignyan may start a word (rawuh ana), or be the root's h
+# written twice before a suffix, as Simplified writes it (KAJ pp. 44-50:
+# omahé ꦲꦺꦴꦩꦃꦲꦺ, lenggahan ꦊꦁꦒꦃꦲꦤ꧀): it is left alone, as after cecak
+# and layar (panghasilan, dirham).
 [ꦀ ꦁ] → ng ;
 ꦂ → r ;
 ꦃ → h ;

@@ -3,10 +3,11 @@
 # The aksara are those of the test data of jv-Java-t-jv-latn (groups keep their titles) and the Traditional
 # examples of jv-Latn-t-jv-latn-m0-jgst. jv-Java-t-jv-latn turns every expected Latin in the Simplified groups
 # back into its aksara.
-# Where a word starts: ha is not written; ha after wignyan, swara (capitalized), pa cerek and nga lelet start a word; a space splits letters PUJL would read together (k t d g before ha: kh th dh gh)
+# Where a word starts: ha is not written; swara (capitalized), pa cerek and nga lelet start a word (ha after wignyan may not: omahé ꦲꦺꦴꦩꦃꦲꦺ); a space splits letters PUJL would read together (k t d g before ha: kh th dh gh)
 ꦲꦏꦸ	aku
 ꦩꦔꦤ꧀ꦲꦠꦶ	manganhati
-ꦫꦮꦸꦃꦲꦤ	rawuh ana
+ꦫꦮꦸꦃꦲꦤ	rawuhhana
+ꦲꦺꦴꦩꦃꦲꦺ	omahhé
 ꦮꦺꦴꦁꦲꦥꦶꦏ꧀	wonghapik
 ꦧꦪꦂꦲꦸꦠꦁ	bayarhutang
 ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
@@ -20,7 +21,7 @@
 ꦧꦥꦏ꧀ꦉꦩꦸꦏ꧀	bapak remuk
 ꦥꦼꦊꦩ꧀ꦊꦒꦶ	pelem legi
 # ˆ where a capital cannot say swara: at the start of a sentence, inside a word
-ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	ˆAllah akbar
+ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ	ˆAllahhakbar
 ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀꧈ ꦄꦭ꧀ꦭꦃ	maturnuwun. ˆAllah
 ꦉꦄꦼ	reˆe
 # Pangkon + ZWNJ: a comma, or nothing where it stands for a third tier (p. 126); pada pangkat as quotation marks (p. 31); abbreviations (p. 30)
@@ -62,7 +63,7 @@
 ꦱꦼꦒꦼꦂ	seger
 ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀	remed remedenbèn remuk
 ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ	karemhempinglan lemper
-ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀	legeg legeg lenggah ijèn
+ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀	legeg legeg lenggahhijèn
 ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦊꦒꦶ	salaksepetlanpelem legi
 ꦊꦔ	lenga
 ꦏꦼꦭꦶꦔꦤ꧀	kelingan
@@ -117,7 +118,7 @@
 ꦭꦫ	lara
 # Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
 ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈	bapakmacul, bakyumangsak, akuhangonsapi, adhikudolananhijèn.
-ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉	tamusingrawuh ana 42.
+ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉	tamusingrawuhhana 42.
 ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇	senèn, 8 juli 1996 pukul 8,45
 ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇	jakétkuwirega 325000
 ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀‌ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈	akuhareptukubalapecah: mangkok, piring, cangkir, lan gelas.
@@ -350,7 +351,7 @@
 ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benikklambi
 ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ	wismlebu
 ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀	pelabuhan gdansk
-ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	omah omah
+ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ	omahhomah
 ꦥꦶꦫꦁꦥꦶꦫꦁ	pirangpirang
 ꦝꦂꦩ꧀ꦩ	dharma
 ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀	ngabdurrahman
