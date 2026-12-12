@@ -33,12 +33,12 @@
 # where words end mark it so in aksara that run on. It is read as a
 # space, once: not beside a space, before punctuation or at either end
 # of the text. U+2060 WORD JOINER says that no word ends there, and goes.
-⁠ → ;
-^ ​+ → ;
-​+ $ → ;
-[:Zs:] { ​+ → ;
-​+ } [[:Zs:][:P:]] → ;
-​+ → ' ' ;
+\u2060 → ;
+^ \u200B+ → ;
+\u200B+ $ → ;
+[:Zs:] { \u200B+ → ;
+\u200B+ } [[:Zs:][:P:]] → ;
+\u200B+ → ' ' ;
 :: Null ;
 
 $kill = [꦳-꧀] ;           # cecak telu, sandhangan, medials, pangkon
