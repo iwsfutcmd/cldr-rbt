@@ -31,6 +31,10 @@ is lowercase and NFC.
 - **Pangkon before a pasangan** is not written: the consonant has no vowel, and the next letter
   follows it. **Pangkon at the end**, or before punctuation, is not written either.
 - **Pangkon + ZWNJ**, or pangkon before a space, is a visible pangkon: `/`.
+- **U+200B ZERO WIDTH SPACE** is a word space, read as a space (once, and not beside a space,
+  before punctuation or at either end of the text): *ꦲꦶꦏꦶ‹U+200B›ꦲꦤ* → *hiki hana*. Pangkon before it
+  is a visible pangkon, as before a space and as it is drawn: *ꦩꦤꦸꦏ꧀‹U+200B›ꦏꦸꦮꦶ* → *manuk/ kuwi*.
+  U+2060 WORD JOINER is dropped.
 - **Pangkon + pada lingsa** ends a sentence (KAJ p. 24): ꦏ꧀꧈ is *k.*. Pangkon + pada lungsi,
   which KAJ does not write, is */.*.
 - **Pada piseleh** are ‘ ’ (KAJ p. 33): ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ *těmbuŋ ‘sěga’ hiku*.

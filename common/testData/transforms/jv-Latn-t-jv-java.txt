@@ -397,3 +397,14 @@
 ꦲꦺꦭꦺꦴꦁ	élong
 # A visible pangkon for a third tier is also written inside a word (énclok, gèmblok): é
 ꦲꦺꦤ꧀‌ꦕ꧀ꦭꦺꦴꦏ꧀	énclok
+# U+200B ZERO WIDTH SPACE is a word space, once, and U+2060 WORD JOINER is nothing (one way); these lines hold U+200B or U+2060
+ꦲꦶꦏꦶ​ꦲꦤ	iki ana
+ꦔꦗꦏ꧀​ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
+ꦩꦤꦸꦏ꧀​ꦏꦸꦮꦶ	manuk kuwi
+ꦲꦺꦴꦩꦃ​ꦲꦶꦏꦸ	omah iku
+ꦝꦺꦮꦺꦏ꧀​ꦩꦔꦤ꧀	dhéwèk mangan
+ꦏ꧈​ꦏ	ka, ka
+ꦏ​꧈ ꦏ	ka, ka
+ꦲꦶꦏꦶ ​​ꦲꦤ	iki ana
+​ꦲꦏꦸ​	aku
+ꦧꦸꦏꦸ⁠ꦲꦶꦏꦶ	bukuhiki

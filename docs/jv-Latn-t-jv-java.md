@@ -47,6 +47,11 @@ taling before a visible pangkon for a third tier, which Simplified also writes i
 Aksara are written without spaces, and the output keeps the aksara's own spaces (after
 punctuation) but adds none of its own, except where the aksara show that a word starts:
 
+- **U+200B ZERO WIDTH SPACE** is a word space: writers and tools that know where words end mark
+  them so in aksara that run on. It is read as a space, once, and not beside a space, before
+  punctuation or at either end of the text, so the rules below see a word start after it
+  (*ꦲꦶꦏꦶ‹U+200B›ꦲꦤ* → *iki ana*, *ꦔꦗꦏ꧀‹U+200B›ꦄꦧ꧀ꦢꦸꦭ꧀* → *ngajak Abdul*). U+2060 WORD JOINER
+  says that no word ends there, and is dropped.
 - **Ha starting a word is not written** (*ꦲꦏꦸ* → *aku*): at the start of the text, after a space
   or punctuation. Inside a run it stays *h*, since the aksara do not say whether a word starts
   there (*ꦮꦺꦴꦁꦲꦥꦶꦏ꧀* → *wonghapik*).

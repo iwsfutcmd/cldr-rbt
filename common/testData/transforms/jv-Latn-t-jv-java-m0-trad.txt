@@ -297,3 +297,14 @@
 ꦧꦼꦤꦺꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ	benèkklambi
 # A visible pangkon for a third tier (one way)
 ꦧꦼꦤꦺꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ	benèk klambi
+# U+200B ZERO WIDTH SPACE is a word space, once, and U+2060 WORD JOINER is nothing (one way); these lines hold U+200B or U+2060
+ꦲꦶꦏꦶ​ꦲꦤ	iki ana
+ꦔꦗꦏ꧀​ꦄꦧ꧀ꦢꦸꦭ꧀	ngajak Abdul
+ꦩꦤꦸꦏ꧀​ꦏꦸꦮꦶ	manuk kuwi
+ꦲꦺꦴꦩꦃ​ꦲꦶꦏꦸ	omah iku
+ꦝꦺꦮꦺꦏ꧀​ꦩꦔꦤ꧀	dhéwèk mangan
+ꦏ꧈​ꦏ	ka, ka
+ꦏ​꧈ ꦏ	ka, ka
+ꦲꦶꦏꦶ ​​ꦲꦤ	iki ana
+​ꦲꦏꦸ​	aku
+ꦧꦸꦏꦸ⁠ꦲꦶꦏꦶ	bukuhiki

@@ -277,3 +277,14 @@
 ꦥꦂꦥ꦳ꦸꦩ꧀	paṙfum
 ꦥꦔ꧀ꦭꦶꦩ	paṅlima
 ꦥꦼꦂꦱ꧀	pěṙs
+# U+200B ZERO WIDTH SPACE is a word space, once, and U+2060 WORD JOINER is nothing (one way); these lines hold U+200B or U+2060
+ꦲꦶꦏꦶ​ꦲꦤ	hiki hana
+ꦔꦗꦏ꧀​ꦄꦧ꧀ꦢꦸꦭ꧀	ṅajak/ abdul
+ꦩꦤꦸꦏ꧀​ꦏꦸꦮꦶ	manuk/ kuwi
+ꦲꦺꦴꦩꦃ​ꦲꦶꦏꦸ	homaḥ hiku
+ꦝꦺꦮꦺꦏ꧀​ꦩꦔꦤ꧀	ḍéwék/ maṅan
+ꦏ꧈​ꦏ	ka, ka
+ꦏ​꧈ ꦏ	ka, ka
+ꦲꦶꦏꦶ ​​ꦲꦤ	hiki hana
+​ꦲꦏꦸ​	haku
+ꦧꦸꦏꦸ⁠ꦲꦶꦏꦶ	bukuhiki

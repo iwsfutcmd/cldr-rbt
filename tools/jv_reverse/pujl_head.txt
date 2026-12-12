@@ -29,6 +29,18 @@
 
 :: [[:Javanese:][:Common:][:Inherited:]] ;
 
+# U+200B ZERO WIDTH SPACE is a word space: writers and tools that know
+# where words end mark it so in aksara that run on. It is read as a
+# space, once: not beside a space, before punctuation or at either end
+# of the text. U+2060 WORD JOINER says that no word ends there, and goes.
+⁠ → ;
+^ ​+ → ;
+​+ $ → ;
+[:Zs:] { ​+ → ;
+​+ } [[:Zs:][:P:]] → ;
+​+ → ' ' ;
+:: Null ;
+
 $kill = [꦳-꧀] ;           # cecak telu, sandhangan, medials, pangkon
 $after = [ꦴ-꧀] ;          # the same, after cecak telu
 $letter = [ꦀ-ꦲ] ;
