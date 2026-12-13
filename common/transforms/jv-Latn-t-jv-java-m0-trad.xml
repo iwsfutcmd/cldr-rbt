@@ -51,7 +51,10 @@ For terms of use, see http://www.unicode.org/copyright.html
 # U+200B ZERO WIDTH SPACE is a word space: writers and tools that know
 # where words end mark it so in aksara that run on. It is read as a
 # space, once: not beside a space, before punctuation or at either end
-# of the text. U+2060 WORD JOINER says that no word ends there, and goes.
+# of the text. U+2060 WORD JOINER says that no word ends there, and goes;
+# before a swara it stays until section 4, where it makes the swara a
+# vowel inside the word (KAJ p. 73: maˆaf, baˆit).
+\u2060 } [ꦄ ꦅ ꦆ ꦇ ꦈ ꦌ ꦍ ꦎ] → \u2060 ;
 \u2060 → ;
 ^ \u200B+ → ;
 \u200B+ $ → ;
@@ -351,6 +354,18 @@ r { ꦪ } ꦾ → ;
 
 # Two vowels in a word: Traditional writes ha or a glide (KAJ pp. 127-128),
 # so swara there is a word start or takes ˆ.
+
+# After U+2060, which says no word ends there: a vowel inside the word, as
+# KAJ writes a loan's (pp. 73-74: maaf ꦩꦄꦥ꦳꧀, bait ꦧꦆꦠ꧀, santai ꦱꦤ꧀ꦠꦻ)
+\u2060 ꦄ ꦼ ꦴ → eu ;
+\u2060 ꦄ ꦼ → e ;
+\u2060 ꦄ ꦴ? → a ;
+\u2060 [ꦅ ꦆ ꦇ] → i ;
+\u2060 ꦈ ꦴ? → u ;
+\u2060 ꦌ → é ;
+\u2060 ꦍ → ai ;
+\u2060 ꦎ ꦴ → au ;
+\u2060 ꦎ → o ;
 
 # After a word: a capitalized word, with a space if the aksara have none
 $prevWord [:Zs:]+ { ꦄ ꦼ ꦴ } $letter → Eu ;

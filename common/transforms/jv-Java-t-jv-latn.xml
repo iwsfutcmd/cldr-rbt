@@ -50,7 +50,11 @@ For terms of use, see http://www.unicode.org/copyright.html
 #     murda with it (ʺPaku ʺAlam → ꦦꦑꦸꦄꦭꦩ꧀); ʹ (U+02B9) before an
 #     ordinary person's name writes only the first such letter in the
 #     word (ʹBudi Harja → ꦨꦸꦢꦶꦲꦂꦗ). Both are letters (Lm).
-#   - Dirga (ai au ā ī ū) is not used: the Latin does not mark it.
+#   - Dirga (ā ī ū) is not used: the Latin does not mark it. Dirga mure
+#     (KAJ p. 74: santai ꦱꦤ꧀ꦠꦻ, taulan ꦠꦻꦴꦭꦤ꧀) is written where a
+#     converter that knows the word asks for it, with JGST's letters:
+#     ꜽ (U+A73D) for ai, ꜷ (U+A737) or ꜹ (U+A739) for au: santꜽ, tꜷlan;
+#     with no consonant before them, the swara ai and au (ꦍ, ꦎꦴ).
 #   - nc nj are written with na (KAJ p. 38).
 #   - dl and th stay Javanese (ndlosor, thithik), not rekan dla, tha.
 #   - Carakan dha is U+A99D, as Unicode and every font have it; KAJ's
@@ -198,6 +202,8 @@ $latinVowel = [a e é i o u] ;
 [i e é ꦆ ꦌ ꦼ] { ($latinVowel) → y $1 ;
 [o u ꦈ ꦎ] { ($latinVowel) → w $1 ;
 [^$latinCons] { ($latinVowel) → h $1 ;
+[^$latinCons] { ꜽ → ꦍ ;                  # dirga mure with no consonant before it: swara ai, au
+[^$latinCons] { [ꜷ ꜹ] → ꦎꦴ ;
 
 :: Null ;
 
@@ -280,7 +286,7 @@ p → ꦥ ; j → ꦗ ; y → ꦪ ; m → ꦩ ; g → ꦒ ; b → ꦧ ;
 
 $C = [ꦲ ꦤ ꦕ ꦫ ꦏ ꦢ ꦠ ꦱ ꦮ ꦭ ꦥ ꦝ ꦗ ꦪ ꦚ ꦩ ꦒ ꦧ ꦛ ꦔ ꦐ ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ ꦦ ꦨ ꦯ ꦘ ꦬ K D G Q T S Y F V Z X H N] ;
 $S = [ꦄ ꦆ ꦈ ꦌ ꦎ] ;
-$V = [a e é i o u] ;
+$V = [a e é i o u ꜽ ꜷ ꜹ] ;
 $sp = [:Zs:] ;
 $wordStart = [^[:L:][:M:]] ;
 
@@ -333,6 +339,8 @@ u → ꦸ ;
 e → ꦼ ;
 é → ꦺ ;
 o → ꦺꦴ ;
+ꜽ → ꦻ ;                                  # dirga mure
+[ꜷ ꜹ] → ꦻꦴ ;
 
 [[:L:][:M:]\u200C] { $sp+ } [:L:] → ;
 

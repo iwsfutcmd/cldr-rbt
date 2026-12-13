@@ -308,3 +308,9 @@
 ꦲꦶꦏꦶ ​​ꦲꦤ	iki ana
 ​ꦲꦏꦸ​	aku
 ꦧꦸꦏꦸ⁠ꦲꦶꦏꦶ	bukuhiki
+
+# U+2060 before a swara: a vowel inside the word, as KAJ writes a loan's (pp. 73-74; one way); these lines hold U+2060
+ꦧ⁠ꦆꦠ꧀	bait
+ꦥ⁠ꦈꦭꦸꦱ꧀	paulus
+ꦩ⁠ꦌꦱ꧀ꦠꦿꦺꦴ	maéstro
+ꦏꦩ꧀ꦥ⁠ꦎ	kampao

@@ -157,6 +157,11 @@ krelip	ꦏꦽꦭꦶꦥ꧀
 ˆAllah akbar	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
 ngajak ˆabdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
 maˆaf	ꦩꦄꦥ꦳꧀
+# ꜽ and ꜷ (U+A73D, U+A737) for ai and au with dirga mure (KAJ p. 74; one way: the reading is plain ai and au)
+santꜽ	ꦱꦤ꧀ꦠꦻ
+tꜷlan	ꦠꦻꦴꦭꦤ꧀
+ꜽpon	ꦍꦥꦺꦴꦤ꧀
+ꜷs	ꦎꦴꦱ꧀
 pakˆali	ꦥꦏ꧀ꦄꦭꦶ
 ˆéropa	ꦌꦫꦺꦴꦥ
 ˆekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ

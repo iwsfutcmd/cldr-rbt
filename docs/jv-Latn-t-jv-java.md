@@ -51,7 +51,9 @@ punctuation) but adds none of its own, except where the aksara show that a word 
   them so in aksara that run on. It is read as a space, once, and not beside a space, before
   punctuation or at either end of the text, so the rules below see a word start after it
   (*ꦲꦶꦏꦶ‹U+200B›ꦲꦤ* → *iki ana*, *ꦔꦗꦏ꧀‹U+200B›ꦄꦧ꧀ꦢꦸꦭ꧀* → *ngajak Abdul*). U+2060 WORD JOINER
-  says that no word ends there, and is dropped.
+  says that no word ends there, and is dropped; before a swara it makes the swara a vowel inside
+  the word, as KAJ writes a loan's (*ꦧ‹U+2060›ꦆꦠ꧀* → *bait*, *ꦥ‹U+2060›ꦈꦭꦸꦱ꧀* → *paulus*),
+  where without it a swara starts a word (*ꦧꦆꦠ꧀* → *ba It*).
 - **Ha starting a word is not written** (*ꦲꦏꦸ* → *aku*): at the start of the text, after a space
   or punctuation. Inside a run it stays *h*, since the aksara do not say whether a word starts
   there (*ꦮꦺꦴꦁꦲꦥꦶꦏ꧀* → *wonghapik*).

@@ -32,7 +32,10 @@
 # U+200B ZERO WIDTH SPACE is a word space: writers and tools that know
 # where words end mark it so in aksara that run on. It is read as a
 # space, once: not beside a space, before punctuation or at either end
-# of the text. U+2060 WORD JOINER says that no word ends there, and goes.
+# of the text. U+2060 WORD JOINER says that no word ends there, and goes;
+# before a swara it stays until section 4, where it makes the swara a
+# vowel inside the word (KAJ p. 73: maˆaf, baˆit).
+\u2060 } [ꦄ ꦅ ꦆ ꦇ ꦈ ꦌ ꦍ ꦎ] → \u2060 ;
 \u2060 → ;
 ^ \u200B+ → ;
 \u200B+ $ → ;

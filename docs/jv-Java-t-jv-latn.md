@@ -73,7 +73,10 @@ swara (below).
   - u after e or é takes swara: *néutron* ꦤꦺꦈꦠꦿꦺꦴꦤ꧀.
   - After i, e or é a glide ya comes in: *sosial* ꦱꦺꦴꦱꦶꦪꦭ꧀, *pasièn*, *géografi*.
   - After u or o a glide wa comes in: *kualitas* ꦏꦸꦮꦭꦶꦠꦱ꧀, *kuitansi*.
-  - After a, ha: *baé* ꦧꦲꦺ, *saiki*, *mau*.
+  - After a, ha: *baé* ꦧꦲꦺ, *saiki*, *mau*. A loan's or name's vowel after a takes swara where a
+    converter asks with ˆ (*baˆit* ꦧꦆꦠ꧀), and ai or au dirga mure where it writes **ꜽ or ꜷ**
+    (U+A73D, U+A737, as in JGST; ꜹ too): *santꜽ* ꦱꦤ꧀ꦠꦻ, *tꜷlan* ꦠꦻꦴꦭꦤ꧀, *ꜽpon* ꦍꦥꦺꦴꦤ꧀
+    (p. 74). The reverse transforms read these as plain ai and au, so they do not round-trip.
   - The same after the swara of a capitalized word: *Bu Aan* ꦧꦸꦄꦄꦤ꧀, *Bu Ian* ꦧꦸꦆꦪꦤ꧀.
 - **Closing h, r, ng** take wignyan ꦃ, layar ꦂ and cecak ꦁ (p. 2). Every other closing
   consonant takes pasangan before a consonant or swara, within a word or across one, and pangkon ꧀
