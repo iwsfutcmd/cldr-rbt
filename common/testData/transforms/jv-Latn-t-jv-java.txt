@@ -143,6 +143,10 @@
 ꦫꦢꦶꦪꦺꦴ	radiyo
 ꦏꦸꦮꦭꦶꦠꦱ꧀	kuwalitas
 ꦏꦸꦮꦶꦠꦤ꧀ꦱꦶ	kuwitansi
+# The swara dirga starting a word: the vowel written twice (KAJ p. 7)
+ꦄꦴꦏꦫ	aakara
+ꦇꦱ꧀ꦮꦫ	iiswara
+ꦲꦶꦗꦺꦴꦈꦴꦥꦩ	ijo uupama
 ꦱꦲꦶꦏꦶ	sahiki
 ꦩꦲꦸ	mahu
 # More rekan (KAJ p. 8)

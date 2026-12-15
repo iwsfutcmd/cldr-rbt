@@ -34,6 +34,9 @@ resik-resik	ṛsik-ṛsik
 legeg-legeg	ḷgěg-ḷgěg
 reungeu	ṛöṅö
 heleu	hěḷö
+néutron	néˆutŕon
+aakara	ākara
+iiswara	īswara
 # Taling tarung, wanda sigeg (p. 70)
 nangka	naṅka
 kanca	kañca

@@ -42,7 +42,8 @@ For terms of use, see http://www.unicode.org/copyright.html
 #   PUJL dh th are ḍa ṭa (ꦝ ꦛ), not dha tha (ꦣ ꦡ) (KAJ p. 129)
 #   ha at the start of a word and between vowels (KAJ pp. 124, 127):
 #       ana → hana, taun → tahun, lungaa → luṅaha
-#   ya and wa glides (KAJ p. 127): biologi → biyologi, buat → buwat
+#   ya and wa glides (KAJ p. 127): biologi → biyologi, buat → buwat;
+#   after é, swara u (KAJ p. 122: néutron → néˆutŕon)
 #   eu is pepet with tarung (KAJ p. 84): peuyeum → pöyöm
 #   cakra, keret and pengkal for r, re and y after a consonant; re and
 #   le elsewhere are pa cerek and nga lelet: krasa → kŕasa, prelu →
@@ -65,7 +66,9 @@ For terms of use, see http://www.unicode.org/copyright.html
 #   - Which words are roots, prefixed or compounds: the rules above
 #     apply wherever the letters meet in a word.
 #   - Murda, dirgha (ā ī ū) and mahaprana letters chosen by etymology
-#     (dharma, bhakti): the Latin does not mark them. A converter that
+#     (dharma, bhakti): the Latin does not mark them, but for a long
+#     vowel written twice at the start of a word, lowercase (aakara →
+#     ākara, KAJ p. 7). A converter that
 #     knows the word can ask for murda (KAJ pp. 4-5): ʺ (U+02BA) before a
 #     revered name writes every letter that has a murda with it (ʺPaku
 #     ʺAlam → p̣aḳu alam), ʹ (U+02B9) before an ordinary person's name
@@ -107,6 +110,12 @@ $mm = [\u02B9 \u02BA] ;                 # murda marks (section 3b): seen through
 [^[:L:][:M:]] $mm? { ([A I U O]) '.' → $1 ',' ;
 [^[:L:][:M:]] $mm? { E '.' → E \u0301 ',' ;
 
+# A long vowel written twice at the start of a word, lowercase (Aan, Iin
+# and Uus are names of two syllables): the swara dirga
+# (KAJ p. 7: aakara → ākara ꦄꦴꦏꦫ, iiswara → īswara ꦇꦱ꧀ꦮꦫ)
+[^[:L:][:M:]] $mm? { a a } [^[:M:]] → \u0101 ;
+[^[:L:][:M:]] $mm? { i i } [^[:M:]] → \u012B ;
+[^[:L:][:M:]] $mm? { u u } [^[:M:]] → \u016B ;
 $prevWord [:Zs:]+ $mm? { A i } $lc → ꜽ ;
 [:L:] $hyphen $mm? { A i } $lc → ꜽ ;
 $prevWord [:Zs:]+ $mm? { A u } $lc → ꜷ ;
@@ -166,6 +175,7 @@ n y → Y ;
 ######################################################################
 
 e u → ö ;
+é { u → \u02C6 u ;                     # éu: swara u (KAJ p. 122: néutron → néˆutron)
 [i e é] { ([a e é i o u]) → y $1 ;     # biologi, kréasi
 u { ([a e é i o u]) → w $1 ;           # buat, suatu
 [a o ö] { ([a e é i o u]) → h $1 ;     # baik, saos, hoaks (KAJ p. 127)

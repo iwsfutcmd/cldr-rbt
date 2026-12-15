@@ -47,6 +47,18 @@
 \u2060 ꦎ ꦴ → au ;
 \u2060 ꦎ → o ;
 
+# The swara dirga ā ī ū starting a word: the vowel written twice (KAJ p. 7:
+# ꦄꦴꦏꦫ aakara, ꦇꦱ꧀ꦮꦫ iiswara)
+$wordStart { ꦄ ꦴ } $letter → aa ;
+$wordStart { ꦇ } $letter → ii ;
+$wordStart { ꦈ ꦴ } $letter → uu ;
+$prevWord [:Zs:]+ { ꦄ ꦴ } $letter → aa ;
+$prevWord [:Zs:]+ { ꦇ } $letter → ii ;
+$prevWord [:Zs:]+ { ꦈ ꦴ } $letter → uu ;
+[[:L:][:M:]] { ꦄ ꦴ } $letter → ' ' aa ;
+[[:L:][:M:]] { ꦇ } $letter → ' ' ii ;
+[[:L:][:M:]] { ꦈ ꦴ } $letter → ' ' uu ;
+
 # After a word: a capitalized word, with a space if the aksara have none
 $prevWord [:Zs:]+ { ꦄ ꦼ ꦴ } $letter → Eu ;
 $prevWord [:Zs:]+ { ꦄ ꦼ } $letter → E ;

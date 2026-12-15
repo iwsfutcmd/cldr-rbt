@@ -116,6 +116,10 @@ sosial	ꦱꦺꦴꦱꦶꦪꦭ꧀
 pasièn	ꦥꦱꦶꦪꦺꦤ꧀
 géografi	ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ
 radio	ꦫꦢꦶꦪꦺꦴ
+# A long vowel written twice at the start of a word: swara dirga (KAJ p. 7)
+aakara	ꦄꦴꦏꦫ
+iiswara	ꦇꦱ꧀ꦮꦫ
+uupama	ꦈꦴꦥꦩ
 kualitas	ꦏꦸꦮꦭꦶꦠꦱ꧀
 kuitansi	ꦏꦸꦮꦶꦠꦤ꧀ꦱꦶ
 saiki	ꦱꦲꦶꦏꦶ

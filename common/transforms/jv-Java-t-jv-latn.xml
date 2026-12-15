@@ -50,7 +50,9 @@ For terms of use, see http://www.unicode.org/copyright.html
 #     murda with it (ʺPaku ʺAlam → ꦦꦑꦸꦄꦭꦩ꧀); ʹ (U+02B9) before an
 #     ordinary person's name writes only the first such letter in the
 #     word (ʹBudi Harja → ꦨꦸꦢꦶꦲꦂꦗ). Both are letters (Lm).
-#   - Dirga (ā ī ū) is not used: the Latin does not mark it. Dirga mure
+#   - Dirga (ā ī ū) is not used: the Latin does not mark it, but for a
+#     long vowel written twice at the start of a word, lowercase, which
+#     is the swara dirga (KAJ p. 7: aakara ꦄꦴꦏꦫ, iiswara ꦇꦱ꧀ꦮꦫ). Dirga mure
 #     (KAJ p. 74: santai ꦱꦤ꧀ꦠꦻ, taulan ꦠꦻꦴꦭꦤ꧀) is written where a
 #     converter that knows the word asks for it, with JGST's letters:
 #     ꜽ (U+A73D) for ai, ꜷ (U+A737) or ꜹ (U+A739) for au: santꜽ, tꜷlan;
@@ -76,6 +78,12 @@ $prevWord = [[:L:][:M:][:N:] , ;] ;
 $hyphen = [\- ‐ ‑] ;
 $mm = [\u02B9 \u02BA] ;                 # murda marks (section 4b): seen through here
 
+# A long vowel written twice at the start of a word, lowercase (Aan, Iin
+# and Uus are names of two syllables): the swara dirga
+# (KAJ p. 7: aakara → ꦄꦴꦏꦫ, iiswara → ꦇꦱ꧀ꦮꦫ, uu → ꦈꦴ)
+[^[:L:][:M:]] $mm? { a a } [^[:M:]] → ꦄꦴ ;
+[^[:L:][:M:]] $mm? { i i } [^[:M:]] → ꦇ ;
+[^[:L:][:M:]] $mm? { u u } [^[:M:]] → ꦈꦴ ;
 [\u02C6 \^] [eE] [\u0300 \u0301] → ꦌ ;   # ˆ (or ^) before a vowel: swara, anywhere
 [\u02C6 \^] [eE] → ꦄꦼ ;
 [\u02C6 \^] [aA] → ꦄ ;
