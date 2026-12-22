@@ -27,7 +27,7 @@ For Traditional aksara from everyday Latin, chain the second and third:
   parts beside it; `--check` says whether the XML is up to date. Edit the parts, not the XML.
   Their test data is kept by hand.
 - `tools/test_transforms.py`: checks that the generated XML is up to date, runs the test data with
-  PyICU, and checks that each reverse transform round-trips through the one it inverts.
+  PyICU or stock ICU4X, and checks that each reverse transform round-trips through the one it inverts.
 
 ## Testing
 
@@ -38,6 +38,41 @@ python3 tools/test_transforms.py jv-Java-t-jv-latn
 ```
 
 In a CLDR checkout, after copying the files in, CLDR's own `TestTransforms` runs the same data.
+
+### Stock ICU4X
+
+The optional adapter in `tools/icu4x` is for testing. It compiles the same
+XML with the locked, unmodified ICU4X release. With Python 3.10 or newer,
+a recent stable Rust toolchain and a virtual environment, run the following.
+
+```sh
+python -m pip install 'maturin>=1.9,<2'
+maturin build --release --locked --manifest-path tools/icu4x/Cargo.toml -i python --out wheels
+python -m pip install wheels/*.whl
+RBT_ENGINE=icu4x python tools/test_transforms.py
+```
+
+Each engine can run independently. Both runs check generated XML, paired
+fixtures, exact outputs and the inverse chains. PyICU is the default.
+
+### Performance
+
+```sh
+python tools/benchmark_transforms.py
+RBT_ENGINE=icu4x python tools/benchmark_transforms.py --baseline ../base/common/transforms --output timings.json
+```
+
+The benchmark uses the current fixture inputs for both sets of rules. It
+excludes compilation and warm-up, alternates the timing order and reports
+median milliseconds per fixture set over five samples. Change the number
+of samples with `--repeat`. These timings describe small examples. Measure
+long documents separately when changing rule order.
+
+CI runs both engines. Pull requests compare with the base revision on
+the same runner. The job summary includes timing changes and the number
+of inputs whose output changed. Raw samples are available as artifacts.
+A slowdown above 20% triggers a warning. Timing noise alone cannot fail
+conformance.
 
 ## Upstreaming
 
