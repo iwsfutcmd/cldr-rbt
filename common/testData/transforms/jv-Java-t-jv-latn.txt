@@ -196,6 +196,7 @@ Bu Ian	ꦧꦸꦆꦪꦤ꧀
 Bu Eunike	ꦧꦸꦄꦼꦈꦤꦶꦏꦼ
 
 # Murda where a converter asks for it, one way (KAJ pp. 4-5; the reverse reads murda as the plain letter): ʺ (U+02BA) before a revered name, every letter with a murda; ʹ (U+02B9) before an ordinary person's name, the first in the word
+iki ʹBudi lan ʺPaku	ꦲꦶꦏꦶꦨꦸꦢꦶꦭꦤ꧀ꦦꦑꦸ
 ʺPaku ʺAlam	ꦦꦑꦸꦄꦭꦩ꧀
 ʺNabi ʺNuh	ꦟꦨꦶꦟꦸꦃ
 ʺGusti ʺHayu	ꦓꦸꦯ꧀ꦡꦶꦲꦪꦸ
