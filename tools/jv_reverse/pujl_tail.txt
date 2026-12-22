@@ -1,34 +1,7 @@
-
-######################################################################
-# 3. Medials, sandhangan and the closing signs
-######################################################################
-
-ꦿ } $after → r ;  ꦿ → ra ;
-ꦾ } $after → y ;  ꦾ → ya ;
-ꦽ → re ;
-
-ꦺ ꦴ → o ;
-ꦺ ꦵ → o ;
-ꦻ ꦴ → au ;
-ꦻ ꦵ → a ;
-ꦼ ꦴ → eu ;
-ꦴ → a ;
-[ꦶ ꦷ] → i ;
-[ꦸ ꦹ] → u ;
 ꦺ → é ;
-ꦻ → ai ;
-ꦼ → e ;
-
-# Ha after wignyan may start a word (rawuh ana), or be the root's h
-# written twice before a suffix, as Simplified writes it (KAJ pp. 44-50:
-# omahé ꦲꦺꦴꦩꦃꦲꦺ, lenggahan ꦊꦁꦒꦃꦲꦤ꧀): it is left alone, as after cecak
-# and layar (panghasilan, dirham).
-[ꦀ ꦁ] → ng ;
-ꦂ → r ;
-ꦃ → h ;
 
 ######################################################################
-# 4. Aksara swara
+# 5. Aksara swara
 ######################################################################
 
 # Two vowels in a word (KAJ pp. 58-62): maaf → ꦩꦄꦥ꦳꧀, néutron → ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
@@ -101,38 +74,6 @@ $wordStart { ꦎ → \u02C6 O ;
 
 ꦉ ꦴ? → re ;                    # pa cerek
 [ꦊ ꦋ] → le ;                   # nga lelet
-
-######################################################################
-# 5. Pangkon. Before a pasangan it is not written. Before pa cerek, nga
-#    lelet and swara a word starts (KAJ p. 7).
-######################################################################
-
-$below = [[ꦏ-ꦲ] - [ꦲ ꦱ ꦥ ꦰ]] ;          # pasangan that hang below the line
-$third = $below ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] ;
-n { ꧀ \u200C } [ꦒ ꦓ] ꦳? ꧀ \u200C? [$below - [ꦫ ꦪ]] → ' ' ;
-꧀ \u200C } $third → ;   # a visible pangkon instead of a third tier
-꧀ \u200C → ', ' ;                       # bapak, ibu → ꦧꦥꦏ꧀\u200Cꦲꦶꦧꦸ (KAJ p. 24)
-꧀ } [ꦉ ꦊ ꦋ $vowelSwara] → ' ' ;
-# Pasangan ha is no word start here: no Javanese word has a consonant
-# before ha (mangan ati), but Arabic loans do (subhan), so telling them
-# apart is left to a dictionary: ꦩꦔꦤ꧀ꦲꦠꦶ → manganhati. After k, t, d
-# and g, PUJL would read kh, th, dh and gh, so a space keeps them apart:
-# arek arek, not arekharek (kh).
-‘ { ꧀ } ꦲ → ;                         # ‘ain before ha: ma‘had
-[^n] [k t d g] { ꧀ } ꦲ → ' ' ;        # not ng: ꦔ꧀ꦲ is ngh
-꧀ } ꧇ [꧐-꧙] → ', ' ;                  # the comma pangkon took: Senèn, 8 Juli
-# PUJL would read these as one letter or a cluster, so a word starts
-# here too: lan gelas, not langelas (ng); serat rama, not seratrama
-# (tr is cakra)
-n { ꧀ } [ꦒ ꦓ] → ' ' ;
-t { ꧀ } [ꦱ ꦯ ꦰ] → ' ' ;
-d { ꧀ } [ꦗ ꦝ ꦣ] ꦳ → ' ' ;
-ng { ꧀ } [ꦫ ꦬ ꦪ] → ;                 # ng with pasangan ra or ya stays in the word (KAJ writes
-                                        # pangrasa ꦥꦔꦿꦱ, with cakra)
-꧀ } [ꦫ ꦬ ꦪ] → ' ' ;
-꧀ ꧈ → '.' ;                            # pada lingsa after pangkon ends a sentence
-꧀ → ;
-\u200C → ;
 
 ######################################################################
 # 6. Numbers and punctuation

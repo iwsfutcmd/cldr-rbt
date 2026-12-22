@@ -130,7 +130,7 @@ TALING_TAIL = '''# A visible pangkon for a third tier is also written inside a w
 def pujl():
     L = [part('pujl_head.txt')]
     L.append('''######################################################################
-# 1. Rekan (KAJ p. 8)
+# 3. Rekan (KAJ p. 8)
 ######################################################################
 
 # A rekan after layar is doubled in Traditional writing like any letter
@@ -144,7 +144,7 @@ def pujl():
     L.append('꦳ → ;                          # cecak telu on any other letter')
     L.append('''
 ######################################################################
-# 2. Consonants, with the inherent a unless a sign follows. Murda and
+# 4. Consonants, with the inherent a unless a sign follows. Murda and
 #    mahaprana are written as the plain letter.
 ######################################################################
 
