@@ -212,3 +212,7 @@ aku ʺPakubuwana	ꦲꦏꦸꦦꦑꦸꦨꦸꦮꦟ
 ngajak ʹAbdul	ꦔꦗꦏ꧀ꦄꦨ꧀ꦢꦸꦭ꧀
 ʹWahyu	ꦮꦃꦪꦸ
 ʹIndra lunga	ꦲꦶꦟ꧀ꦢꦿꦭꦸꦔ
+# Mixed scripts and spaces outside the transform (one way)
+東京 sapa Αθήνα	東京 ꦱꦥ Αθήνα
+東京 αβγ	東京 αβγ
+sapa 🦉 東京	ꦱꦥ 🦉 東京

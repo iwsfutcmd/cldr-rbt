@@ -284,3 +284,7 @@ aku ʺPakubuwana	haku p̣aḳuḅuwaṇa
 ʹSuratman	śuratman
 ʹWahyu	wahỿu
 ʹIndra lunga	hiṇdŕa luṅa
+# Mixed scripts and spaces outside the transform (one way)
+東京 sapa Αθήνα	東京 sapa Αθήνα
+東京 αβγ	東京 αβγ
+sapa 🦉 東京	sapa 🦉 東京

@@ -249,7 +249,12 @@ o → ꦺꦴ ;
 ꜽ → ꦻ ;
 [ꜷ ꜹ] → ꦻꦴ ;
 
-[[:L:][:M:]\u200C] { [:Zs:]+ } [:L:] → ;
+# The filter limits replacements, but context can see other scripts.
+# Keep the space next to letters outside this transform's input alphabet.
+$inScope = [[:Latin:][:Common:][:Inherited:][:Javanese:]] ;
+$endWord = [[[:L:][:M:]\u200C] & $inScope] ;
+$startWord = [[:L:] & $inScope] ;
+$endWord { [:Zs:]+ } $startWord → ;
 
 :: Null ;
 

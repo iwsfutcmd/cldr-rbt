@@ -418,3 +418,6 @@
 ꦥ⁠ꦈꦭꦸꦱ꧀	paulus
 ꦩ⁠ꦌꦱ꧀ꦠꦿꦺꦴ	maéstro
 ꦏꦩ꧀ꦥ⁠ꦎ	kampao
+# Mixed scripts and spaces outside the transform (one way)
+Latin: ꦲꦏꦸ / ꦲꦤ 🇮🇩	Latin: aku / ana 🇮🇩
+東京 ꦲꦏꦸ ꧇꧑꧒꧇ 🦉	東京 aku 12 🦉

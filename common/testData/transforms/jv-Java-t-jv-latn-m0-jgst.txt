@@ -296,3 +296,7 @@ těmbuŋ ‘sěga’ hiku	ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ
 ʿidul	ꦔ꦳ꦶꦢꦸꦭ꧀
 piraŋ²	ꦥꦶꦫꦁꧏ
 quṙʿan	ꦐꦸꦂꦔ꦳ꦤ꧀
+# Mixed scripts and spaces outside the transform (one way)
+東京 sapa Αθήνα	東京 ꦱꦥ Αθήνα
+東京 αβγ	東京 αβγ
+sapa 🦉 東京	ꦱꦥ 🦉 東京
