@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the CLDR transform test data in this repo with PyICU.
+"""Run the CLDR transform test data in this repo with PyICU or stock ICU4X.
 
 Each common/transforms/<id>.xml is compiled from its <tRule> text, and
 common/testData/transforms/<id>.txt is checked against it, in the format
@@ -17,15 +17,17 @@ Where the inverse is a chain of transforms, only the inputs are checked.
 The four aksara → Latin transforms are built by tools/jv_reverse/build.py;
 a run first checks that their XML is what that script builds.
 
-Needs PyICU (pip install PyICU). Exits non-zero on any failure.
+The default engine is PyICU. Set RBT_ENGINE=icu4x to use the test adapter.
+Exits non-zero on any failure.
 """
 
+import os
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-import icu
+ENGINE = os.environ.get("RBT_ENGINE", "pyicu")
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSFORMS = ROOT / "common" / "transforms"
@@ -40,11 +42,19 @@ ROUND_TRIPS = {
 }
 
 
-def load(xml_path: Path) -> icu.Transliterator:
+def load(xml_path: Path):
     # The DTD path in the DOCTYPE points into a CLDR checkout; ElementTree
     # does not fetch it.
     root = ET.parse(xml_path).getroot()
     rules = root.find("./transforms/transform/tRule").text
+    if ENGINE == "icu4x":
+        from rbt_icu4x import Transform
+
+        return Transform(xml_path.stem, rules)
+    if ENGINE != "pyicu":
+        raise ValueError("RBT_ENGINE must be pyicu or icu4x")
+    import icu
+
     return icu.Transliterator.createFromRules(
         xml_path.stem, rules, icu.UTransDirection.FORWARD
     )
@@ -65,13 +75,14 @@ def cases_of(transform_id: str):
     data = TEST_DATA / f"{transform_id}.txt"
     group = ""
     for n, line in enumerate(data.read_text(encoding="utf-8").splitlines(), 1):
-        line = line.strip()
-        if not line:
+        if not line.strip():
             continue
-        if line.startswith("#"):
-            group = line
+        if line.lstrip().startswith("#"):
+            group = line.strip()
             continue
-        source, expected = line.split("\t")[:2]
+        if line.count("\t") != 1:
+            raise ValueError(f"{data.name}:{n}: expected two tab-separated fields")
+        source, expected = line.split("\t")
         yield n, source, expected, group
 
 
@@ -103,11 +114,7 @@ def run(transform_id: str) -> int:
     tr = load(TRANSFORMS / f"{transform_id}.xml")
     failures = cases = 0
     data = TEST_DATA / f"{transform_id}.txt"
-    for n, line in enumerate(data.read_text(encoding="utf-8").splitlines(), 1):
-        line = line.strip()
-        if not line or line.startswith("#"):
-            continue
-        source, expected = line.split("\t")[:2]
+    for n, source, expected, _ in cases_of(transform_id):
         got = tr.transliterate(source)
         cases += 1
         if got != expected:
@@ -115,6 +122,8 @@ def run(transform_id: str) -> int:
             print(f"{data.name}:{n}: {source}")
             print(f"  expected {expected}  {visible(expected)}")
             print(f"  got      {got}  {visible(got)}")
+    if not cases:
+        raise ValueError(f"{data.name}: empty fixture set")
     print(f"{transform_id}: {cases - failures}/{cases} passed")
     if transform_id in ROUND_TRIPS:
         failures += round_trip(transform_id)
@@ -136,10 +145,16 @@ def generated_up_to_date() -> bool:
     return not stale
 
 
+def transform_ids() -> list[str]:
+    xml = {p.stem for p in TRANSFORMS.glob("*.xml")}
+    data = {p.stem for p in TEST_DATA.glob("*.txt")}
+    if xml != data or not xml:
+        raise ValueError(f"Unpaired or missing transforms and fixtures: {sorted(xml ^ data)}")
+    return sorted(xml)
+
+
 def main(argv: list[str]) -> int:
-    ids = argv or sorted(
-        p.stem for p in TEST_DATA.glob("*.txt") if (TRANSFORMS / f"{p.stem}.xml").exists()
-    )
+    ids = argv or transform_ids()
     ok = generated_up_to_date()
     return 1 if sum(run(i) for i in ids) or not ok else 0
 

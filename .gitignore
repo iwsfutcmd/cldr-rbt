@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+/tools/icu4x/target/
+/wheels/
