@@ -246,6 +246,9 @@ s } [T D k] → ṣ ;
 
 $m1 = [\u02B9] ;
 $m2 = [\u02BA] ;
+# Only a murda mark starts a rule in this pass. Copy unmarked runs
+# together so linear matchers skip the table until the next mark.
+([^$mm]+) → $1 ;
 $m2 k → ḳ | \u02BA ;
 $m2 g → Ǥ | \u02BA ;
 $m2 c → X | \u02BA ;

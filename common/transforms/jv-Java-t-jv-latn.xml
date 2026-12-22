@@ -228,6 +228,9 @@ $mc = [b c d f g h j k l m n p q r s t v w x y z H S N ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ �
 $mv = [a é i o u ꦄ ꦆ ꦈ ꦌ ꦎ] ;           # not pepet e: re is pa cerek
 $m1 = [\u02B9] ;
 $m2 = [\u02BA] ;
+# Only a murda mark starts a rule in this pass. Copy unmarked runs
+# together so linear matchers skip the table until the next mark.
+([^$mm]+) → $1 ;
 ($mm) n g → n g | $1 ;
 ($mm) ([t d k g s z]) h → $2 h | $1 ;
 ($mm) t s → t s | $1 ;

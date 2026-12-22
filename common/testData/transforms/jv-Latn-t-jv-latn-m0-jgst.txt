@@ -270,6 +270,7 @@ marḥum	maṙh̤um
 R.A. Kartini	ra,a, kaṙttini
 
 # Murda where a converter asks for it (KAJ pp. 4-5): ʺ (U+02BA) before a revered name, every letter with a murda; ʹ (U+02B9) before an ordinary person's name, the first in the word
+iki ʹBudi lan ʺPaku	hiki ḅudi lan p̣aḳu
 ʺPaku ʺAlam	p̣aḳu alam
 ʺNabi ʺNuh	ṇaḅi ṇuḥ
 ʺGusti ʺHayu	g̣uśthi hayu
