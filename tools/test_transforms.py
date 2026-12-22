@@ -118,7 +118,39 @@ def run(transform_id: str) -> int:
     print(f"{transform_id}: {cases - failures}/{cases} passed")
     if transform_id in ROUND_TRIPS:
         failures += round_trip(transform_id)
+    extra = list(unicode_cases(transform_id))
+    for source, expected in extra:
+        got = tr.transliterate(source)
+        if got != expected:
+            failures += 1
+            print(f"{transform_id}: {visible(source)}")
+            print(f"  expected {visible(expected)}, got {visible(got)}")
+    print(f"{transform_id}: {len(extra)} additional Unicode checks")
     return failures
+
+
+def unicode_cases(transform_id: str):
+    """Exercise combining sequences and boundaries outside the two-column format."""
+    for _, source, expected, _ in cases_of(transform_id):
+        # Out-of-filter text must retain its original code points.
+        decomposed = "".join(unicodedata.normalize("NFD", c)
+                             if unicodedata.name(c, "").startswith("LATIN ") else c
+                             for c in source)
+        if decomposed != source:
+            yield decomposed, expected
+    if transform_id not in ROUND_TRIPS:
+        return
+
+    # Use exact expected output, including the original whitespace sequence.
+    first, second = ("haku", "hana") if "jgst" in transform_id else ("aku", "ana")
+    for gap in (" ", "\t", "\n", "\r", "\r\n", "\u0085", "\u00a0", "\u2003",
+                "\u2028", "\u2029", "\u202f", "\u3000"):
+        for marked in ("\u200b" + gap, gap + "\u200b", "\u200b" + gap + "\u200b"):
+            yield "ꦲꦏꦸ" + marked + "ꦲꦤ", first + gap + second
+    yield "ꦲꦏꦸ\u200b\u200bꦲꦤ", first + " " + second
+    yield "ꦲꦏꦸ\u200b, ꦲꦤ", first + ", " + second
+    yield "e\u0301 ꦲꦏꦸ", "e\u0301 " + first
+    yield "ꦲꦏꦸ👩\u200d💻ꦲꦤ", first + "👩\u200d💻" + second
 
 
 def generated_up_to_date() -> bool:

@@ -302,3 +302,6 @@
 ꦲꦶꦏꦶ ​​ꦲꦤ	hiki hana
 ​ꦲꦏꦸ​	haku
 ꦧꦸꦏꦸ⁠ꦲꦶꦏꦶ	bukuhiki
+# Mixed scripts and spaces outside the transform (one way)
+Latin: ꦲꦏꦸ / ꦲꦤ 🇮🇩	Latin: haku / hana 🇮🇩
+東京 ꦲꦏꦸ ꧇꧑꧒꧇ 🦉	東京 haku 12 🦉
