@@ -74,6 +74,13 @@ of inputs whose output changed. Raw samples are available as artifacts.
 A slowdown above 20% triggers a warning. Timing noise alone cannot fail
 conformance.
 
+## Who uses it
+
+- [transliterasi-jawa](https://github.com/iwsfutcmd/transliterasi-jawa), as the submodule `vendor/cldr-rbt`. After a
+  change here: `git -C vendor/cldr-rbt pull origin main` there, and measure again (its CLAUDE.md).
+- [Katantra](https://github.com/iwsfutcmd/katantra), as a copy in `transforms/`. After a change here:
+  `npm run transforms -- <commit>` there.
+
 ## Upstreaming
 
 `m0-jgst` names the Javanese General System of Transliteration, and `m0-trad` the readings of
